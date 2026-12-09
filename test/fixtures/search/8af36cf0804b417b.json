@@ -1,0 +1,2624 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Ricchi e Poveri",
+    "title": "Sarà perché ti amo"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "dDSAomIUQqz44Gv0lRdbOb68lTw5doeYADXz9ru8jTOAOpGbuFFQYndPvviwkjrbyYMQ7KVxecSJo3hiAkiuSK3mjQBstHpiD1",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "91676"
+              },
+              {
+                "type": "tracks",
+                "id": "298759168"
+              },
+              {
+                "type": "tracks",
+                "id": "41839765"
+              },
+              {
+                "type": "tracks",
+                "id": "320298936"
+              },
+              {
+                "type": "tracks",
+                "id": "13779828"
+              },
+              {
+                "type": "tracks",
+                "id": "60497769"
+              },
+              {
+                "type": "tracks",
+                "id": "47469937"
+              },
+              {
+                "type": "tracks",
+                "id": "48212999"
+              },
+              {
+                "type": "tracks",
+                "id": "174004037"
+              },
+              {
+                "type": "tracks",
+                "id": "48212992"
+              },
+              {
+                "type": "tracks",
+                "id": "17564160"
+              },
+              {
+                "type": "tracks",
+                "id": "218438395"
+              },
+              {
+                "type": "tracks",
+                "id": "131671192"
+              },
+              {
+                "type": "tracks",
+                "id": "402899744"
+              },
+              {
+                "type": "tracks",
+                "id": "435542085"
+              },
+              {
+                "type": "tracks",
+                "id": "394578502"
+              },
+              {
+                "type": "tracks",
+                "id": "144064653"
+              },
+              {
+                "type": "tracks",
+                "id": "218447387"
+              },
+              {
+                "type": "tracks",
+                "id": "480397804"
+              },
+              {
+                "type": "tracks",
+                "id": "360405304"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/dDSAomIUQqz44Gv0lRdbOb68lTw5doeYADXz9ru8jTOAOpGbuFFQYndPvviwkjrbyYMQ7KVxecSJo3hiAkiuSK3mjQBstHpiD1/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "131671192",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "isrc": "ITK191800012",
+          "duration": "PT2M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "DanceOnLine"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.44922137821162367,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/131671192",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "13779828",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "isrc": "ITD561000134",
+          "duration": "PT2M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Pull Music Publishing"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14385689120275763,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/13779828",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "144064653",
+        "attributes": {
+          "title": "Sarà perchè ti amo (Originally Performed by Ricchi e Poveri)",
+          "version": "Karaoke Version",
+          "isrc": "DEAR42013210",
+          "duration": "PT3M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "KaraokeTop"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26948693033658133,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/144064653",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "174004037",
+        "attributes": {
+          "title": "Sarà perchè ti amo",
+          "isrc": "ITPT82100007",
+          "duration": "PT3M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2021 DME srl under exclusive License to Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18287775880847487,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/174004037",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "17564160",
+        "attributes": {
+          "title": "Sarà perchè ti amo",
+          "isrc": "ITA751100011",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Azzurra Music srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09673389571757067,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/17564160",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218438395",
+        "attributes": {
+          "title": "Sarà perchè ti amo (House Version) [Remix]",
+          "isrc": "QZ22B1866705",
+          "duration": "PT3M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Hantos Djay"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31638021683874384,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218438395",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218447387",
+        "attributes": {
+          "title": "Sarà perché ti amo (Chi se ne frega!) [Ricchi E Poveri vs. Loredana Berté, Mafia Edit] [Fargetta Remix]",
+          "isrc": "ITE010401828",
+          "duration": "PT3M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Nar International S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09670490770490782,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218447387",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "298759168",
+        "attributes": {
+          "title": "Sarà perché ti amo (feat. Ricchi E Poveri) (Anthem Mix)",
+          "isrc": "DEE862300952",
+          "duration": "PT2M41S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5556699800314203,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/298759168",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "320298936",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "isrc": "DEE862301633",
+          "duration": "PT2M14S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 B1 Recordings, a Sony Music Entertainment company."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33175694942211154,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/320298936",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "360405304",
+        "attributes": {
+          "title": "Sara perche ti amo (Version 2012)",
+          "isrc": "DEA761204710",
+          "duration": "PT3M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "AZZURRA MUSIC Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06759692503031423,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/360405304",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "394578502",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "isrc": "FRZ052400224",
+          "duration": "PT2M40S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2024 Sony Music Entertainment France SAS"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.45019723460915784,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/394578502",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "402899744",
+        "attributes": {
+          "title": "SaraÌ€ PercheÌ Ti Amo",
+          "isrc": "GBLFP1539322",
+          "duration": "PT4M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Ricchi e Poveri"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3665097890594814,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/402899744",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "41839765",
+        "attributes": {
+          "title": "Sara perche ti amo",
+          "isrc": "FRR851000001",
+          "duration": "PT3M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Digital Sound"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4378748307195206,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/41839765",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "435542085",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "version": "Sped Up",
+          "isrc": "DEE862500763",
+          "duration": "PT2M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19369829870095018,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/435542085",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "47469937",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "isrc": "FRX451501867",
+          "duration": "PT2M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "High Quality"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.44532766682423464,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/47469937",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "480397804",
+        "attributes": {
+          "title": "Ricchi E Poveri - Sara Perche Ti Amo (Accordion Version)",
+          "isrc": "QT6FJ2580698",
+          "duration": "PT3M1S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "10278021 Records DK"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15069461362786288,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/480397804",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "48212992",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "isrc": "FRX761516161",
+          "duration": "PT5M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Dance Revival"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09673585388085515,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/48212992",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "48212999",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "version": "Radio Version",
+          "isrc": "FRX761516168",
+          "duration": "PT3M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Dance Revival"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.303616316808909,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/48212999",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "60497769",
+        "attributes": {
+          "title": "Sara' Perche' Ti Amo",
+          "version": "",
+          "isrc": "QMFME1576621",
+          "duration": "PT3M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 Codex"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27252292701585484,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/60497769",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "91676",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "isrc": "USBI10000112",
+          "duration": "PT3M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1981 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7252461957221077,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/91676",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "131671192",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "isrc": "ITK191800012",
+            "duration": "PT2M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "DanceOnLine"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.44922137821162367,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/131671192",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "131671180"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3544198"
+                },
+                {
+                  "type": "artists",
+                  "id": "5658526"
+                },
+                {
+                  "type": "artists",
+                  "id": "16492"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "13779828",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "isrc": "ITD561000134",
+            "duration": "PT2M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Pull Music Publishing"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14385689120275763,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/13779828",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "13779827"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "144064653",
+          "attributes": {
+            "title": "Sarà perchè ti amo (Originally Performed by Ricchi e Poveri)",
+            "version": "Karaoke Version",
+            "isrc": "DEAR42013210",
+            "duration": "PT3M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "KaraokeTop"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26948693033658133,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/144064653",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "144064644"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8530495"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "174004037",
+          "attributes": {
+            "title": "Sarà perchè ti amo",
+            "isrc": "ITPT82100007",
+            "duration": "PT3M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2021 DME srl under exclusive License to Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.18287775880847487,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/174004037",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "174004030"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "17564160",
+          "attributes": {
+            "title": "Sarà perchè ti amo",
+            "isrc": "ITA751100011",
+            "duration": "PT3M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Azzurra Music srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09673389571757067,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/17564160",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "17564124"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218438395",
+          "attributes": {
+            "title": "Sarà perchè ti amo (House Version) [Remix]",
+            "isrc": "QZ22B1866705",
+            "duration": "PT3M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Hantos Djay"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.31638021683874384,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218438395",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218438394"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218447387",
+          "attributes": {
+            "title": "Sarà perché ti amo (Chi se ne frega!) [Ricchi E Poveri vs. Loredana Berté, Mafia Edit] [Fargetta Remix]",
+            "isrc": "ITE010401828",
+            "duration": "PT3M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Nar International S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09670490770490782,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218447387",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218447386"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                },
+                {
+                  "type": "artists",
+                  "id": "2009"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "298759168",
+          "attributes": {
+            "title": "Sarà perché ti amo (feat. Ricchi E Poveri) (Anthem Mix)",
+            "isrc": "DEE862300952",
+            "duration": "PT2M41S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 Sony Music Entertainment Germany GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5556699800314203,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/298759168",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "298759167"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3544198"
+                },
+                {
+                  "type": "artists",
+                  "id": "16492"
+                },
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "320298936",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "isrc": "DEE862301633",
+            "duration": "PT2M14S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 B1 Recordings, a Sony Music Entertainment company."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.33175694942211154,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/320298936",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "320298934"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                },
+                {
+                  "type": "artists",
+                  "id": "8831955"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "360405304",
+          "attributes": {
+            "title": "Sara perche ti amo (Version 2012)",
+            "isrc": "DEA761204710",
+            "duration": "PT3M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "AZZURRA MUSIC Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06759692503031423,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/360405304",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "360405284"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7705130"
+                },
+                {
+                  "type": "artists",
+                  "id": "7705131"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "394578502",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "isrc": "FRZ052400224",
+            "duration": "PT2M40S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2024 Sony Music Entertainment France SAS"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.45019723460915784,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/394578502",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "394578494"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "55853"
+                },
+                {
+                  "type": "artists",
+                  "id": "3672724"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "402899744",
+          "attributes": {
+            "title": "SaraÌ€ PercheÌ Ti Amo",
+            "isrc": "GBLFP1539322",
+            "duration": "PT4M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Ricchi e Poveri"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3665097890594814,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/402899744",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "402899734"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "41839765",
+          "attributes": {
+            "title": "Sara perche ti amo",
+            "isrc": "FRR851000001",
+            "duration": "PT3M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Digital Sound"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4378748307195206,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/41839765",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "41839758"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "435542085",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "version": "Sped Up",
+            "isrc": "DEE862500763",
+            "duration": "PT2M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19369829870095018,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/435542085",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "435542084"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "47469937",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "isrc": "FRX451501867",
+            "duration": "PT2M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "High Quality"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.44532766682423464,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/47469937",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "47469927"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "480397804",
+          "attributes": {
+            "title": "Ricchi E Poveri - Sara Perche Ti Amo (Accordion Version)",
+            "isrc": "QT6FJ2580698",
+            "duration": "PT3M1S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "10278021 Records DK"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15069461362786288,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/480397804",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "480397803"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "66536304"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "48212992",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "isrc": "FRX761516161",
+            "duration": "PT5M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Dance Revival"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09673585388085515,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/48212992",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "48212990"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "48212999",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "version": "Radio Version",
+            "isrc": "FRX761516168",
+            "duration": "PT3M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Dance Revival"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.303616316808909,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/48212999",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "48212990"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "60497769",
+          "attributes": {
+            "title": "Sara' Perche' Ti Amo",
+            "version": "",
+            "isrc": "QMFME1576621",
+            "duration": "PT3M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 Codex"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27252292701585484,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/60497769",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "60497764"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "91676",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "isrc": "USBI10000112",
+            "duration": "PT3M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1981 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7252461957221077,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/91676",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "90603"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "131671180",
+          "attributes": {
+            "title": "Musica da giostra, Vol. 5",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-02-21",
+            "copyright": {
+              "text": "DanceOnLine"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "13779827",
+          "attributes": {
+            "title": "Greatest Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-04-25",
+            "copyright": {
+              "text": "Pull Music Publishing"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "144064644",
+          "attributes": {
+            "title": "Karaoketop Collection, Vol. 36",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-06-05",
+            "copyright": {
+              "text": "KaraokeTop"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8530495"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "174004030",
+          "attributes": {
+            "title": "Reunion",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-04-16",
+            "copyright": {
+              "text": "(P) 2021 DME srl under exclusive License to Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "17564124",
+          "attributes": {
+            "title": "Mamma Maria - 50 successi italiani anni 80 (Sarà perchè ti amo, Storie di tutti i giorni, Su di noi, Felicità)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-09-21",
+            "copyright": {
+              "text": "Blue Music Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Sarà perchè ti amo, Storie di tutti i giorni, Su di noi, Felicità"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218438394",
+          "attributes": {
+            "title": "Sarà perchè ti amo (House Version) [Remix]",
+            "albumType": "SINGLE",
+            "releaseDate": "2017-12-06",
+            "copyright": {
+              "text": "Hantos Djay"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                },
+                {
+                  "type": "artists",
+                  "id": "30826114"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218447386",
+          "attributes": {
+            "title": "Sarà perché ti amo (Chi se ne frega) (Ricchi E Poveri vs. Loredana Berté) [Fargetta Remix]",
+            "albumType": "SINGLE",
+            "releaseDate": "2009-01-01",
+            "copyright": {
+              "text": "© 2009 Made In Etaly"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                },
+                {
+                  "type": "artists",
+                  "id": "2009"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "298759167",
+          "attributes": {
+            "title": "Sarà perché ti amo (feat. Ricchi E Poveri) (Anthem Mix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-06-16",
+            "copyright": {
+              "text": "(P) 2023 Sony Music Entertainment Germany GmbH"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3544198"
+                },
+                {
+                  "type": "artists",
+                  "id": "16492"
+                },
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "320298934",
+          "attributes": {
+            "title": "Sarà perché ti amo",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-10-20",
+            "copyright": {
+              "text": "(P) 2023 B1 Recordings, a Sony Music Entertainment company."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8831955"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "360405284",
+          "attributes": {
+            "title": "Schlager Freunde",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-06-07",
+            "copyright": {
+              "text": "da music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "394578494",
+          "attributes": {
+            "title": "IMPOSTEUR",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-08-28",
+            "copyright": {
+              "text": "(P) 2024 Sony Music Entertainment France SAS"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "55853"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "402899734",
+          "attributes": {
+            "title": "Parla col Cuore",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-10-24",
+            "copyright": {
+              "text": "Ricchi e Poveri"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "41839758",
+          "attributes": {
+            "title": "Love from Italia & Everywhere (Saint-Valentin)",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-02-16",
+            "copyright": {
+              "text": "Digital Sound"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Saint-Valentin"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "435542084",
+          "attributes": {
+            "title": "Sarà perché ti amo (Sped Up)",
+            "albumType": "SINGLE",
+            "releaseDate": "2009-01-01",
+            "copyright": {
+              "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Sped Up"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "47469927",
+          "attributes": {
+            "title": "All the Best",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-05-25",
+            "copyright": {
+              "text": "High Quality"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "480397803",
+          "attributes": {
+            "title": "Ricchi E Poveri - Sara Perche Ti Amo (Accordion Version)",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-12-07",
+            "copyright": {
+              "text": "10278021 Records DK"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "66536304"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "48212990",
+          "attributes": {
+            "title": "The Best Dance Remixes",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-06-19",
+            "copyright": {
+              "text": "Dance Revival"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "60497764",
+          "attributes": {
+            "title": "The Great Italian Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-05-11",
+            "copyright": {
+              "text": "(C) 2016 Codex"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "90603",
+          "attributes": {
+            "title": "Nur das Beste",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-03-08",
+            "copyright": {
+              "text": "(P) 2004 BMG Deutschland GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2505"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16492",
+          "attributes": {
+            "name": "Carolina Marquez"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2009",
+          "attributes": {
+            "name": "Loredana Bertè"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2505",
+          "attributes": {
+            "name": "Ricchi E Poveri"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "30826114",
+          "attributes": {
+            "name": "Hantos Djay"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3544198",
+          "attributes": {
+            "name": "DJ Matrix"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3672724",
+          "attributes": {
+            "name": "Hélène Segara"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "55853",
+          "attributes": {
+            "name": "Julien Doré"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5658526",
+          "attributes": {
+            "name": "Matt Joe"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "66536304",
+          "attributes": {
+            "name": "HarmoVara"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7705130",
+          "attributes": {
+            "name": "Ricchi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7705131",
+          "attributes": {
+            "name": "Poveri"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8530495",
+          "attributes": {
+            "name": "Karaoketop"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8831955",
+          "attributes": {
+            "name": "Luca-Dante Spadafora"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "131671192",
+        "attributes": {
+          "title": "Sarà perché ti amo",
+          "isrc": "ITK191800012",
+          "duration": "PT2M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "DanceOnLine"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.44922137821162367,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/131671192",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "131671180"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3544198"
+              },
+              {
+                "type": "artists",
+                "id": "5658526"
+              },
+              {
+                "type": "artists",
+                "id": "16492"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "84587488",
+        "attributes": {
+          "title": "Sarà perché ti amo (feat. Carolina Marquez)",
+          "isrc": "ITK191800012",
+          "duration": "PT2M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2018 DanceOnLine"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1438032417195197,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/84587488",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "84587476"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3544198"
+              },
+              {
+                "type": "artists",
+                "id": "5658526"
+              },
+              {
+                "type": "artists",
+                "id": "16492"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "83604766",
+        "attributes": {
+          "title": "Sarà perché ti amo (feat. Carolina Marquez)",
+          "isrc": "ITK191800012",
+          "duration": "PT2M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2018 DanceOnLine"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26889291426112627,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/83604766",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "83604765"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3544198"
+              },
+              {
+                "type": "artists",
+                "id": "5658526"
+              },
+              {
+                "type": "artists",
+                "id": "16492"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "369472921",
+        "attributes": {
+          "title": "Sarà perché ti amo (feat. Carolina Marquez)",
+          "isrc": "ITK191800012",
+          "duration": "PT2M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2018 DanceOnLine"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10144189922365045,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/369472921",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "369472906"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3544198"
+              },
+              {
+                "type": "artists",
+                "id": "5658526"
+              },
+              {
+                "type": "artists",
+                "id": "16492"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "369504002",
+        "attributes": {
+          "title": "Sarà perché ti amo (feat. Carolina Marquez)",
+          "isrc": "ITK191800012",
+          "duration": "PT2M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2018 DanceOnLine"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0985412746667862,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/369504002",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "369503976"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3544198"
+              },
+              {
+                "type": "artists",
+                "id": "5658526"
+              },
+              {
+                "type": "artists",
+                "id": "16492"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "367851619",
+        "attributes": {
+          "title": "Sarà perché ti amo (feat. Carolina Marquez)",
+          "isrc": "ITK191800012",
+          "duration": "PT2M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2018 DanceOnLine"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06217823550105095,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/367851619",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "367851565"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3544198"
+              },
+              {
+                "type": "artists",
+                "id": "5658526"
+              },
+              {
+                "type": "artists",
+                "id": "16492"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "131671180",
+        "attributes": {
+          "title": "Musica da giostra, Vol. 5",
+          "albumType": "ALBUM",
+          "releaseDate": "2020-02-21",
+          "copyright": {
+            "text": "DanceOnLine"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "367851565",
+        "attributes": {
+          "title": "Musica Estate Italiana",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-06-07",
+          "copyright": {
+            "text": "(P) 2024 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "369472906",
+        "attributes": {
+          "title": "L'estate sta finendo",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-06-14",
+          "copyright": {
+            "text": "(P) 2024 Sony Music Entertainment S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "369503976",
+        "attributes": {
+          "title": "Hit Estive del passato",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-06-14",
+          "copyright": {
+            "text": "(P) 2024 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "83604765",
+        "attributes": {
+          "title": "Sarà perché ti amo (feat. Carolina Marquez)",
+          "albumType": "SINGLE",
+          "releaseDate": "2018-01-26",
+          "copyright": {
+            "text": "(P) 2018 DanceOnLine"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3544198"
+              },
+              {
+                "type": "artists",
+                "id": "5658526"
+              },
+              {
+                "type": "artists",
+                "id": "16492"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "84587476",
+        "attributes": {
+          "title": "Musica da giostra, Vol. 5",
+          "albumType": "ALBUM",
+          "releaseDate": "2018-02-23",
+          "copyright": {
+            "text": "(P) 2018 DanceOnLine Under Exclusive Licensed to Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3544198"
+              },
+              {
+                "type": "artists",
+                "id": "5658526"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "16492",
+        "attributes": {
+          "name": "Carolina Marquez"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3544198",
+        "attributes": {
+          "name": "DJ Matrix"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "5658526",
+        "attributes": {
+          "name": "Matt Joe"
+        }
+      }
+    ]
+  }
+}

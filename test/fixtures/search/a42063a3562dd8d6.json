@@ -1,0 +1,2044 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Kraftwerk",
+    "title": "Autobahn"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "8XhHnFtufcizPK8aAPRGPsaEH2IM3cLDDvovBDSF7iZT81FYR4",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "3131344"
+              },
+              {
+                "type": "tracks",
+                "id": "73873051"
+              },
+              {
+                "type": "tracks",
+                "id": "145240227"
+              },
+              {
+                "type": "tracks",
+                "id": "105489076"
+              },
+              {
+                "type": "tracks",
+                "id": "120870"
+              },
+              {
+                "type": "tracks",
+                "id": "145210911"
+              },
+              {
+                "type": "tracks",
+                "id": "1358988"
+              },
+              {
+                "type": "tracks",
+                "id": "418045183"
+              },
+              {
+                "type": "tracks",
+                "id": "147049831"
+              },
+              {
+                "type": "tracks",
+                "id": "443336362"
+              },
+              {
+                "type": "tracks",
+                "id": "147057336"
+              },
+              {
+                "type": "tracks",
+                "id": "11209450"
+              },
+              {
+                "type": "tracks",
+                "id": "3131391"
+              },
+              {
+                "type": "tracks",
+                "id": "413604744"
+              },
+              {
+                "type": "tracks",
+                "id": "1925527"
+              },
+              {
+                "type": "tracks",
+                "id": "414107413"
+              },
+              {
+                "type": "tracks",
+                "id": "3131405"
+              },
+              {
+                "type": "tracks",
+                "id": "145210925"
+              },
+              {
+                "type": "tracks",
+                "id": "3131369"
+              },
+              {
+                "type": "tracks",
+                "id": "3131347"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/8XhHnFtufcizPK8aAPRGPsaEH2IM3cLDDvovBDSF7iZT81FYR4/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "105489076",
+        "attributes": {
+          "title": "Autobahn (Single Edit)",
+          "isrc": "GBAYE1900213",
+          "duration": "PT4M36S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.414265978535901,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/105489076",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11209450",
+        "attributes": {
+          "title": "Autobahn (2009 Remaster)",
+          "isrc": "DEC610900238",
+          "duration": "PT9M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1991, 2009 The copyright in this sound recording is owned by Kraftwerk under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28883081923102916,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11209450",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "120870",
+        "attributes": {
+          "title": "Autobahn (Live)",
+          "isrc": "GBAYE0402453",
+          "duration": "PT8M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33217997153136,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/120870",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1358988",
+        "attributes": {
+          "title": "Autobahn (Live)",
+          "isrc": "GBAYE0402453",
+          "duration": "PT8M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.323264850701508,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1358988",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145210911",
+        "attributes": {
+          "title": "Autobahn",
+          "isrc": "GBAYE1701524",
+          "duration": "PT14M27S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33224899088578563,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145210911",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145210925",
+        "attributes": {
+          "title": "Das Model",
+          "isrc": "GBAYE1701580",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5864756579938891,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145210925",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145240227",
+        "attributes": {
+          "title": "Autobahn",
+          "isrc": "GBAYE1701524",
+          "duration": "PT14M27S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.38428211891204633,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145240227",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147049831",
+        "attributes": {
+          "title": "Autobahn",
+          "isrc": "GBAYE2000001",
+          "duration": "PT14M28S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26206707452899425,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147049831",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147057336",
+        "attributes": {
+          "title": "Autobahn",
+          "isrc": "GBAYE2000001",
+          "duration": "PT14M28S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15062682846162848,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147057336",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1925527",
+        "attributes": {
+          "title": "Autobahn - Kraftwerk 1974",
+          "isrc": "DEFE40600013",
+          "duration": "PT3M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2007 3Klang records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3374881251918333,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1925527",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131344",
+        "attributes": {
+          "title": "Autobahn (2009 Remaster)",
+          "isrc": "GB01A0900374",
+          "duration": "PT22M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6707957877406515,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131344",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131347",
+        "attributes": {
+          "title": "Mitternacht (2009 Remaster)",
+          "isrc": "GB01A0900377",
+          "duration": "PT3M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5162589452150625,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131347",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131369",
+        "attributes": {
+          "title": "Franz Schubert (2009 Remaster)",
+          "isrc": "DEC610900212",
+          "duration": "PT4M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 Parlophone Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5046831875344366,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131369",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131391",
+        "attributes": {
+          "title": "Autobahn (1991 Remix) [2009 Remaster]",
+          "isrc": "GB01A0900408",
+          "duration": "PT9M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.45305858566519974,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131391",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131405",
+        "attributes": {
+          "title": "Aéro Dynamik (2009 Remaster)",
+          "isrc": "GB01A0900398",
+          "duration": "PT5M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6159963171209896,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131405",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "413604744",
+        "attributes": {
+          "title": "Autobahn (2024 Single Edit)",
+          "isrc": "GBAYE2500013",
+          "duration": "PT4M31S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2024 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21367376782238723,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/413604744",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "414107413",
+        "attributes": {
+          "title": "Autobahn (2024 Single Edit)",
+          "isrc": "GBAYE2500042",
+          "duration": "PT4M31S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2024 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09660917152810641,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/414107413",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "418045183",
+        "attributes": {
+          "title": "Autobahn",
+          "isrc": "GBAYE2500025",
+          "duration": "PT22M46S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2024 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10619106598955083,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/418045183",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "443336362",
+        "attributes": {
+          "title": "Autobahn",
+          "isrc": "PL44J2520448",
+          "duration": "PT3M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1998 MLP"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.059354287067049795,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/443336362",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "73873051",
+        "attributes": {
+          "title": "Autobahn",
+          "isrc": "GBAYE1601901",
+          "duration": "PT14M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35043845757745995,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/73873051",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "105489076",
+          "attributes": {
+            "title": "Autobahn (Single Edit)",
+            "isrc": "GBAYE1900213",
+            "duration": "PT4M36S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2019 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.414265978535901,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/105489076",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "105489075"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11209450",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "isrc": "DEC610900238",
+            "duration": "PT9M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1991, 2009 The copyright in this sound recording is owned by Kraftwerk under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28883081923102916,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11209450",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11209445"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "120870",
+          "attributes": {
+            "title": "Autobahn (Live)",
+            "isrc": "GBAYE0402453",
+            "duration": "PT8M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.33217997153136,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/120870",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "120855"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1358988",
+          "attributes": {
+            "title": "Autobahn (Live)",
+            "isrc": "GBAYE0402453",
+            "duration": "PT8M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.323264850701508,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1358988",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1358973"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145210911",
+          "attributes": {
+            "title": "Autobahn",
+            "isrc": "GBAYE1701524",
+            "duration": "PT14M27S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.33224899088578563,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145210911",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145210910"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145210925",
+          "attributes": {
+            "title": "Das Model",
+            "isrc": "GBAYE1701580",
+            "duration": "PT3M40S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5864756579938891,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145210925",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145210910"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145240227",
+          "attributes": {
+            "title": "Autobahn",
+            "isrc": "GBAYE1701524",
+            "duration": "PT14M27S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.38428211891204633,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145240227",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145240226"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147049831",
+          "attributes": {
+            "title": "Autobahn",
+            "isrc": "GBAYE2000001",
+            "duration": "PT14M28S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26206707452899425,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147049831",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147049830"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147057336",
+          "attributes": {
+            "title": "Autobahn",
+            "isrc": "GBAYE2000001",
+            "duration": "PT14M28S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15062682846162848,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147057336",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147057335"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1925527",
+          "attributes": {
+            "title": "Autobahn - Kraftwerk 1974",
+            "isrc": "DEFE40600013",
+            "duration": "PT3M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2007 3Klang records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3374881251918333,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1925527",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1925519"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3545133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131344",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "isrc": "GB01A0900374",
+            "duration": "PT22M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6707957877406515,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131344",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131343"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131347",
+          "attributes": {
+            "title": "Mitternacht (2009 Remaster)",
+            "isrc": "GB01A0900377",
+            "duration": "PT3M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5162589452150625,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131347",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131343"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131369",
+          "attributes": {
+            "title": "Franz Schubert (2009 Remaster)",
+            "isrc": "DEC610900212",
+            "duration": "PT4M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 Parlophone Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5046831875344366,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131369",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131362"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131391",
+          "attributes": {
+            "title": "Autobahn (1991 Remix) [2009 Remaster]",
+            "isrc": "GB01A0900408",
+            "duration": "PT9M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.45305858566519974,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131391",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131386"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131405",
+          "attributes": {
+            "title": "Aéro Dynamik (2009 Remaster)",
+            "isrc": "GB01A0900398",
+            "duration": "PT5M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6159963171209896,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131405",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131398"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "413604744",
+          "attributes": {
+            "title": "Autobahn (2024 Single Edit)",
+            "isrc": "GBAYE2500013",
+            "duration": "PT4M31S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2024 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21367376782238723,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/413604744",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "413604743"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "414107413",
+          "attributes": {
+            "title": "Autobahn (2024 Single Edit)",
+            "isrc": "GBAYE2500042",
+            "duration": "PT4M31S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2024 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09660917152810641,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/414107413",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "414107412"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "418045183",
+          "attributes": {
+            "title": "Autobahn",
+            "isrc": "GBAYE2500025",
+            "duration": "PT22M46S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2024 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10619106598955083,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/418045183",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "418045179"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "443336362",
+          "attributes": {
+            "title": "Autobahn",
+            "isrc": "PL44J2520448",
+            "duration": "PT3M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1998 MLP"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.059354287067049795,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/443336362",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "443336356"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "73873051",
+          "attributes": {
+            "title": "Autobahn",
+            "isrc": "GBAYE1601901",
+            "duration": "PT14M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.35043845757745995,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/73873051",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "73873050"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "105489075",
+          "attributes": {
+            "title": "Autobahn (Single Edit)",
+            "albumType": "SINGLE",
+            "releaseDate": "2019-03-22",
+            "copyright": {
+              "text": "© 2019 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "11209445",
+          "attributes": {
+            "title": "The Mix (2009 Remaster) [German Version]",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-11",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "120855",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1358973",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145210910",
+          "attributes": {
+            "title": "3-D Der Katalog (German Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145240226",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147049830",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147057335",
+          "attributes": {
+            "title": "3-D Der Katalog",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1925519",
+          "attributes": {
+            "title": "Electric City - Düsseldorfer Schule",
+            "albumType": "ALBUM",
+            "releaseDate": "2008-04-25",
+            "copyright": {
+              "text": "2007 3Klang records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3545133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131343",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1974-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131362",
+          "attributes": {
+            "title": "Trans-Europe Express (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131386",
+          "attributes": {
+            "title": "The Mix (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-11",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131398",
+          "attributes": {
+            "title": "Tour de France (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-08-19",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "413604743",
+          "attributes": {
+            "title": "Autobahn (2024 Single Edit)",
+            "albumType": "SINGLE",
+            "releaseDate": "2019-03-22",
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, © 2021 Ralf Hütter and Kraftwerk"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "414107412",
+          "attributes": {
+            "title": "Autobahn (2024 Single Edit)",
+            "albumType": "SINGLE",
+            "releaseDate": "2019-03-22",
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, © 2021 Ralf Hütter and Kraftwerk"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "418045179",
+          "attributes": {
+            "title": "Autobahn (50th Anniversary Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "1974-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "443336356",
+          "attributes": {
+            "title": "Synthesizer Greats, Vol. 2 (REMASTERED 2023)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-01-01",
+            "copyright": {
+              "text": "1998 MLP"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "REMASTERED 2023"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "82910887"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "73873050",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3545133",
+          "attributes": {
+            "name": "Rheingold"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "82910887",
+          "attributes": {
+            "name": "Vangelis"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8903",
+          "attributes": {
+            "name": "Kraftwerk"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "105489076",
+        "attributes": {
+          "title": "Autobahn (Single Edit)",
+          "isrc": "GBAYE1900213",
+          "duration": "PT4M36S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.414265978535901,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/105489076",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "105489075"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "8903"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "105489075",
+        "attributes": {
+          "title": "Autobahn (Single Edit)",
+          "albumType": "SINGLE",
+          "releaseDate": "2019-03-22",
+          "copyright": {
+            "text": "© 2019 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "8903"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "8903",
+        "attributes": {
+          "name": "Kraftwerk"
+        }
+      }
+    ]
+  }
+}

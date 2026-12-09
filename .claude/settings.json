@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flod login)",
+      "Bash(flod login:*)",
+      "Bash(flod doctor)",
+      "Bash(flod draft:*)",
+      "Bash(flod match:*)",
+      "Bash(flod playlists)",
+      "Bash(flod load:*)",
+      "Bash(flod save preview:*)",
+      "Bash(flod --help)",
+      "Bash(npm run check)",
+      "Bash(npm test)",
+      "Bash(npm run typecheck)",
+      "Bash(npm run coverage)",
+      "Bash(npm run golden)",
+      "Bash(npm run gen:types)"
+    ],
+    "ask": [
+      "Bash(flod save apply:*)",
+      "Bash(flod logout)",
+      "Bash(npm run m0)",
+      "Bash(npm run m0:*)",
+      "Bash(npm run spec:update)"
+    ]
+  }
+}

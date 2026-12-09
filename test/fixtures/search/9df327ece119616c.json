@@ -1,0 +1,2011 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Jean-Michel Jarre",
+    "title": "Fourth Rendez-Vous"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "1NoSAT2bpj9uUwaRFy9YxQrfe4wgER23scumcaCKCvQLi9QZv1Q0Nq0ipK86a6DtkODgQq1WE63zYAh1",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "559418641"
+              },
+              {
+                "type": "tracks",
+                "id": "559389921"
+              },
+              {
+                "type": "tracks",
+                "id": "559421553"
+              },
+              {
+                "type": "tracks",
+                "id": "559418637"
+              },
+              {
+                "type": "tracks",
+                "id": "488183148"
+              },
+              {
+                "type": "tracks",
+                "id": "488183147"
+              },
+              {
+                "type": "tracks",
+                "id": "559418640"
+              },
+              {
+                "type": "tracks",
+                "id": "559418643"
+              },
+              {
+                "type": "tracks",
+                "id": "483988392"
+              },
+              {
+                "type": "tracks",
+                "id": "559389521"
+              },
+              {
+                "type": "tracks",
+                "id": "559418642"
+              },
+              {
+                "type": "tracks",
+                "id": "483995970"
+              },
+              {
+                "type": "tracks",
+                "id": "559390045"
+              },
+              {
+                "type": "tracks",
+                "id": "559418513"
+              },
+              {
+                "type": "tracks",
+                "id": "489048407"
+              },
+              {
+                "type": "tracks",
+                "id": "559390019"
+              },
+              {
+                "type": "tracks",
+                "id": "559418486"
+              },
+              {
+                "type": "tracks",
+                "id": "40563978"
+              },
+              {
+                "type": "tracks",
+                "id": "30404580"
+              },
+              {
+                "type": "tracks",
+                "id": "32684562"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/1NoSAT2bpj9uUwaRFy9YxQrfe4wgER23scumcaCKCvQLi9QZv1Q0Nq0ipK86a6DtkODgQq1WE63zYAh1/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "30404580",
+        "attributes": {
+          "title": "Rendez-Vous '98",
+          "isrc": "GBJWE1406436",
+          "duration": "PT3M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Resolution"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06423264037697628,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/30404580",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "32684562",
+        "attributes": {
+          "title": "Station Rendez-Vous",
+          "version": "",
+          "isrc": "GB2H71200710",
+          "duration": "PT1M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2014 Atlantic Screen Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08244235813617706,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/32684562",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "40563978",
+        "attributes": {
+          "title": "Second Rendez-Vous (Jean Michel Jarre Virus Remix)",
+          "isrc": "USCGJ1155406",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2011 Sergeant Sawtooth"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10985797461573134,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/40563978",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "483988392",
+        "attributes": {
+          "title": "Quatrième rendez-vous",
+          "version": "Live in Lyon",
+          "isrc": "FR14F8600330",
+          "duration": "PT4M55S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14114739339490903,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/483988392",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "483995970",
+        "attributes": {
+          "title": "Second rendez-vous",
+          "version": "Live in London",
+          "isrc": "FR14F8900320",
+          "duration": "PT8M59S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1989 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06763970147036968,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/483995970",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "488183147",
+        "attributes": {
+          "title": "Troisième rendez-vous",
+          "version": "Live in Lyon",
+          "isrc": "FR14F8600290",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1498690386661952,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/488183147",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "488183148",
+        "attributes": {
+          "title": "Second rendez-vous",
+          "version": "Live in Lyon",
+          "isrc": "FR14F8600150",
+          "duration": "PT11M11S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1498690386661952,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/488183148",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "489048407",
+        "attributes": {
+          "title": "Quatrième rendez-vous",
+          "version": "Live in London",
+          "isrc": "FR14F8900310",
+          "duration": "PT4M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1989 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1307349535141519,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/489048407",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559389521",
+        "attributes": {
+          "title": "Rendez-vous à Paris",
+          "isrc": "FR14F9900260",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2000 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06731888607516905,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559389521",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559389921",
+        "attributes": {
+          "title": "Fourth Rendez-Vous",
+          "isrc": "DEE861500672",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1986 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09255015259102614,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559389921",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559390019",
+        "attributes": {
+          "title": "Second Rendez-vous, Pt. 4",
+          "version": "Live In Houston - Lyon",
+          "isrc": "FR14F8600630",
+          "duration": "PT2M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.035243603800026245,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559390019",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559390045",
+        "attributes": {
+          "title": "Last Rendez Vous",
+          "isrc": "FR0LO1800023",
+          "duration": "PT4M8S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1986 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20444297783497697,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559390045",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418486",
+        "attributes": {
+          "title": "Rendez-vous Bratislava",
+          "version": "Live",
+          "isrc": "UK9LA2400010",
+          "duration": "PT8M42S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2025 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22858107158929405,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418486",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418513",
+        "attributes": {
+          "title": "Rendez-Vous 4",
+          "version": "Live",
+          "isrc": "FR0LO2400020",
+          "duration": "PT4M15S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2025 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10084828501225099,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418513",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418637",
+        "attributes": {
+          "title": "First Rendez Vous",
+          "version": "Remastered 2015",
+          "isrc": "DEE861400756",
+          "duration": "PT2M54S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21311038632814697,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418637",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418640",
+        "attributes": {
+          "title": "Third Rendez Vous",
+          "version": "Remastered 2015",
+          "isrc": "DEE861400758",
+          "duration": "PT3M30S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06287155035427519,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418640",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418641",
+        "attributes": {
+          "title": "Fourth Rendez-Vous",
+          "version": "Remastered 2014",
+          "isrc": "DEE861400759",
+          "duration": "PT4M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15943347160501034,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418641",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418642",
+        "attributes": {
+          "title": "Fifth Rendez Vous",
+          "version": "Remastered 2015",
+          "isrc": "DEE861400760",
+          "duration": "PT7M41S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2934315362510057,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418642",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418643",
+        "attributes": {
+          "title": "Last Rendez Vous",
+          "version": "Remastered 2015",
+          "isrc": "DEE861400761",
+          "duration": "PT6M3S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14327904838207517,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418643",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559421553",
+        "attributes": {
+          "title": "Fourth Rendez-vous",
+          "version": "Live",
+          "isrc": "FR14F9400580",
+          "duration": "PT6M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1994 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15051981772718653,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559421553",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "30404580",
+          "attributes": {
+            "title": "Rendez-Vous '98",
+            "isrc": "GBJWE1406436",
+            "duration": "PT3M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Resolution"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06423264037697628,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/30404580",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "30404559"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5690806"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "32684562",
+          "attributes": {
+            "title": "Station Rendez-Vous",
+            "version": "",
+            "isrc": "GB2H71200710",
+            "duration": "PT1M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2014 Atlantic Screen Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08244235813617706,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/32684562",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "32684520"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591565"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "40563978",
+          "attributes": {
+            "title": "Second Rendez-Vous (Jean Michel Jarre Virus Remix)",
+            "isrc": "USCGJ1155406",
+            "duration": "PT4M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2011 Sergeant Sawtooth"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10985797461573134,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/40563978",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "40563975"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6471961"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "483988392",
+          "attributes": {
+            "title": "Quatrième rendez-vous",
+            "version": "Live in Lyon",
+            "isrc": "FR14F8600330",
+            "duration": "PT4M55S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14114739339490903,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/483988392",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "483988382"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "483995970",
+          "attributes": {
+            "title": "Second rendez-vous",
+            "version": "Live in London",
+            "isrc": "FR14F8900320",
+            "duration": "PT8M59S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1989 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06763970147036968,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/483995970",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "483995958"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "488183147",
+          "attributes": {
+            "title": "Troisième rendez-vous",
+            "version": "Live in Lyon",
+            "isrc": "FR14F8600290",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1498690386661952,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/488183147",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "488183137"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "488183148",
+          "attributes": {
+            "title": "Second rendez-vous",
+            "version": "Live in Lyon",
+            "isrc": "FR14F8600150",
+            "duration": "PT11M11S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1498690386661952,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/488183148",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "488183137"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "489048407",
+          "attributes": {
+            "title": "Quatrième rendez-vous",
+            "version": "Live in London",
+            "isrc": "FR14F8900310",
+            "duration": "PT4M18S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1989 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1307349535141519,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/489048407",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "489048397"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559389521",
+          "attributes": {
+            "title": "Rendez-vous à Paris",
+            "isrc": "FR14F9900260",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2000 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06731888607516905,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559389521",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559389508"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559389921",
+          "attributes": {
+            "title": "Fourth Rendez-Vous",
+            "isrc": "DEE861500672",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1986 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09255015259102614,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559389921",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559389896"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559390019",
+          "attributes": {
+            "title": "Second Rendez-vous, Pt. 4",
+            "version": "Live In Houston - Lyon",
+            "isrc": "FR14F8600630",
+            "duration": "PT2M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.035243603800026245,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559390019",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559389999"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559390045",
+          "attributes": {
+            "title": "Last Rendez Vous",
+            "isrc": "FR0LO1800023",
+            "duration": "PT4M8S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1986 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.20444297783497697,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559390045",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559389999"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418486",
+          "attributes": {
+            "title": "Rendez-vous Bratislava",
+            "version": "Live",
+            "isrc": "UK9LA2400010",
+            "duration": "PT8M42S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2025 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22858107158929405,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418486",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418469"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "11030"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418513",
+          "attributes": {
+            "title": "Rendez-Vous 4",
+            "version": "Live",
+            "isrc": "FR0LO2400020",
+            "duration": "PT4M15S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2025 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10084828501225099,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418513",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418469"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418637",
+          "attributes": {
+            "title": "First Rendez Vous",
+            "version": "Remastered 2015",
+            "isrc": "DEE861400756",
+            "duration": "PT2M54S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21311038632814697,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418637",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418634"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418640",
+          "attributes": {
+            "title": "Third Rendez Vous",
+            "version": "Remastered 2015",
+            "isrc": "DEE861400758",
+            "duration": "PT3M30S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06287155035427519,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418640",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418634"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418641",
+          "attributes": {
+            "title": "Fourth Rendez-Vous",
+            "version": "Remastered 2014",
+            "isrc": "DEE861400759",
+            "duration": "PT4M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15943347160501034,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418641",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418634"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418642",
+          "attributes": {
+            "title": "Fifth Rendez Vous",
+            "version": "Remastered 2015",
+            "isrc": "DEE861400760",
+            "duration": "PT7M41S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2934315362510057,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418642",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418634"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418643",
+          "attributes": {
+            "title": "Last Rendez Vous",
+            "version": "Remastered 2015",
+            "isrc": "DEE861400761",
+            "duration": "PT6M3S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14327904838207517,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418643",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418634"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559421553",
+          "attributes": {
+            "title": "Fourth Rendez-vous",
+            "version": "Live",
+            "isrc": "FR14F9400580",
+            "duration": "PT6M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1994 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15051981772718653,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559421553",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559421527"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "30404559",
+          "attributes": {
+            "title": "Brazil 2014 - Copa do Mundo (World Cup Classics & Anthems)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-06-05",
+            "copyright": {
+              "text": "Resolution"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "World Cup Classics & Anthems"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "32684520",
+          "attributes": {
+            "title": "The Love Punch: Original Motion Picture Soundtrack",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-04-14",
+            "copyright": {
+              "text": "(C) 2014 Atlantic Screen Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591565"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "40563975",
+          "attributes": {
+            "title": "When Push Comes To Shovel",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-01-01",
+            "copyright": {
+              "text": "2011 Sergeant Sawtooth"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6471961"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "483988382",
+          "attributes": {
+            "title": "Houston / Lyon 1986 (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-04-18",
+            "copyright": {
+              "text": "© 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "483995958",
+          "attributes": {
+            "title": "Destination Docklands 1988 (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "1996-01-01",
+            "copyright": {
+              "text": "© 1989 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "488183137",
+          "attributes": {
+            "title": "Houston / Lyon 1986 (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-04-18",
+            "copyright": {
+              "text": "© 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "489048397",
+          "attributes": {
+            "title": "Destination Docklands 1988 (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "1996-01-01",
+            "copyright": {
+              "text": "© 1989 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559389508",
+          "attributes": {
+            "title": "Metamorphoses",
+            "albumType": "ALBUM",
+            "releaseDate": "2000-01-01",
+            "copyright": {
+              "text": "© 2000 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559389896",
+          "attributes": {
+            "title": "Essential Recollection",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-09-04",
+            "copyright": {
+              "text": "© 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559389999",
+          "attributes": {
+            "title": "Planet Jarre",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-09-14",
+            "copyright": {
+              "text": "© 2018 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559418469",
+          "attributes": {
+            "title": "Live In Bratislava",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-09-05",
+            "copyright": {
+              "text": "© 2025 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559418634",
+          "attributes": {
+            "title": "Rendez-Vous",
+            "albumType": "ALBUM",
+            "releaseDate": "1986-01-01",
+            "copyright": {
+              "text": "© 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559421527",
+          "attributes": {
+            "title": "Hong Kong",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-01-01",
+            "copyright": {
+              "text": "© 1994 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "11030",
+          "attributes": {
+            "name": "Brian May"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3591565",
+          "attributes": {
+            "name": "Jean-Michel Bernard"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3963778",
+          "attributes": {
+            "name": "Jean-Michel Jarre"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5690806",
+          "attributes": {
+            "name": "Michel Jean Simone"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6471961",
+          "attributes": {
+            "name": "Sergeant Sawtooth"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "30404580",
+        "attributes": {
+          "title": "Rendez-Vous '98",
+          "isrc": "GBJWE1406436",
+          "duration": "PT3M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Resolution"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06423264037697628,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/30404580",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "30404559"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "5690806"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "30404559",
+        "attributes": {
+          "title": "Brazil 2014 - Copa do Mundo (World Cup Classics & Anthems)",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-06-05",
+          "copyright": {
+            "text": "Resolution"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "World Cup Classics & Anthems"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "5690806",
+        "attributes": {
+          "name": "Michel Jean Simone"
+        }
+      }
+    ]
+  }
+}

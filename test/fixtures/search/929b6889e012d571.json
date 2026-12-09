@@ -1,0 +1,2069 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Jean-Michel Jarre",
+    "title": "Équinoxe (Part 5)"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "1mcuJT5mlILLc4wDOZbSsrQPPMIR1M9ceVMLeSgL8pFstGY1t0XoGP8Y8fchV9XBqojYmM0VIvsDG3QbU8xMqMh7",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "492301673"
+              },
+              {
+                "type": "tracks",
+                "id": "492335038"
+              },
+              {
+                "type": "tracks",
+                "id": "574105294"
+              },
+              {
+                "type": "tracks",
+                "id": "574105290"
+              },
+              {
+                "type": "tracks",
+                "id": "574105221"
+              },
+              {
+                "type": "tracks",
+                "id": "443336360"
+              },
+              {
+                "type": "tracks",
+                "id": "574105219"
+              },
+              {
+                "type": "tracks",
+                "id": "574105228"
+              },
+              {
+                "type": "tracks",
+                "id": "574105288"
+              },
+              {
+                "type": "tracks",
+                "id": "492385519"
+              },
+              {
+                "type": "tracks",
+                "id": "24667635"
+              },
+              {
+                "type": "tracks",
+                "id": "492335034"
+              },
+              {
+                "type": "tracks",
+                "id": "492385516"
+              },
+              {
+                "type": "tracks",
+                "id": "492335037"
+              },
+              {
+                "type": "tracks",
+                "id": "205507120"
+              },
+              {
+                "type": "tracks",
+                "id": "494617940"
+              },
+              {
+                "type": "tracks",
+                "id": "492385518"
+              },
+              {
+                "type": "tracks",
+                "id": "492385515"
+              },
+              {
+                "type": "tracks",
+                "id": "492335035"
+              },
+              {
+                "type": "tracks",
+                "id": "483988387"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/1mcuJT5mlILLc4wDOZbSsrQPPMIR1M9ceVMLeSgL8pFstGY1t0XoGP8Y8fchV9XBqojYmM0VIvsDG3QbU8xMqMh7/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "205507120",
+        "attributes": {
+          "title": "Equinoxe part 4",
+          "isrc": "PLJ011302913",
+          "duration": "PT6M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Nevada Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19178585602633041,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/205507120",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "24667635",
+        "attributes": {
+          "title": "Oxygène (Part IV)",
+          "isrc": "QMFMF1326867",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2013 In The Mood"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4702311173193443,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/24667635",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "443336360",
+        "attributes": {
+          "title": "Equinoxe (Part 5)",
+          "isrc": "PL44J2520446",
+          "duration": "PT3M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1998 MLP"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.05409953221886128,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/443336360",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "483988387",
+        "attributes": {
+          "title": "Équinoxe, Pt. 5",
+          "version": "Live in Houston",
+          "isrc": "FR14F8600300",
+          "duration": "PT3M55S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1644398724704195,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/483988387",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301673",
+        "attributes": {
+          "title": "Oxygène, Pt. 4",
+          "isrc": "FR45F1100080",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5841832517078245,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301673",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492335034",
+        "attributes": {
+          "title": "Équinoxe, Pt. 1",
+          "isrc": "FR14F7800180",
+          "duration": "PT2M23S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33167715025785327,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492335034",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492335035",
+        "attributes": {
+          "title": "Équinoxe, Pt. 2",
+          "isrc": "FR14F7800240",
+          "duration": "PT5M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2650454252863476,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492335035",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492335037",
+        "attributes": {
+          "title": "Équinoxe",
+          "version": "Pt. 4",
+          "isrc": "FR14F1100540",
+          "duration": "PT7M4S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3429962862742985,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492335037",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492335038",
+        "attributes": {
+          "title": "Équinoxe, Pt. 5",
+          "isrc": "FR14F7800260",
+          "duration": "PT4M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.38248776214045427,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492335038",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492385515",
+        "attributes": {
+          "title": "Équinoxe, Pt. 1",
+          "isrc": "FR14F7800180",
+          "duration": "PT2M23S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3221633838083667,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492385515",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492385516",
+        "attributes": {
+          "title": "Équinoxe, Pt. 2",
+          "isrc": "FR14F7800240",
+          "duration": "PT5M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33973909462752216,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492385516",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492385518",
+        "attributes": {
+          "title": "Équinoxe",
+          "version": "Pt. 4",
+          "isrc": "FR14F1100540",
+          "duration": "PT7M4S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.347797148264648,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492385518",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492385519",
+        "attributes": {
+          "title": "Équinoxe, Pt. 5",
+          "isrc": "FR14F7800260",
+          "duration": "PT4M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28522863352301087,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492385519",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "494617940",
+        "attributes": {
+          "title": "Équinoxe (Pt. 4) / Equinoxe Part 4",
+          "version": "Live - Remastered 2022",
+          "isrc": "FR0LO2200014",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 BMG Rights Management (France) SARL, division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16939636905750516,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/494617940",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105219",
+        "attributes": {
+          "title": "BRUTALISM TAKE 2",
+          "isrc": "UK9LA2200040",
+          "duration": "PT5M",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710719586916462,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105219",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105221",
+        "attributes": {
+          "title": "BRUTALISM REPRISE",
+          "isrc": "UK9LA2200041",
+          "duration": "PT4M28S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710719586916462,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105221",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105228",
+        "attributes": {
+          "title": "EPICA TAKE 2",
+          "isrc": "UK9LA2200051",
+          "duration": "PT5M34S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710712630998255,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105228",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105288",
+        "attributes": {
+          "title": "BRUTALISM TAKE 2",
+          "isrc": "UK9LA2200040",
+          "duration": "PT5M",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710719586916462,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105288",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105290",
+        "attributes": {
+          "title": "BRUTALISM REPRISE",
+          "isrc": "UK9LA2200041",
+          "duration": "PT4M28S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5711790522202007,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105290",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105294",
+        "attributes": {
+          "title": "EPICA TAKE 2",
+          "isrc": "UK9LA2200051",
+          "duration": "PT5M34S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5712194386861429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105294",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "205507120",
+          "attributes": {
+            "title": "Equinoxe part 4",
+            "isrc": "PLJ011302913",
+            "duration": "PT6M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Nevada Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19178585602633041,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/205507120",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "205507106"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "24667635",
+          "attributes": {
+            "title": "Oxygène (Part IV)",
+            "isrc": "QMFMF1326867",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2013 In The Mood"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4702311173193443,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/24667635",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "24667628"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4788174"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "443336360",
+          "attributes": {
+            "title": "Equinoxe (Part 5)",
+            "isrc": "PL44J2520446",
+            "duration": "PT3M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1998 MLP"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.05409953221886128,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/443336360",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "443336356"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "483988387",
+          "attributes": {
+            "title": "Équinoxe, Pt. 5",
+            "version": "Live in Houston",
+            "isrc": "FR14F8600300",
+            "duration": "PT3M55S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1644398724704195,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/483988387",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "483988382"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301673",
+          "attributes": {
+            "title": "Oxygène, Pt. 4",
+            "isrc": "FR45F1100080",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5841832517078245,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301673",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492335034",
+          "attributes": {
+            "title": "Équinoxe, Pt. 1",
+            "isrc": "FR14F7800180",
+            "duration": "PT2M23S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.33167715025785327,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492335034",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492335033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492335035",
+          "attributes": {
+            "title": "Équinoxe, Pt. 2",
+            "isrc": "FR14F7800240",
+            "duration": "PT5M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2650454252863476,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492335035",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492335033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492335037",
+          "attributes": {
+            "title": "Équinoxe",
+            "version": "Pt. 4",
+            "isrc": "FR14F1100540",
+            "duration": "PT7M4S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3429962862742985,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492335037",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492335033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492335038",
+          "attributes": {
+            "title": "Équinoxe, Pt. 5",
+            "isrc": "FR14F7800260",
+            "duration": "PT4M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.38248776214045427,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492335038",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492335033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492385515",
+          "attributes": {
+            "title": "Équinoxe, Pt. 1",
+            "isrc": "FR14F7800180",
+            "duration": "PT2M23S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3221633838083667,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492385515",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492385514"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492385516",
+          "attributes": {
+            "title": "Équinoxe, Pt. 2",
+            "isrc": "FR14F7800240",
+            "duration": "PT5M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.33973909462752216,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492385516",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492385514"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492385518",
+          "attributes": {
+            "title": "Équinoxe",
+            "version": "Pt. 4",
+            "isrc": "FR14F1100540",
+            "duration": "PT7M4S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.347797148264648,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492385518",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492385514"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492385519",
+          "attributes": {
+            "title": "Équinoxe, Pt. 5",
+            "isrc": "FR14F7800260",
+            "duration": "PT4M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28522863352301087,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492385519",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492385514"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "494617940",
+          "attributes": {
+            "title": "Équinoxe (Pt. 4) / Equinoxe Part 4",
+            "version": "Live - Remastered 2022",
+            "isrc": "FR0LO2200014",
+            "duration": "PT7M46S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 BMG Rights Management (France) SARL, division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16939636905750516,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/494617940",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "494617937"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105219",
+          "attributes": {
+            "title": "BRUTALISM TAKE 2",
+            "isrc": "UK9LA2200040",
+            "duration": "PT5M",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710719586916462,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105219",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105218"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "3629081"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105221",
+          "attributes": {
+            "title": "BRUTALISM REPRISE",
+            "isrc": "UK9LA2200041",
+            "duration": "PT4M28S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710719586916462,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105221",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105220"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "9915199"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105228",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "isrc": "UK9LA2200051",
+            "duration": "PT5M34S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710712630998255,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105228",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105227"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105288",
+          "attributes": {
+            "title": "BRUTALISM TAKE 2",
+            "isrc": "UK9LA2200040",
+            "duration": "PT5M",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710719586916462,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105288",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105287"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "3629081"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105290",
+          "attributes": {
+            "title": "BRUTALISM REPRISE",
+            "isrc": "UK9LA2200041",
+            "duration": "PT4M28S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5711790522202007,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105290",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105289"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "9915199"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105294",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "isrc": "UK9LA2200051",
+            "duration": "PT5M34S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5712194386861429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105294",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105293"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "205507106",
+          "attributes": {
+            "title": "Instrumental vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-01-01",
+            "copyright": {
+              "text": "Nevada Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "24667628",
+          "attributes": {
+            "title": "Music for Fireworks",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-10-01",
+            "copyright": {
+              "text": "2013 In The Mood"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "443336356",
+          "attributes": {
+            "title": "Synthesizer Greats, Vol. 2 (REMASTERED 2023)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-01-01",
+            "copyright": {
+              "text": "1998 MLP"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "REMASTERED 2023"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "82910887"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "483988382",
+          "attributes": {
+            "title": "Houston / Lyon 1986 (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-04-18",
+            "copyright": {
+              "text": "© 1987 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492301658",
+          "attributes": {
+            "title": "Oxygène",
+            "albumType": "ALBUM",
+            "releaseDate": "1976-12-05",
+            "copyright": {
+              "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492335033",
+          "attributes": {
+            "title": "Équinoxe",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492385514",
+          "attributes": {
+            "title": "Équinoxe",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "494617937",
+          "attributes": {
+            "title": "The Concerts in China (40th Anniversary - Remastered Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "1982-01-01",
+            "copyright": {
+              "text": "© 2026 , 2022 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105218",
+          "attributes": {
+            "title": "BRUTALISM TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "3629081"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105220",
+          "attributes": {
+            "title": "BRUTALISM REPRISE",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "9915199"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105227",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105287",
+          "attributes": {
+            "title": "BRUTALISM TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "3629081"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105289",
+          "attributes": {
+            "title": "BRUTALISM REPRISE",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "9915199"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105293",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3629081",
+          "attributes": {
+            "name": "Martin Gore"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3963778",
+          "attributes": {
+            "name": "Jean-Michel Jarre"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4788174",
+          "attributes": {
+            "name": "Marc Peterson"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6156988",
+          "attributes": {
+            "name": "French 79"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "82910887",
+          "attributes": {
+            "name": "Vangelis"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9915199",
+          "attributes": {
+            "name": "Deathpact"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "205507120",
+        "attributes": {
+          "title": "Equinoxe part 4",
+          "isrc": "PLJ011302913",
+          "duration": "PT6M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Nevada Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19178585602633041,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/205507120",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "205507106"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "205507106",
+        "attributes": {
+          "title": "Instrumental vol. 1",
+          "albumType": "ALBUM",
+          "releaseDate": "2010-01-01",
+          "copyright": {
+            "text": "Nevada Music"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3963778",
+        "attributes": {
+          "name": "Jean-Michel Jarre"
+        }
+      }
+    ]
+  }
+}

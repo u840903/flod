@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "headers": {},
+  "body": {
+    "data": [
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-1",
+        "attributes": {
+          "numberOfItems": 4,
+          "duration": "PT27M31S",
+          "accessType": "UNLISTED",
+          "name": "flod-m0-20261209-0056-7"
+        }
+      },
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-2",
+        "attributes": {
+          "accessType": "UNLISTED",
+          "name": "flod-m0-20261209-0055-7"
+        }
+      },
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-3",
+        "attributes": {
+          "numberOfItems": 12,
+          "duration": "PT40M53S",
+          "accessType": "UNLISTED",
+          "name": "playlist-PLAYLIST-3"
+        }
+      },
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-4",
+        "attributes": {
+          "numberOfItems": 11,
+          "duration": "PT1H9M50S",
+          "accessType": "UNLISTED",
+          "name": "playlist-PLAYLIST-4"
+        }
+      },
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-5",
+        "attributes": {
+          "numberOfItems": 6,
+          "duration": "PT36M9S",
+          "accessType": "UNLISTED",
+          "name": "playlist-PLAYLIST-5"
+        }
+      },
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-6",
+        "attributes": {
+          "numberOfItems": 5,
+          "duration": "PT39M23S",
+          "accessType": "UNLISTED",
+          "name": "playlist-PLAYLIST-6"
+        }
+      },
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-7",
+        "attributes": {
+          "numberOfItems": 2,
+          "duration": "PT6M43S",
+          "accessType": "UNLISTED",
+          "name": "playlist-PLAYLIST-7"
+        }
+      },
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-8",
+        "attributes": {
+          "numberOfItems": 3,
+          "duration": "PT16M23S",
+          "accessType": "UNLISTED",
+          "name": "playlist-PLAYLIST-8"
+        }
+      },
+      {
+        "type": "playlists",
+        "id": "PLAYLIST-9",
+        "attributes": {
+          "numberOfItems": 12,
+          "duration": "PT1H8M26S",
+          "accessType": "UNLISTED",
+          "name": "playlist-PLAYLIST-9"
+        }
+      }
+    ]
+  }
+}

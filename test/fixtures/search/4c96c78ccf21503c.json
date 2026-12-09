@@ -1,0 +1,2113 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Vasco Rossi",
+    "title": "Albachiara"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "B0rcSajEI5NmNemck5EoPxYP3dlqVkMhKMD4jof0DuoCmDBfaoTP6Sga9p",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "684051"
+              },
+              {
+                "type": "tracks",
+                "id": "81916852"
+              },
+              {
+                "type": "tracks",
+                "id": "14423605"
+              },
+              {
+                "type": "tracks",
+                "id": "324626515"
+              },
+              {
+                "type": "tracks",
+                "id": "57832477"
+              },
+              {
+                "type": "tracks",
+                "id": "401041506"
+              },
+              {
+                "type": "tracks",
+                "id": "1529911"
+              },
+              {
+                "type": "tracks",
+                "id": "117805002"
+              },
+              {
+                "type": "tracks",
+                "id": "13167375"
+              },
+              {
+                "type": "tracks",
+                "id": "123906031"
+              },
+              {
+                "type": "tracks",
+                "id": "262668634"
+              },
+              {
+                "type": "tracks",
+                "id": "80664277"
+              },
+              {
+                "type": "tracks",
+                "id": "420862802"
+              },
+              {
+                "type": "tracks",
+                "id": "1426448"
+              },
+              {
+                "type": "tracks",
+                "id": "80102100"
+              },
+              {
+                "type": "tracks",
+                "id": "1984034"
+              },
+              {
+                "type": "tracks",
+                "id": "2832076"
+              },
+              {
+                "type": "tracks",
+                "id": "282294895"
+              },
+              {
+                "type": "tracks",
+                "id": "17895601"
+              },
+              {
+                "type": "tracks",
+                "id": "4141627"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/B0rcSajEI5NmNemck5EoPxYP3dlqVkMhKMD4jof0DuoCmDBfaoTP6Sga9p/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "117805002",
+        "attributes": {
+          "title": "Albachiara (Remastered 2019)",
+          "isrc": "ITB001900323",
+          "duration": "PT4M4S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28477265241366134,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/117805002",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "123906031",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITUM71901134",
+          "duration": "PT6M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3177241668573401,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/123906031",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "13167375",
+        "attributes": {
+          "title": "Albachiara",
+          "isrc": "ITB008470507",
+          "duration": "PT4M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26669079065322876,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/13167375",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1426448",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITD009900051",
+          "duration": "PT7M2S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1999 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3080789134574124,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1426448",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14423605",
+        "attributes": {
+          "title": "Albachiara",
+          "isrc": "ITD001200046",
+          "duration": "PT4M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2012 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3587445914745331,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14423605",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1529911",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITD009000077",
+          "duration": "PT5M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1990 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3322656328475594,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1529911",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "17895601",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITD001200300",
+          "duration": "PT7M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2012 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24648471858949678,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/17895601",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1984034",
+        "attributes": {
+          "title": "Albachiara",
+          "isrc": "ITB008470507",
+          "duration": "PT4M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10985797461573134,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1984034",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "262668634",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITUM72201551",
+          "duration": "PT7M5S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27284825362466175,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/262668634",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "282294895",
+        "attributes": {
+          "title": "Albachiara (Remastered 2019)",
+          "isrc": "ITB002300052",
+          "duration": "PT4M5S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2956856452467312,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/282294895",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2832076",
+        "attributes": {
+          "title": "Albachiara",
+          "isrc": "ITB008470507",
+          "duration": "PT4M4S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2832076",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "324626515",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITD009000077",
+          "duration": "PT5M11S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1990 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30040210485458374,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/324626515",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "401041506",
+        "attributes": {
+          "title": "Albachiara (Live)",
+          "version": "Remastered 2024",
+          "isrc": "ITB262401410",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2024 Carosello Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0892197242736772,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/401041506",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4141627",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITD001000101",
+          "duration": "PT8M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22438736536220333,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4141627",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "420862802",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "LIVE SANSIRO 2024",
+          "isrc": "ITUM72401406",
+          "duration": "PT6M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2025 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28683456623251363,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/420862802",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "57832477",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITUM71600099",
+          "duration": "PT7M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2016 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3259929018805777,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/57832477",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "684051",
+        "attributes": {
+          "title": "Albachiara",
+          "isrc": "ITB008470507",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35845065308490026,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/684051",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "80102100",
+        "attributes": {
+          "title": "Albachiara",
+          "isrc": "ITB008470507",
+          "duration": "PT4M4S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10886120969172433,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/80102100",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "80664277",
+        "attributes": {
+          "title": "Albachiara",
+          "isrc": "ITB008470507",
+          "duration": "PT4M4S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.161448248568225,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/80664277",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "81916852",
+        "attributes": {
+          "title": "Albachiara",
+          "version": "Live",
+          "isrc": "ITUM71701609",
+          "duration": "PT7M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4190913061979025,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/81916852",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "117805002",
+          "attributes": {
+            "title": "Albachiara (Remastered 2019)",
+            "isrc": "ITB001900323",
+            "duration": "PT4M4S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28477265241366134,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/117805002",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "117804995"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "123906031",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITUM71901134",
+            "duration": "PT6M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2019 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3177241668573401,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/123906031",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "123906002"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "13167375",
+          "attributes": {
+            "title": "Albachiara",
+            "isrc": "ITB008470507",
+            "duration": "PT4M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26669079065322876,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/13167375",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "13167374"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1426448",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITD009900051",
+            "duration": "PT7M2S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1999 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3080789134574124,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1426448",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1426428"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "14423605",
+          "attributes": {
+            "title": "Albachiara",
+            "isrc": "ITD001200046",
+            "duration": "PT4M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2012 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3587445914745331,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/14423605",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "14423603"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1529911",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITD009000077",
+            "duration": "PT5M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1990 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3322656328475594,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1529911",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1529895"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "17895601",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITD001200300",
+            "duration": "PT7M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2012 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24648471858949678,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/17895601",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "17895577"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1984034",
+          "attributes": {
+            "title": "Albachiara",
+            "isrc": "ITB008470507",
+            "duration": "PT4M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10985797461573134,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1984034",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1984033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "262668634",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITUM72201551",
+            "duration": "PT7M5S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27284825362466175,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/262668634",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "262668607"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "282294895",
+          "attributes": {
+            "title": "Albachiara (Remastered 2019)",
+            "isrc": "ITB002300052",
+            "duration": "PT4M5S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2956856452467312,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/282294895",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "282294886"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2832076",
+          "attributes": {
+            "title": "Albachiara",
+            "isrc": "ITB008470507",
+            "duration": "PT4M4S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2832076",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2832070"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "324626515",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITD009000077",
+            "duration": "PT5M11S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1990 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.30040210485458374,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/324626515",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "324626505"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "401041506",
+          "attributes": {
+            "title": "Albachiara (Live)",
+            "version": "Remastered 2024",
+            "isrc": "ITB262401410",
+            "duration": "PT4M44S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2024 Carosello Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0892197242736772,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/401041506",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "401041499"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4141627",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITD001000101",
+            "duration": "PT8M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22438736536220333,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4141627",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4141603"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "420862802",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "LIVE SANSIRO 2024",
+            "isrc": "ITUM72401406",
+            "duration": "PT6M18S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2025 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28683456623251363,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/420862802",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "420862776"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "57832477",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITUM71600099",
+            "duration": "PT7M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2016 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3259929018805777,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/57832477",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "57832448"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "684051",
+          "attributes": {
+            "title": "Albachiara",
+            "isrc": "ITB008470507",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.35845065308490026,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/684051",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "684046"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "80102100",
+          "attributes": {
+            "title": "Albachiara",
+            "isrc": "ITB008470507",
+            "duration": "PT4M4S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10886120969172433,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/80102100",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "80102099"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "80664277",
+          "attributes": {
+            "title": "Albachiara",
+            "isrc": "ITB008470507",
+            "duration": "PT4M4S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.161448248568225,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/80664277",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "80664266"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "81916852",
+          "attributes": {
+            "title": "Albachiara",
+            "version": "Live",
+            "isrc": "ITUM71701609",
+            "duration": "PT7M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4190913061979025,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/81916852",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "81916816"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "117804995",
+          "attributes": {
+            "title": "Non siamo mica gli americani! 40° RPLAY Special Edition",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-09-20",
+            "copyright": {
+              "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "123906002",
+          "attributes": {
+            "title": "VASCO NONSTOP LIVE",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-12-06",
+            "copyright": {
+              "text": "© 2019 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "13167374",
+          "attributes": {
+            "title": "Le Canzoni D'Amore",
+            "albumType": "ALBUM",
+            "releaseDate": "1985-01-01",
+            "copyright": {
+              "text": "This Compilation (P) 2002 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1426428",
+          "attributes": {
+            "title": "Rewind",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-07-09",
+            "copyright": {
+              "text": "© 1999 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "14423603",
+          "attributes": {
+            "title": "L'altra Metà del Cielo",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-03-30",
+            "copyright": {
+              "text": "© 2012 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1529895",
+          "attributes": {
+            "title": "Fronte Del Palco: Live",
+            "albumType": "ALBUM",
+            "releaseDate": "1996-07-02",
+            "copyright": {
+              "text": "© 1990 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "17895577",
+          "attributes": {
+            "title": "Live Kom 011: The Complete Edition",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-12-04",
+            "copyright": {
+              "text": "© 2012 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1984033",
+          "attributes": {
+            "title": "Vasco Rossi",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-03-26",
+            "copyright": {
+              "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "262668607",
+          "attributes": {
+            "title": "VASCO LIVE Roma Circo Massimo",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-12-23",
+            "copyright": {
+              "text": "© 2022 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "282294886",
+          "attributes": {
+            "title": "Non siamo mica gli americani! (Dolby Atmos Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-03-16",
+            "copyright": {
+              "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2832070",
+          "attributes": {
+            "title": "Ti Amo",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-01-01",
+            "copyright": {
+              "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3701162"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "324626505",
+          "attributes": {
+            "title": "IL SUPERVISSUTO",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-11-10",
+            "copyright": {
+              "text": "© 2023 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "401041499",
+          "attributes": {
+            "title": "Va bene, va bene così 40° RPLAY Special Edition (Remastered 2024)",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-12-06",
+            "copyright": {
+              "text": "(C) 2024 Carosello Records"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4141603",
+          "attributes": {
+            "title": "Vasco London Instant Live (04.05.2010 - Limited Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-07-13",
+            "copyright": {
+              "text": "© 2010 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "04.05.2010 - Limited Edition"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "420862776",
+          "attributes": {
+            "title": "VASCO LIVE MILANO SANSIRO",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-03-14",
+            "copyright": {
+              "text": "© 2025 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "57832448",
+          "attributes": {
+            "title": "Tutto In Una Notte (Live Kom 015)",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-03-25",
+            "copyright": {
+              "text": "© 2016 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Live Kom 015"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "684046",
+          "attributes": {
+            "title": "Albachiara",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-11-18",
+            "copyright": {
+              "text": "(P) 1984 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "80102099",
+          "attributes": {
+            "title": "Vasco Rossi",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-03-26",
+            "copyright": {
+              "text": "This Product (P) 2017 Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "80664266",
+          "attributes": {
+            "title": "Il meglio della musica italiana anni '70",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-11-03",
+            "copyright": {
+              "text": "This product (P) 2017 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "81916816",
+          "attributes": {
+            "title": "Vasco Modena Park",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-06-16",
+            "copyright": {
+              "text": "© 2017 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2008",
+          "attributes": {
+            "name": "Vasco Rossi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3701162",
+          "attributes": {
+            "name": "Vasco"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "117805002",
+        "attributes": {
+          "title": "Albachiara (Remastered 2019)",
+          "isrc": "ITB001900323",
+          "duration": "PT4M4S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28477265241366134,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/117805002",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "117804995"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2008"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "117804995",
+        "attributes": {
+          "title": "Non siamo mica gli americani! 40° RPLAY Special Edition",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-09-20",
+          "copyright": {
+            "text": "(P) 1979 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2008"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2008",
+        "attributes": {
+          "name": "Vasco Rossi"
+        }
+      }
+    ]
+  }
+}

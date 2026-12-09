@@ -1,0 +1,2234 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Franco Battiato",
+    "title": "Centro di gravità permanente"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "iWhQBX2ZY6hAVacAleg63ovUs5nfwKwZm9DIexWzXTBp7ADwiaBRltTcFjVu5Nr79YcfQ3pPVco9QzterTvTGk3nRXUlz6Z2gQzLZV",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "53031770"
+              },
+              {
+                "type": "tracks",
+                "id": "189695770"
+              },
+              {
+                "type": "tracks",
+                "id": "176779151"
+              },
+              {
+                "type": "tracks",
+                "id": "1769258"
+              },
+              {
+                "type": "tracks",
+                "id": "215115853"
+              },
+              {
+                "type": "tracks",
+                "id": "66564982"
+              },
+              {
+                "type": "tracks",
+                "id": "134190155"
+              },
+              {
+                "type": "tracks",
+                "id": "148133542"
+              },
+              {
+                "type": "tracks",
+                "id": "2427597"
+              },
+              {
+                "type": "tracks",
+                "id": "119142825"
+              },
+              {
+                "type": "tracks",
+                "id": "410298602"
+              },
+              {
+                "type": "tracks",
+                "id": "24991830"
+              },
+              {
+                "type": "tracks",
+                "id": "119142816"
+              },
+              {
+                "type": "tracks",
+                "id": "20016902"
+              },
+              {
+                "type": "tracks",
+                "id": "1540367"
+              },
+              {
+                "type": "tracks",
+                "id": "232035286"
+              },
+              {
+                "type": "tracks",
+                "id": "3621052"
+              },
+              {
+                "type": "tracks",
+                "id": "74250130"
+              },
+              {
+                "type": "tracks",
+                "id": "207527996"
+              },
+              {
+                "type": "tracks",
+                "id": "225086774"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/iWhQBX2ZY6hAVacAleg63ovUs5nfwKwZm9DIexWzXTBp7ADwiaBRltTcFjVu5Nr79YcfQ3pPVco9QzterTvTGk3nRXUlz6Z2gQzLZV/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "119142816",
+        "attributes": {
+          "title": "Lode all'inviolato",
+          "isrc": "ITB001900440",
+          "duration": "PT3M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.a."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4081249237060547,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/119142816",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "119142825",
+        "attributes": {
+          "title": "E ti vengo a cercare",
+          "isrc": "ITB001900449",
+          "duration": "PT3M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.a."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4050455093383789,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/119142825",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "134190155",
+        "attributes": {
+          "title": "Centro Di Gravità Permanente",
+          "version": "Live 1988 / Remastered 2020",
+          "isrc": "ITUM72000116",
+          "duration": "PT3M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2020 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.29878610372543335,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/134190155",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "148133542",
+        "attributes": {
+          "title": "Centro De Gravedad",
+          "version": "Remastered 2020",
+          "isrc": "ITUM72000509",
+          "duration": "PT3M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2020 Universal Music Italia Srl, Universal Music Italia srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4523557126522064,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/148133542",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1540367",
+        "attributes": {
+          "title": "I Treni Di Tozeur",
+          "version": "Remastered / 2005",
+          "isrc": "ITD000500318",
+          "duration": "PT3M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.39681410809040335,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1540367",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "176779151",
+        "attributes": {
+          "title": "Centro Di Gravità Permanente",
+          "isrc": "ITUM72100022",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 Universal Music Italia Srl, Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.40049490066197074,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/176779151",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1769258",
+        "attributes": {
+          "title": "Centro di gravità permanente",
+          "version": "Live 2003",
+          "isrc": "ITM000300499",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2003 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.32810792326927185,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1769258",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "189695770",
+        "attributes": {
+          "title": "Centro Di Gravità Permanente",
+          "version": "Remastered",
+          "isrc": "ITD000800101",
+          "duration": "PT3M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2008 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2714525100325209,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/189695770",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "20016902",
+        "attributes": {
+          "title": "Centro di gravità permanente",
+          "isrc": "ITS040500320",
+          "duration": "PT4M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Azzurra Music Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23558945953845978,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/20016902",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "207527996",
+        "attributes": {
+          "title": "Centro Di Gravità Permanente",
+          "version": "Live",
+          "isrc": "IT0212101031",
+          "duration": "PT4M13S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 International Music And Arts"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472107434646057,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/207527996",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "215115853",
+        "attributes": {
+          "title": "Centro Di Gravità Permanente",
+          "isrc": "ITUM72100022",
+          "duration": "PT3M53S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 Universal Music Italia Srl, Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2651242877483851,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/215115853",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "225086774",
+        "attributes": {
+          "title": "Centro Di Gravita Permanente",
+          "isrc": "DEF088926010",
+          "duration": "PT3M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1989 Universal Music GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/225086774",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "232035286",
+        "attributes": {
+          "title": "Centro di gravità permanente",
+          "isrc": "ITZ042100089",
+          "duration": "PT4M38S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 Sugar s.r.l., distributed by Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23254209756851196,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/232035286",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2427597",
+        "attributes": {
+          "title": "Centro Di Gravità Permanente",
+          "isrc": "ITD009700146",
+          "duration": "PT2M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1997 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472299545137936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2427597",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "24991830",
+        "attributes": {
+          "title": "Centro di gravità permanente (As Made Famous By Franco Battiato)",
+          "isrc": "GRHR11281202",
+          "duration": "PT5M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Karaoke Experts"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04763224526674445,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/24991830",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3621052",
+        "attributes": {
+          "title": "Amore Che Vieni, Amore Che Val",
+          "isrc": "IT7009915990",
+          "duration": "PT2M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1999 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28105564985288506,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3621052",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "410298602",
+        "attributes": {
+          "title": "Centro di gravità permanente",
+          "isrc": "ES6061729604",
+          "duration": "PT3M42S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 La Madriguera Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06448034761590264,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/410298602",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "53031770",
+        "attributes": {
+          "title": "Centro Di Gravità Permanente",
+          "version": "Mix 2015",
+          "isrc": "ITUM71501134",
+          "duration": "PT3M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3606730875785794,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/53031770",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "66564982",
+        "attributes": {
+          "title": "Centro Di Gravità Permanente",
+          "version": "Live In Roma 2016",
+          "isrc": "ITUM71601092",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2016 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/66564982",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "74250130",
+        "attributes": {
+          "title": "Centro di gravità permanente",
+          "isrc": "USDY41731291",
+          "duration": "PT4M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2017 Vj Djmarco"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1733313763155196,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/74250130",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "119142816",
+          "attributes": {
+            "title": "Lode all'inviolato",
+            "isrc": "ITB001900440",
+            "duration": "PT3M8S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Sony Music Entertainment Italy S.p.a."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4081249237060547,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/119142816",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "119142812"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                },
+                {
+                  "type": "artists",
+                  "id": "6111359"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "119142825",
+          "attributes": {
+            "title": "E ti vengo a cercare",
+            "isrc": "ITB001900449",
+            "duration": "PT3M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Sony Music Entertainment Italy S.p.a."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4050455093383789,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/119142825",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "119142812"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                },
+                {
+                  "type": "artists",
+                  "id": "6111359"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "134190155",
+          "attributes": {
+            "title": "Centro Di Gravità Permanente",
+            "version": "Live 1988 / Remastered 2020",
+            "isrc": "ITUM72000116",
+            "duration": "PT3M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2020 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.29878610372543335,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/134190155",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "134190141"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "148133542",
+          "attributes": {
+            "title": "Centro De Gravedad",
+            "version": "Remastered 2020",
+            "isrc": "ITUM72000509",
+            "duration": "PT3M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2020 Universal Music Italia Srl, Universal Music Italia srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4523557126522064,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/148133542",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "148133541"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1540367",
+          "attributes": {
+            "title": "I Treni Di Tozeur",
+            "version": "Remastered / 2005",
+            "isrc": "ITD000500318",
+            "duration": "PT3M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.39681410809040335,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1540367",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1540355"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                },
+                {
+                  "type": "artists",
+                  "id": "12447"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "176779151",
+          "attributes": {
+            "title": "Centro Di Gravità Permanente",
+            "isrc": "ITUM72100022",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 Universal Music Italia Srl, Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.40049490066197074,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/176779151",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "176779143"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1769258",
+          "attributes": {
+            "title": "Centro di gravità permanente",
+            "version": "Live 2003",
+            "isrc": "ITM000300499",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2003 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.32810792326927185,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1769258",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1769232"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "189695770",
+          "attributes": {
+            "title": "Centro Di Gravità Permanente",
+            "version": "Remastered",
+            "isrc": "ITD000800101",
+            "duration": "PT3M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2008 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2714525100325209,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/189695770",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "189695744"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "20016902",
+          "attributes": {
+            "title": "Centro di gravità permanente",
+            "isrc": "ITS040500320",
+            "duration": "PT4M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Azzurra Music Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23558945953845978,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/20016902",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "20016841"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4062613"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "207527996",
+          "attributes": {
+            "title": "Centro Di Gravità Permanente",
+            "version": "Live",
+            "isrc": "IT0212101031",
+            "duration": "PT4M13S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 International Music And Arts"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472107434646057,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/207527996",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "207527965"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "33083"
+                },
+                {
+                  "type": "artists",
+                  "id": "4466893"
+                },
+                {
+                  "type": "artists",
+                  "id": "4605113"
+                },
+                {
+                  "type": "artists",
+                  "id": "4786157"
+                },
+                {
+                  "type": "artists",
+                  "id": "4677206"
+                },
+                {
+                  "type": "artists",
+                  "id": "4686227"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "215115853",
+          "attributes": {
+            "title": "Centro Di Gravità Permanente",
+            "isrc": "ITUM72100022",
+            "duration": "PT3M53S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 Universal Music Italia Srl, Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2651242877483851,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/215115853",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "215115845"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "225086774",
+          "attributes": {
+            "title": "Centro Di Gravita Permanente",
+            "isrc": "DEF088926010",
+            "duration": "PT3M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1989 Universal Music GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/225086774",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "225086761"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2035"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "232035286",
+          "attributes": {
+            "title": "Centro di gravità permanente",
+            "isrc": "ITZ042100089",
+            "duration": "PT4M38S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23254209756851196,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/232035286",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "232035279"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3937577"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2427597",
+          "attributes": {
+            "title": "Centro Di Gravità Permanente",
+            "isrc": "ITD009700146",
+            "duration": "PT2M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1997 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472299545137936,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2427597",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2427594"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3511588"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "24991830",
+          "attributes": {
+            "title": "Centro di gravità permanente (As Made Famous By Franco Battiato)",
+            "isrc": "GRHR11281202",
+            "duration": "PT5M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 Karaoke Experts"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04763224526674445,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/24991830",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "24991828"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3621052",
+          "attributes": {
+            "title": "Amore Che Vieni, Amore Che Val",
+            "isrc": "IT7009915990",
+            "duration": "PT2M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1999 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28105564985288506,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3621052",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3621042"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "410298602",
+          "attributes": {
+            "title": "Centro di gravità permanente",
+            "isrc": "ES6061729604",
+            "duration": "PT3M42S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 La Madriguera Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06448034761590264,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/410298602",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "410298596"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "88828339"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "53031770",
+          "attributes": {
+            "title": "Centro Di Gravità Permanente",
+            "version": "Mix 2015",
+            "isrc": "ITUM71501134",
+            "duration": "PT3M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3606730875785794,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/53031770",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "53031760"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "66564982",
+          "attributes": {
+            "title": "Centro Di Gravità Permanente",
+            "version": "Live In Roma 2016",
+            "isrc": "ITUM71601092",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2016 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09622494509875713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/66564982",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "66564966"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "74250130",
+          "attributes": {
+            "title": "Centro di gravità permanente",
+            "isrc": "USDY41731291",
+            "duration": "PT4M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2017 Vj Djmarco"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1733313763155196,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/74250130",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "74250129"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7490748"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "119142812",
+          "attributes": {
+            "title": "Torneremo Ancora",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-10-18",
+            "copyright": {
+              "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                },
+                {
+                  "type": "artists",
+                  "id": "6111359"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "134190141",
+          "attributes": {
+            "title": "Giubbe Rosse (Deluxe 30th Anniversary Live & Remastered Edition / Remastered 2020)",
+            "albumType": "ALBUM",
+            "releaseDate": "1989-01-01",
+            "copyright": {
+              "text": "© 2020 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Deluxe 30th Anniversary Live & Remastered Edition / Remastered 2020"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "148133541",
+          "attributes": {
+            "title": "Ecos De Danzas Sufi (Remastered 2020)",
+            "albumType": "ALBUM",
+            "releaseDate": "1985-01-01",
+            "copyright": {
+              "text": "© 2020 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Remastered 2020"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1540355",
+          "attributes": {
+            "title": "Alice: The Best Of Platinum",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-01-01",
+            "copyright": {
+              "text": "© 2007 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12447"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "176779143",
+          "attributes": {
+            "title": "La Voce Del Padrone (40th Anniversary Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "© 1981 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1769232",
+          "attributes": {
+            "title": "Last Summer Dance - Live",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-10-24",
+            "copyright": {
+              "text": "(P) 2003 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "189695744",
+          "attributes": {
+            "title": "La Dolce Vita",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-07-09",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "20016841",
+          "attributes": {
+            "title": "Italian Top Collection! The Best Ever Songs... in Jazz (Azzurro, Nel blu dipinto di blu, Ti amo, La vita è bella, Come saprei, Albachiara...)",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-01-29",
+            "copyright": {
+              "text": "Blue Music Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Azzurro, Nel blu dipinto di blu, Ti amo, La vita è bella, Come saprei, Albachiara..."
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4062613"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "207527965",
+          "attributes": {
+            "title": "Invito Al Viaggio - Concerto Per Franco Battiato (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-12-03",
+            "copyright": {
+              "text": "© 2021 International Music And Arts srl, Distributed by Universal Music Italia srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "215115845",
+          "attributes": {
+            "title": "Correnti Gravitazionali",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-02-04",
+            "copyright": {
+              "text": "© 2022 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "225086761",
+          "attributes": {
+            "title": "Una Storia Inventata (Eine erfundene Geschichte)",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-04-22",
+            "copyright": {
+              "text": "© 1989 Universal Music GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2035"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "232035279",
+          "attributes": {
+            "title": "BAR DEL SOLE",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-06-10",
+            "copyright": {
+              "text": "© 2022 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3937577"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2427594",
+          "attributes": {
+            "title": "Neri Per Caso",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-11-10",
+            "copyright": {
+              "text": "© 1997 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3511588"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "24991828",
+          "attributes": {
+            "title": "Rock all’Italiana – Karaoke Energia Pura",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-05-09",
+            "copyright": {
+              "text": "(C) 2012 Karaoke Experts"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3621042",
+          "attributes": {
+            "title": "Fleurs",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-11-06",
+            "copyright": {
+              "text": "© 1999 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "410298596",
+          "attributes": {
+            "title": "Non Ho L’età",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-03-03",
+            "copyright": {
+              "text": "(C) 2017 La Madriguera Records"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "88828339"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "53031760",
+          "attributes": {
+            "title": "Anthology - Le Nostre Anime",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-11-13",
+            "copyright": {
+              "text": "© 2015 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "66564966",
+          "attributes": {
+            "title": "Live In Roma",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-11-04",
+            "copyright": {
+              "text": "© 2016 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6063"
+                },
+                {
+                  "type": "artists",
+                  "id": "12447"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "74250129",
+          "attributes": {
+            "title": "Centro di gravità permanente",
+            "albumType": "SINGLE",
+            "releaseDate": "2017-05-10",
+            "copyright": {
+              "text": "2017 Vj Djmarco"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7490748"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "12447",
+          "attributes": {
+            "name": "Alice"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2035",
+          "attributes": {
+            "name": "Milva"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "33083",
+          "attributes": {
+            "name": "Carmen Consoli"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3511588",
+          "attributes": {
+            "name": "Neri Per Caso"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3937577",
+          "attributes": {
+            "name": "Raphael Gualazzi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4062613",
+          "attributes": {
+            "name": "Massimo Faraò Trio"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4148446",
+          "attributes": {
+            "name": "Karaoke Experts Band"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4466893",
+          "attributes": {
+            "name": "Colapesce"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4605113",
+          "attributes": {
+            "name": "Dimartino"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4677206",
+          "attributes": {
+            "name": "Luca Madonia"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4686227",
+          "attributes": {
+            "name": "Mario Incudine"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4786157",
+          "attributes": {
+            "name": "Giovanni Caccamo"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6063",
+          "attributes": {
+            "name": "Franco Battiato"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6111359",
+          "attributes": {
+            "name": "Royal Philharmonic Concert Orchestra"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7490748",
+          "attributes": {
+            "name": "Vj DjMarco"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "88828339",
+          "attributes": {
+            "name": "vega"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "119142816",
+        "attributes": {
+          "title": "Lode all'inviolato",
+          "isrc": "ITB001900440",
+          "duration": "PT3M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.a."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4081249237060547,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/119142816",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "119142812"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "6063"
+              },
+              {
+                "type": "artists",
+                "id": "6111359"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "119142812",
+        "attributes": {
+          "title": "Torneremo Ancora",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-10-18",
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "6063"
+              },
+              {
+                "type": "artists",
+                "id": "6111359"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "6063",
+        "attributes": {
+          "name": "Franco Battiato"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "6111359",
+        "attributes": {
+          "name": "Royal Philharmonic Concert Orchestra"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2051 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Cerrone",
+    "title": "Love in C Minor"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "3RCZHRlyG14TBoTAe0yTJXrFBOfoVvwaHAfAgl5gjwTOxWJaF1qd4ULV3tJkM7WHi",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "147754573"
+              },
+              {
+                "type": "tracks",
+                "id": "82992837"
+              },
+              {
+                "type": "tracks",
+                "id": "81656575"
+              },
+              {
+                "type": "tracks",
+                "id": "396940378"
+              },
+              {
+                "type": "tracks",
+                "id": "82992851"
+              },
+              {
+                "type": "tracks",
+                "id": "226282765"
+              },
+              {
+                "type": "tracks",
+                "id": "226364062"
+              },
+              {
+                "type": "tracks",
+                "id": "226552128"
+              },
+              {
+                "type": "tracks",
+                "id": "304359806"
+              },
+              {
+                "type": "tracks",
+                "id": "468910168"
+              },
+              {
+                "type": "tracks",
+                "id": "226282837"
+              },
+              {
+                "type": "tracks",
+                "id": "226282835"
+              },
+              {
+                "type": "tracks",
+                "id": "226282836"
+              },
+              {
+                "type": "tracks",
+                "id": "304359805"
+              },
+              {
+                "type": "tracks",
+                "id": "226282738"
+              },
+              {
+                "type": "tracks",
+                "id": "226282839"
+              },
+              {
+                "type": "tracks",
+                "id": "226498090"
+              },
+              {
+                "type": "tracks",
+                "id": "81656577"
+              },
+              {
+                "type": "tracks",
+                "id": "304359809"
+              },
+              {
+                "type": "tracks",
+                "id": "356311856"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/3RCZHRlyG14TBoTAe0yTJXrFBOfoVvwaHAfAgl5gjwTOxWJaF1qd4ULV3tJkM7WHi/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "147754573",
+        "attributes": {
+          "title": "Love in C Minor",
+          "isrc": "FRF887600180",
+          "duration": "PT16M14S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30968181946515116,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147754573",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282738",
+        "attributes": {
+          "title": "Love In C Minor",
+          "version": "David Morales Remix",
+          "isrc": "FR0D02200018",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Preference under exclusive licence to Because Music "
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282738",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282765",
+        "attributes": {
+          "title": "Love in C Minor",
+          "isrc": "FR0D02200069",
+          "duration": "PT4M26S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282765",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282835",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "MDZ Love Sequence",
+          "isrc": "FR0D02200049",
+          "duration": "PT8M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1445508599281311,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282835",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282836",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "MDZ Love Edit",
+          "isrc": "FR0D02200050",
+          "duration": "PT4M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1403350681066513,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282836",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282837",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "MDZ Love Change Sequences",
+          "isrc": "FR0D02200051",
+          "duration": "PT4M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16685376319897638,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282837",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282839",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "Def Dub Mix",
+          "isrc": "FR0D02200053",
+          "duration": "PT8M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282839",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226364062",
+        "attributes": {
+          "title": "Love in C Minor",
+          "isrc": "FR0D02200096",
+          "duration": "PT4M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21727240085601807,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226364062",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226498090",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "Live",
+          "isrc": "FR0D02200035",
+          "duration": "PT3M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11167412251234055,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226498090",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226552128",
+        "attributes": {
+          "title": "Love in C Minor",
+          "isrc": "FR0D02200168",
+          "duration": "PT4M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06412480424130643,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226552128",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "304359805",
+        "attributes": {
+          "title": "Love In C Minor",
+          "version": "Franc Moody Remix",
+          "isrc": "FR0D02300070",
+          "duration": "PT3M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2421196356214818,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/304359805",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "304359806",
+        "attributes": {
+          "title": "Love In C Minor",
+          "version": "Dimitri From Paris Remix",
+          "isrc": "FR0D02200247",
+          "duration": "PT2M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16362147740681618,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/304359806",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "304359809",
+        "attributes": {
+          "title": "Love In C Minor",
+          "version": "Franc Moody Remix Extended",
+          "isrc": "FR0D02300066",
+          "duration": "PT4M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10651831690147807,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/304359809",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "356311856",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "Franc Moody Remix",
+          "isrc": "FR0D02300070",
+          "duration": "PT3M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06763970147036968,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/356311856",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "396940378",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "Symphonic Version",
+          "isrc": "FR0D02400021",
+          "duration": "PT4M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2492771722004983,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/396940378",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "468910168",
+        "attributes": {
+          "title": "Love in \"C\" Minor",
+          "isrc": "USA2P2557447",
+          "duration": "PT3M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© 2025 GBM Musica e motori"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06745345890522003,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/468910168",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "81656575",
+        "attributes": {
+          "title": "Love in C Minor",
+          "isrc": "FR0D01700041",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2916332797911986,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/81656575",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "81656577",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "Outro",
+          "isrc": "FR0D01700043",
+          "duration": "PT3M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15145192518477504,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/81656577",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "82992837",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "Edit",
+          "isrc": "FR0D07600030",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Préférence Prod under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.29877208463183047,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/82992837",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "82992851",
+        "attributes": {
+          "title": "Love in C Minor",
+          "version": "Dimitri From Paris Remix",
+          "isrc": "FR0D01400100",
+          "duration": "PT8M18S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Préférence Prod under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23367821046942444,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/82992851",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "147754573",
+          "attributes": {
+            "title": "Love in C Minor",
+            "isrc": "FRF887600180",
+            "duration": "PT16M14S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.30968181946515116,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147754573",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147754572"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282738",
+          "attributes": {
+            "title": "Love In C Minor",
+            "version": "David Morales Remix",
+            "isrc": "FR0D02200018",
+            "duration": "PT3M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Preference under exclusive licence to Because Music "
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0644018833628713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282738",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282734"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282765",
+          "attributes": {
+            "title": "Love in C Minor",
+            "isrc": "FR0D02200069",
+            "duration": "PT4M26S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0644018833628713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282765",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282756"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282835",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "MDZ Love Sequence",
+            "isrc": "FR0D02200049",
+            "duration": "PT8M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1445508599281311,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282835",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282836",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "MDZ Love Edit",
+            "isrc": "FR0D02200050",
+            "duration": "PT4M8S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1403350681066513,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282836",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282837",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "MDZ Love Change Sequences",
+            "isrc": "FR0D02200051",
+            "duration": "PT4M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16685376319897638,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282837",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282839",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "Def Dub Mix",
+            "isrc": "FR0D02200053",
+            "duration": "PT8M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0644018833628713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282839",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226364062",
+          "attributes": {
+            "title": "Love in C Minor",
+            "isrc": "FR0D02200096",
+            "duration": "PT4M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21727240085601807,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226364062",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226364055"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226498090",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "Live",
+            "isrc": "FR0D02200035",
+            "duration": "PT3M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11167412251234055,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226498090",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226498085"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226552128",
+          "attributes": {
+            "title": "Love in C Minor",
+            "isrc": "FR0D02200168",
+            "duration": "PT4M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06412480424130643,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226552128",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226552116"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "304359805",
+          "attributes": {
+            "title": "Love In C Minor",
+            "version": "Franc Moody Remix",
+            "isrc": "FR0D02300070",
+            "duration": "PT3M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2421196356214818,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/304359805",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "304359804"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "7909852"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "304359806",
+          "attributes": {
+            "title": "Love In C Minor",
+            "version": "Dimitri From Paris Remix",
+            "isrc": "FR0D02200247",
+            "duration": "PT2M51S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16362147740681618,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/304359806",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "304359804"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "304359809",
+          "attributes": {
+            "title": "Love In C Minor",
+            "version": "Franc Moody Remix Extended",
+            "isrc": "FR0D02300066",
+            "duration": "PT4M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10651831690147807,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/304359809",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "304359804"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "7909852"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "356311856",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "Franc Moody Remix",
+            "isrc": "FR0D02300070",
+            "duration": "PT3M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06763970147036968,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/356311856",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "356311851"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "396940378",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "Symphonic Version",
+            "isrc": "FR0D02400021",
+            "duration": "PT4M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2492771722004983,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/396940378",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "396940369"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "468910168",
+          "attributes": {
+            "title": "Love in \"C\" Minor",
+            "isrc": "USA2P2557447",
+            "duration": "PT3M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "© 2025 GBM Musica e motori"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06745345890522003,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/468910168",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "468910161"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "81656575",
+          "attributes": {
+            "title": "Love in C Minor",
+            "isrc": "FR0D01700041",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2916332797911986,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/81656575",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "81656574"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "16056"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "81656577",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "Outro",
+            "isrc": "FR0D01700043",
+            "duration": "PT3M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15145192518477504,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/81656577",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "81656574"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "16056"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "82992837",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "Edit",
+            "isrc": "FR0D07600030",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.29877208463183047,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/82992837",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "82992834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "82992851",
+          "attributes": {
+            "title": "Love in C Minor",
+            "version": "Dimitri From Paris Remix",
+            "isrc": "FR0D01400100",
+            "duration": "PT8M18S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23367821046942444,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/82992851",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "82992834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "147754572",
+          "attributes": {
+            "title": "Love in C Minor",
+            "albumType": "EP",
+            "releaseDate": "1976-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226282734",
+          "attributes": {
+            "title": "Best of Remixes",
+            "albumType": "ALBUM",
+            "releaseDate": "1995-01-01",
+            "copyright": {
+              "text": "Malligator Preference under exclusive licence to Because Music "
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226282756",
+          "attributes": {
+            "title": "Addict",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226282834",
+          "attributes": {
+            "title": "Love in C Minor (Remixes)",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226364055",
+          "attributes": {
+            "title": "Celebrate ! (Live A L'Olympia)",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226498085",
+          "attributes": {
+            "title": "Hysteria Party (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226552116",
+          "attributes": {
+            "title": "Love Ritual",
+            "albumType": "ALBUM",
+            "releaseDate": "2008-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "304359804",
+          "attributes": {
+            "title": "Love In C Minor (Franc Moody Remix)",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-07-26",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "7909852"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "356311851",
+          "attributes": {
+            "title": "Discoset 1",
+            "albumType": "EP",
+            "releaseDate": "2024-04-24",
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "396940369",
+          "attributes": {
+            "title": "Disco Symphony",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-02-21",
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "468910161",
+          "attributes": {
+            "title": "Hit Parade - International",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-10-23",
+            "copyright": {
+              "text": "© 2025 GBM Musica e motori"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "81656574",
+          "attributes": {
+            "title": "Cerrone by Bob Sinclar",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-07-03",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "16056"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "82992834",
+          "attributes": {
+            "title": "The Best of Cerrone Productions",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-12-01",
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16056",
+          "attributes": {
+            "name": "Bob Sinclar"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "30159",
+          "attributes": {
+            "name": "Cerrone"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7909852",
+          "attributes": {
+            "name": "Franc Moody"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "147754573",
+        "attributes": {
+          "title": "Love in C Minor",
+          "isrc": "FRF887600180",
+          "duration": "PT16M14S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30968181946515116,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147754573",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "147754572"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "30159"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "304359807",
+        "attributes": {
+          "title": "Love In C Minor",
+          "isrc": "FRF887600180",
+          "duration": "PT16M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11944214869292115,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/304359807",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "304359804"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "30159"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "147754572",
+        "attributes": {
+          "title": "Love in C Minor",
+          "albumType": "EP",
+          "releaseDate": "1976-01-01",
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "30159"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "304359804",
+        "attributes": {
+          "title": "Love In C Minor (Franc Moody Remix)",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-07-26",
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "30159"
+              },
+              {
+                "type": "artists",
+                "id": "7909852"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "30159",
+        "attributes": {
+          "name": "Cerrone"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "7909852",
+        "attributes": {
+          "name": "Franc Moody"
+        }
+      }
+    ]
+  }
+}

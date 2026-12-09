@@ -1,0 +1,2285 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Gianna Nannini",
+    "title": "Bello e impossibile"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "1NoSAT2bpj9uUwaRFy9YxQrfZnlWNoFZD7w8LN7pSqnsqKnreZWDm7TKY7i6FQkV84okqQw9GcLxFsd3",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "523996601"
+              },
+              {
+                "type": "tracks",
+                "id": "575697037"
+              },
+              {
+                "type": "tracks",
+                "id": "523996673"
+              },
+              {
+                "type": "tracks",
+                "id": "4101396"
+              },
+              {
+                "type": "tracks",
+                "id": "150210063"
+              },
+              {
+                "type": "tracks",
+                "id": "11657843"
+              },
+              {
+                "type": "tracks",
+                "id": "150210064"
+              },
+              {
+                "type": "tracks",
+                "id": "24978048"
+              },
+              {
+                "type": "tracks",
+                "id": "574493167"
+              },
+              {
+                "type": "tracks",
+                "id": "93894650"
+              },
+              {
+                "type": "tracks",
+                "id": "218447549"
+              },
+              {
+                "type": "tracks",
+                "id": "574493185"
+              },
+              {
+                "type": "tracks",
+                "id": "149115945"
+              },
+              {
+                "type": "tracks",
+                "id": "314895271"
+              },
+              {
+                "type": "tracks",
+                "id": "554236324"
+              },
+              {
+                "type": "tracks",
+                "id": "444089579"
+              },
+              {
+                "type": "tracks",
+                "id": "352662401"
+              },
+              {
+                "type": "tracks",
+                "id": "431929490"
+              },
+              {
+                "type": "tracks",
+                "id": "3037423"
+              },
+              {
+                "type": "tracks",
+                "id": "265340588"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/1NoSAT2bpj9uUwaRFy9YxQrfZnlWNoFZD7w8LN7pSqnsqKnreZWDm7TKY7i6FQkV84okqQw9GcLxFsd3/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "11657843",
+        "attributes": {
+          "title": "Bello E Impossibile (Cover Version)",
+          "isrc": "ITS049600004",
+          "duration": "PT4M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2000 Azzurra Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12289673580023334,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11657843",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "149115945",
+        "attributes": {
+          "title": "Verboten gut vs. Bello e impossibile",
+          "isrc": "DEUM72004305",
+          "duration": "PT3M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "A Polydor recording; ℗ 2020 Universal Music GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472423091485788,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/149115945",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "150210063",
+        "attributes": {
+          "title": "Un'Estate Italiana (Notti Magiche)",
+          "version": "Stadio Version",
+          "isrc": "ITZ049900408",
+          "duration": "PT4M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1989 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.41912510994173374,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/150210063",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "150210064",
+        "attributes": {
+          "title": "Un'Estate Italiana (Notti Magiche)",
+          "isrc": "ITZ040000602",
+          "duration": "PT4M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1990 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5179902215415046,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/150210064",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218447549",
+        "attributes": {
+          "title": "Bello e impossibile (Originally Performed By Gianna Nannini)",
+          "isrc": "ITE018903868",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2011 Nar International"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03421316483239626,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218447549",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "24978048",
+        "attributes": {
+          "title": "Bello e impossibile (As Made Famous By Gianna Nannini)",
+          "isrc": "GRHR11276106",
+          "duration": "PT4M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Karaoke Experts"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04621705412864685,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/24978048",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "265340588",
+        "attributes": {
+          "title": "Ok. Respira",
+          "isrc": "ITF0C2200009",
+          "duration": "PT2M42S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 Double Trouble Club Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4930179715156555,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/265340588",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3037423",
+        "attributes": {
+          "title": "Un' Estate Italiana",
+          "version": "Feat. Edoardo Bennato",
+          "isrc": "IT8019000400",
+          "duration": "PT4M26S",
+          "mediaTags": [],
+          "accessType": "PUBLIC",
+          "popularity": 0.3633867293912317,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3037423",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "314895271",
+        "attributes": {
+          "title": "Bello e Impossibile (made popular by Gianna Nannini) [backing version]",
+          "isrc": "USSYS1086451",
+          "duration": "PT4M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Sybersound Records, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0621783472597599,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/314895271",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "352662401",
+        "attributes": {
+          "title": "Silenzio",
+          "isrc": "ITDU92300002",
+          "duration": "PT2M53S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "A Columbia release (P) 2024 GNG Musica srl under exclusive license to Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24010545192737748,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/352662401",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4101396",
+        "attributes": {
+          "title": "Bello e impossibile",
+          "isrc": "DEU240808637",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Membran Music Ltd"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21520791391376237,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4101396",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "431929490",
+        "attributes": {
+          "title": "Bello E Impossibile",
+          "isrc": "NLT2H2500447",
+          "duration": "PT2M28S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Gianna Nannini"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09673389571757067,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/431929490",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "444089579",
+        "attributes": {
+          "title": "BELLO E IMPOSSIBILE",
+          "isrc": "QMBZ92588692",
+          "duration": "PT1M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 suprime:records / courtsey of Telamo Musik"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08786318741784482,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/444089579",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "523996601",
+        "attributes": {
+          "title": "Bello e impossibile",
+          "isrc": "ITB000900808",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1986 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.416418706425354,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/523996601",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "523996673",
+        "attributes": {
+          "title": "Bello e impossibile",
+          "version": "Live 1990",
+          "isrc": "ITB000900916",
+          "duration": "PT3M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1991 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2625089425477357,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/523996673",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "554236324",
+        "attributes": {
+          "title": "MERAVIGLIOSO ERRORE",
+          "isrc": "ITDU92600004",
+          "duration": "PT3M29S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 2026 GNG Musica s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06720000885022039,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/554236324",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574493167",
+        "attributes": {
+          "title": "Meraviglioso errore",
+          "version": "Acoustic Version",
+          "isrc": "ITDU92600005",
+          "duration": "PT3M29S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2026 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4985921087072239,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574493167",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574493185",
+        "attributes": {
+          "title": "Ragazzo dell'Europa",
+          "isrc": "ITB000900782",
+          "duration": "PT3M34S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1982 GNG Musica s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4985921087072239,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574493185",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "575697037",
+        "attributes": {
+          "title": "Bello e impossibile",
+          "isrc": "ITDU92600032",
+          "duration": "PT4M41S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 1986 GNG Musica s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4985921087072239,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/575697037",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "93894650",
+        "attributes": {
+          "title": "Complici",
+          "isrc": "ITB001800429",
+          "duration": "PT3M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2018 Sony Music Entertainment Italy S.p.a."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27523167506174123,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/93894650",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "11657843",
+          "attributes": {
+            "title": "Bello E Impossibile (Cover Version)",
+            "isrc": "ITS049600004",
+            "duration": "PT4M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2000 Azzurra Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12289673580023334,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11657843",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11657834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4387561"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "149115945",
+          "attributes": {
+            "title": "Verboten gut vs. Bello e impossibile",
+            "isrc": "DEUM72004305",
+            "duration": "PT3M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "A Polydor recording; ℗ 2020 Universal Music GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472423091485788,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/149115945",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "149115944"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4922323"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "150210063",
+          "attributes": {
+            "title": "Un'Estate Italiana (Notti Magiche)",
+            "version": "Stadio Version",
+            "isrc": "ITZ049900408",
+            "duration": "PT4M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1989 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.41912510994173374,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/150210063",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "150210062"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                },
+                {
+                  "type": "artists",
+                  "id": "2411"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "150210064",
+          "attributes": {
+            "title": "Un'Estate Italiana (Notti Magiche)",
+            "isrc": "ITZ040000602",
+            "duration": "PT4M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1990 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5179902215415046,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/150210064",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "150210062"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2411"
+                },
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218447549",
+          "attributes": {
+            "title": "Bello e impossibile (Originally Performed By Gianna Nannini)",
+            "isrc": "ITE018903868",
+            "duration": "PT4M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2011 Nar International"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03421316483239626,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218447549",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218447548"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "24978048",
+          "attributes": {
+            "title": "Bello e impossibile (As Made Famous By Gianna Nannini)",
+            "isrc": "GRHR11276106",
+            "duration": "PT4M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 Karaoke Experts"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04621705412864685,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/24978048",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "24978042"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4200479"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "265340588",
+          "attributes": {
+            "title": "Ok. Respira",
+            "isrc": "ITF0C2200009",
+            "duration": "PT2M42S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 Double Trouble Club Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4930179715156555,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/265340588",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "265340586"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3554299"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3037423",
+          "attributes": {
+            "title": "Un' Estate Italiana",
+            "version": "Feat. Edoardo Bennato",
+            "isrc": "IT8019000400",
+            "duration": "PT4M26S",
+            "mediaTags": [],
+            "accessType": "PUBLIC",
+            "popularity": 0.3633867293912317,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3037423",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3037411"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "314895271",
+          "attributes": {
+            "title": "Bello e Impossibile (made popular by Gianna Nannini) [backing version]",
+            "isrc": "USSYS1086451",
+            "duration": "PT4M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Sybersound Records, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0621783472597599,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/314895271",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "314895185"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "41664947"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "352662401",
+          "attributes": {
+            "title": "Silenzio",
+            "isrc": "ITDU92300002",
+            "duration": "PT2M53S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "A Columbia release (P) 2024 GNG Musica srl under exclusive license to Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24010545192737748,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/352662401",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "352662398"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4101396",
+          "attributes": {
+            "title": "Bello e impossibile",
+            "isrc": "DEU240808637",
+            "duration": "PT4M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Membran Music Ltd"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21520791391376237,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4101396",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4101394"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3709151"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "431929490",
+          "attributes": {
+            "title": "Bello E Impossibile",
+            "isrc": "NLT2H2500447",
+            "duration": "PT2M28S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Gianna Nannini"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09673389571757067,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/431929490",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "431929489"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5666509"
+                },
+                {
+                  "type": "artists",
+                  "id": "24527277"
+                },
+                {
+                  "type": "artists",
+                  "id": "5959459"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "444089579",
+          "attributes": {
+            "title": "BELLO E IMPOSSIBILE",
+            "isrc": "QMBZ92588692",
+            "duration": "PT1M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 suprime:records / courtsey of Telamo Musik"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08786318741784482,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/444089579",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "444089578"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4620583"
+                },
+                {
+                  "type": "artists",
+                  "id": "24607"
+                },
+                {
+                  "type": "artists",
+                  "id": "85909168"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "523996601",
+          "attributes": {
+            "title": "Bello e impossibile",
+            "isrc": "ITB000900808",
+            "duration": "PT4M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1986 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.416418706425354,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/523996601",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "523996597"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "523996673",
+          "attributes": {
+            "title": "Bello e impossibile",
+            "version": "Live 1990",
+            "isrc": "ITB000900916",
+            "duration": "PT3M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1991 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2625089425477357,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/523996673",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "523996665"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "554236324",
+          "attributes": {
+            "title": "MERAVIGLIOSO ERRORE",
+            "isrc": "ITDU92600004",
+            "duration": "PT3M29S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 2026 GNG Musica s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06720000885022039,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/554236324",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "554236323"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574493167",
+          "attributes": {
+            "title": "Meraviglioso errore",
+            "version": "Acoustic Version",
+            "isrc": "ITDU92600005",
+            "duration": "PT3M29S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2026 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4985921087072239,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574493167",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574493166"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574493185",
+          "attributes": {
+            "title": "Ragazzo dell'Europa",
+            "isrc": "ITB000900782",
+            "duration": "PT3M34S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1982 GNG Musica s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4985921087072239,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574493185",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574493166"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "575697037",
+          "attributes": {
+            "title": "Bello e impossibile",
+            "isrc": "ITDU92600032",
+            "duration": "PT4M41S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 1986 GNG Musica s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4985921087072239,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/575697037",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "575697019"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "93894650",
+          "attributes": {
+            "title": "Complici",
+            "isrc": "ITB001800429",
+            "duration": "PT3M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2018 Sony Music Entertainment Italy S.p.a."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27523167506174123,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/93894650",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "93894649"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3642476"
+                },
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "11657834",
+          "attributes": {
+            "title": "Per Dirti Che Ti Amo",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-01-15",
+            "copyright": {
+              "text": "2000 Azzurra Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3656265"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "149115944",
+          "attributes": {
+            "title": "Verboten gut vs. Bello e impossibile",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-07-25",
+            "copyright": {
+              "text": "© 2020 Universal Music GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4922323"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "150210062",
+          "attributes": {
+            "title": "Un'Estate Italiana (Notti Magiche)",
+            "albumType": "SINGLE",
+            "releaseDate": "1990-01-01",
+            "copyright": {
+              "text": "© 1989 Sugar s.r.l., Distributed by Universal Music Italy Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                },
+                {
+                  "type": "artists",
+                  "id": "2411"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218447548",
+          "attributes": {
+            "title": "Basi Musicali San Valentino 2011 (Backing Tracks)",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-02-09",
+            "copyright": {
+              "text": "© 2011 Nar International"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "24978042",
+          "attributes": {
+            "title": "Karaoke Cinema Italiano – Colonne Sonore Famosissime",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-04-09",
+            "copyright": {
+              "text": "(C) 2012 Karaoke Experts"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "265340586",
+          "attributes": {
+            "title": "Ok. Respira",
+            "albumType": "SINGLE",
+            "releaseDate": "2022-12-08",
+            "copyright": {
+              "text": "© 2022 Double Trouble Club Srl, under exclusive license to Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3554299"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3037411",
+          "attributes": {
+            "title": "Italia I Våre Hjerter",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-01-01",
+            "copyright": {
+              "text": "(C) 2009 Universal Music A/S"
+            },
+            "mediaTags": [],
+            "version": ""
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "314895185",
+          "attributes": {
+            "title": "Italian Hits 1 - Party Tyme (Italian Backing Versions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-09-08",
+            "copyright": {
+              "text": "© 2023 Sybersound Records, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Italian Backing Versions"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "41664947"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "352662398",
+          "attributes": {
+            "title": "Sei nel l'anima",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-03-22",
+            "copyright": {
+              "text": "A Columbia release (P) 2024 GNG Musica srl under exclusive license to Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4101394",
+          "attributes": {
+            "title": "Canzone Italiana Vol. 1 (Coverversions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-07-09",
+            "copyright": {
+              "text": "Membran Music Ltd."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3709151"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "431929489",
+          "attributes": {
+            "title": "Bello E Impossibile",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-05-30",
+            "copyright": {
+              "text": "Gianna Nannini"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5666509"
+                },
+                {
+                  "type": "artists",
+                  "id": "24527277"
+                },
+                {
+                  "type": "artists",
+                  "id": "5959459"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "444089578",
+          "attributes": {
+            "title": "BELLO E IMPOSSIBILE",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-07-11",
+            "copyright": {
+              "text": "(C) 2025 suprime:records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4620583"
+                },
+                {
+                  "type": "artists",
+                  "id": "24607"
+                },
+                {
+                  "type": "artists",
+                  "id": "85909168"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "523996597",
+          "attributes": {
+            "title": "Profumo",
+            "albumType": "ALBUM",
+            "releaseDate": "1986-01-01",
+            "copyright": {
+              "text": "© 1986 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "523996665",
+          "attributes": {
+            "title": "Giannissima",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-01-01",
+            "copyright": {
+              "text": "© 1991 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "554236323",
+          "attributes": {
+            "title": "MERAVIGLIOSO ERRORE",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-08-27",
+            "copyright": {
+              "text": "© 2026 GNG Musica s.r.l., under exclusive license to Universal italia Srl"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574493166",
+          "attributes": {
+            "title": "GIANNAGOLD",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-11-13",
+            "copyright": {
+              "text": "© 2026 GNG Musica s.r.l., under exclusive license to Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "575697019",
+          "attributes": {
+            "title": "GIANNAGOLD",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-11-13",
+            "copyright": {
+              "text": "© 2026 GNG Musica s.r.l., under exclusive license to Universal italia Srl"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "93894649",
+          "attributes": {
+            "title": "Complici",
+            "albumType": "SINGLE",
+            "releaseDate": "2018-08-24",
+            "copyright": {
+              "text": "(P) 2018 Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3642476"
+                },
+                {
+                  "type": "artists",
+                  "id": "1866"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "1866",
+          "attributes": {
+            "name": "Gianna Nannini"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2411",
+          "attributes": {
+            "name": "Edoardo Bennato"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "24527277",
+          "attributes": {
+            "name": "AUGUSTKID"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "24607",
+          "attributes": {
+            "name": "Groove Coverage"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3554299",
+          "attributes": {
+            "name": "Elodie"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3642476",
+          "attributes": {
+            "name": "Enrico Nigiotti"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3656265",
+          "attributes": {
+            "name": "A.M.P."
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3709151",
+          "attributes": {
+            "name": "A Tribute To Gianna Nanini"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4148446",
+          "attributes": {
+            "name": "Karaoke Experts Band"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "41664947",
+          "attributes": {
+            "name": "Party Tyme"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4200479",
+          "attributes": {
+            "name": "Karaoke Experts"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4387561",
+          "attributes": {
+            "name": "F Pianigiani & Gianna Nannini"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4620583",
+          "attributes": {
+            "name": "Djane Housekat"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4626539",
+          "attributes": {
+            "name": "ALTA MAREA"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4922323",
+          "attributes": {
+            "name": "Beatrice Egli"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5666509",
+          "attributes": {
+            "name": "Dito"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5959459",
+          "attributes": {
+            "name": "Danny Suko"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "85909168",
+          "attributes": {
+            "name": "Sugar3abe"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "11657843",
+        "attributes": {
+          "title": "Bello E Impossibile (Cover Version)",
+          "isrc": "ITS049600004",
+          "duration": "PT4M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2000 Azzurra Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12289673580023334,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11657843",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11657834"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4387561"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "24916641",
+        "attributes": {
+          "title": "Bello e impossibile",
+          "isrc": "ITS049600004",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2010 Blue Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09815447538913893,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/24916641",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "24916627"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3656265"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "11657834",
+        "attributes": {
+          "title": "Per Dirti Che Ti Amo",
+          "albumType": "ALBUM",
+          "releaseDate": "2001-01-15",
+          "copyright": {
+            "text": "2000 Azzurra Music"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3656265"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "24916627",
+        "attributes": {
+          "title": "Bella Italia Vol. 2",
+          "albumType": "ALBUM",
+          "releaseDate": "2010-09-17",
+          "copyright": {
+            "text": "2010 Blue Music"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3656265",
+        "attributes": {
+          "name": "A.M.P."
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4387561",
+        "attributes": {
+          "name": "F Pianigiani & Gianna Nannini"
+        }
+      }
+    ]
+  }
+}

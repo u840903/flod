@@ -1,0 +1,2014 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Jean-Michel Jarre",
+    "title": "Zoolookologie"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "G7WcaTAbwsGFjsscSnV7mD9lytZxbEFyEhi1SFkvYMKAMVjepQiE7X0aJVdIwAMg4JMTQb",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "4415189"
+              },
+              {
+                "type": "tracks",
+                "id": "559389004"
+              },
+              {
+                "type": "tracks",
+                "id": "559390015"
+              },
+              {
+                "type": "tracks",
+                "id": "559420998"
+              },
+              {
+                "type": "tracks",
+                "id": "559418649"
+              },
+              {
+                "type": "tracks",
+                "id": "559418742"
+              },
+              {
+                "type": "tracks",
+                "id": "492301673"
+              },
+              {
+                "type": "tracks",
+                "id": "574105294"
+              },
+              {
+                "type": "tracks",
+                "id": "492301664"
+              },
+              {
+                "type": "tracks",
+                "id": "574105509"
+              },
+              {
+                "type": "tracks",
+                "id": "574105464"
+              },
+              {
+                "type": "tracks",
+                "id": "574105280"
+              },
+              {
+                "type": "tracks",
+                "id": "491550817"
+              },
+              {
+                "type": "tracks",
+                "id": "574105281"
+              },
+              {
+                "type": "tracks",
+                "id": "492301675"
+              },
+              {
+                "type": "tracks",
+                "id": "491550818"
+              },
+              {
+                "type": "tracks",
+                "id": "4415187"
+              },
+              {
+                "type": "tracks",
+                "id": "559418647"
+              },
+              {
+                "type": "tracks",
+                "id": "492335038"
+              },
+              {
+                "type": "tracks",
+                "id": "492335037"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/G7WcaTAbwsGFjsscSnV7mD9lytZxbEFyEhi1SFkvYMKAMVjepQiE7X0aJVdIwAMg4JMTQb/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "4415187",
+        "attributes": {
+          "title": "Zoolook",
+          "isrc": "FR14F8400220",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1984 Disques Dreyfus"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18287775880847487,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4415187",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4415189",
+        "attributes": {
+          "title": "Zoolookologie",
+          "isrc": "FR14F8400300",
+          "duration": "PT4M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1984 Disques Dreyfus"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23513816335956944,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4415189",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491550817",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43650782550593503,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550817",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491550818",
+        "attributes": {
+          "title": "Oxygène, Pt. 3",
+          "isrc": "FR45F1100070",
+          "duration": "PT3M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.37740859845875213,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550818",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301664",
+        "attributes": {
+          "title": "Oxygène, Pt. 1",
+          "isrc": "FR45F7600100",
+          "duration": "PT7M39S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.47688961316168216,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301664",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301673",
+        "attributes": {
+          "title": "Oxygène, Pt. 4",
+          "isrc": "FR45F1100080",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5841832517078245,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301673",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301675",
+        "attributes": {
+          "title": "Oxygène, Pt. 5",
+          "isrc": "FR45F1100090",
+          "duration": "PT10M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36703692816351335,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301675",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492335037",
+        "attributes": {
+          "title": "Équinoxe",
+          "version": "Pt. 4",
+          "isrc": "FR14F1100540",
+          "duration": "PT7M4S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3429962862742985,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492335037",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492335038",
+        "attributes": {
+          "title": "Équinoxe, Pt. 5",
+          "isrc": "FR14F7800260",
+          "duration": "PT4M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.38248776214045427,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492335038",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559389004",
+        "attributes": {
+          "title": "Zoolookologie",
+          "version": "Remastered 2018",
+          "isrc": "DEE861400726",
+          "duration": "PT4M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10084828501225099,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559389004",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559390015",
+        "attributes": {
+          "title": "Zoolookologie",
+          "version": "Remastered 2024",
+          "isrc": "FR0LO1800007",
+          "duration": "PT3M45S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2018 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.035243603800026245,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559390015",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418647",
+        "attributes": {
+          "title": "Zoolook",
+          "version": "Remastered 2015",
+          "isrc": "DEE861400724",
+          "duration": "PT3M53S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19410360619089595,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418647",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418649",
+        "attributes": {
+          "title": "Zoolookologie",
+          "version": "Remastered 2018",
+          "isrc": "DEE861400726",
+          "duration": "PT4M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12645760529642075,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418649",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418742",
+        "attributes": {
+          "title": "Zoolookologie",
+          "version": "Remastered 2024",
+          "isrc": "FR0LO1800007",
+          "duration": "PT3M45S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2018 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1907057497773208,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418742",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559420998",
+        "attributes": {
+          "title": "Zoolookologie",
+          "isrc": "FR0LO2400048",
+          "duration": "PT4M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2024 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03523126651585709,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559420998",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105280",
+        "attributes": {
+          "title": "Zero Gravity",
+          "version": "Notre-Dame Rework / Live",
+          "isrc": "UK9LA2000004",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710719586916462,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105280",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105281",
+        "attributes": {
+          "title": "Zero Gravity",
+          "version": "Binaural Headphone Mix / Live At Notre-Dame",
+          "isrc": "UK9LA2000024",
+          "duration": "PT4M47S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710719586916462,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105281",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105294",
+        "attributes": {
+          "title": "EPICA TAKE 2",
+          "isrc": "UK9LA2200051",
+          "duration": "PT5M34S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5712194386861429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105294",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105464",
+        "attributes": {
+          "title": "Stardust",
+          "isrc": "UK9LA1400116",
+          "duration": "PT4M36S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Music Affair Entertainment Limited, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710712630998255,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105464",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105509",
+        "attributes": {
+          "title": "Zero Gravity",
+          "version": "Notre-Dame Rework / Live",
+          "isrc": "UK9LA2000004",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5712194386861429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105509",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "4415187",
+          "attributes": {
+            "title": "Zoolook",
+            "isrc": "FR14F8400220",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1984 Disques Dreyfus"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.18287775880847487,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4415187",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4415184"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4415189",
+          "attributes": {
+            "title": "Zoolookologie",
+            "isrc": "FR14F8400300",
+            "duration": "PT4M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1984 Disques Dreyfus"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23513816335956944,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4415189",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4415184"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491550817",
+          "attributes": {
+            "title": "Oxygène, Pt. 2",
+            "isrc": "FR45F1100060",
+            "duration": "PT7M46S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43650782550593503,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550817",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491550818",
+          "attributes": {
+            "title": "Oxygène, Pt. 3",
+            "isrc": "FR45F1100070",
+            "duration": "PT3M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.37740859845875213,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550818",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301664",
+          "attributes": {
+            "title": "Oxygène, Pt. 1",
+            "isrc": "FR45F7600100",
+            "duration": "PT7M39S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.47688961316168216,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301664",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301673",
+          "attributes": {
+            "title": "Oxygène, Pt. 4",
+            "isrc": "FR45F1100080",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5841832517078245,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301673",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301675",
+          "attributes": {
+            "title": "Oxygène, Pt. 5",
+            "isrc": "FR45F1100090",
+            "duration": "PT10M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.36703692816351335,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301675",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492335037",
+          "attributes": {
+            "title": "Équinoxe",
+            "version": "Pt. 4",
+            "isrc": "FR14F1100540",
+            "duration": "PT7M4S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3429962862742985,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492335037",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492335033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492335038",
+          "attributes": {
+            "title": "Équinoxe, Pt. 5",
+            "isrc": "FR14F7800260",
+            "duration": "PT4M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.38248776214045427,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492335038",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492335033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559389004",
+          "attributes": {
+            "title": "Zoolookologie",
+            "version": "Remastered 2018",
+            "isrc": "DEE861400726",
+            "duration": "PT4M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10084828501225099,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559389004",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559388997"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559390015",
+          "attributes": {
+            "title": "Zoolookologie",
+            "version": "Remastered 2024",
+            "isrc": "FR0LO1800007",
+            "duration": "PT3M45S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2018 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.035243603800026245,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559390015",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559389999"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418647",
+          "attributes": {
+            "title": "Zoolook",
+            "version": "Remastered 2015",
+            "isrc": "DEE861400724",
+            "duration": "PT3M53S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19410360619089595,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418647",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418644"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418649",
+          "attributes": {
+            "title": "Zoolookologie",
+            "version": "Remastered 2018",
+            "isrc": "DEE861400726",
+            "duration": "PT4M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12645760529642075,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418649",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418644"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418742",
+          "attributes": {
+            "title": "Zoolookologie",
+            "version": "Remastered 2024",
+            "isrc": "FR0LO1800007",
+            "duration": "PT3M45S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2018 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1907057497773208,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418742",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418728"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559420998",
+          "attributes": {
+            "title": "Zoolookologie",
+            "isrc": "FR0LO2400048",
+            "duration": "PT4M18S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2024 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03523126651585709,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559420998",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559420992"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105280",
+          "attributes": {
+            "title": "Zero Gravity",
+            "version": "Notre-Dame Rework / Live",
+            "isrc": "UK9LA2000004",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710719586916462,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105280",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105279"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105281",
+          "attributes": {
+            "title": "Zero Gravity",
+            "version": "Binaural Headphone Mix / Live At Notre-Dame",
+            "isrc": "UK9LA2000024",
+            "duration": "PT4M47S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710719586916462,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105281",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105279"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105294",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "isrc": "UK9LA2200051",
+            "duration": "PT5M34S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5712194386861429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105294",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105293"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105464",
+          "attributes": {
+            "title": "Stardust",
+            "isrc": "UK9LA1400116",
+            "duration": "PT4M36S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Music Affair Entertainment Limited, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710712630998255,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105464",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105462"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "3521263"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105509",
+          "attributes": {
+            "title": "Zero Gravity",
+            "version": "Notre-Dame Rework / Live",
+            "isrc": "UK9LA2000004",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5712194386861429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105509",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105503"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "4415184",
+          "attributes": {
+            "title": "Zoolook",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-01-01",
+            "copyright": {
+              "text": "1984 Disques Dreyfus"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "491550815",
+          "attributes": {
+            "title": "Oxygène",
+            "albumType": "ALBUM",
+            "releaseDate": "1976-12-05",
+            "copyright": {
+              "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492301658",
+          "attributes": {
+            "title": "Oxygène",
+            "albumType": "ALBUM",
+            "releaseDate": "1976-12-05",
+            "copyright": {
+              "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492335033",
+          "attributes": {
+            "title": "Équinoxe",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559388997",
+          "attributes": {
+            "title": "Zoolook",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-01-01",
+            "copyright": {
+              "text": "© 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559389999",
+          "attributes": {
+            "title": "Planet Jarre",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-09-14",
+            "copyright": {
+              "text": "© 2018 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559418644",
+          "attributes": {
+            "title": "Zoolook",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-01-01",
+            "copyright": {
+              "text": "© 2015 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559418728",
+          "attributes": {
+            "title": "Planet Jarre",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-09-14",
+            "copyright": {
+              "text": "© 2018 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559420992",
+          "attributes": {
+            "title": "Zoolook (40th Anniversary)",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-01-01",
+            "copyright": {
+              "text": "© 2024 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "40th Anniversary"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105279",
+          "attributes": {
+            "title": "Zero Gravity (Live In Notre-Dame VR)",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live In Notre-Dame VR"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105293",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105462",
+          "attributes": {
+            "title": "Stardust",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2015 Music Affair Entertainment Limited, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "3521263"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105503",
+          "attributes": {
+            "title": "Zero Gravity (Live In Notre-Dame VR)",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live In Notre-Dame VR"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3521263",
+          "attributes": {
+            "name": "Armin Van Buuren"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3963778",
+          "attributes": {
+            "name": "Jean-Michel Jarre"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4352",
+          "attributes": {
+            "name": "Tangerine Dream"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6156988",
+          "attributes": {
+            "name": "French 79"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "4415187",
+        "attributes": {
+          "title": "Zoolook",
+          "isrc": "FR14F8400220",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1984 Disques Dreyfus"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18287775880847487,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4415187",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "4415184"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "4415184",
+        "attributes": {
+          "title": "Zoolook",
+          "albumType": "ALBUM",
+          "releaseDate": "1984-01-01",
+          "copyright": {
+            "text": "1984 Disques Dreyfus"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3963778",
+        "attributes": {
+          "name": "Jean-Michel Jarre"
+        }
+      }
+    ]
+  }
+}

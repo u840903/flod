@@ -1,0 +1,2063 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Umberto Tozzi",
+    "title": "Ti amo"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "B0rcSajEI5NmNemck5EoPxYOsleo288CfF6ZrONvhGDVrvydE3TF7xJoTf",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "181263099"
+              },
+              {
+                "type": "tracks",
+                "id": "187700553"
+              },
+              {
+                "type": "tracks",
+                "id": "71284377"
+              },
+              {
+                "type": "tracks",
+                "id": "218940494"
+              },
+              {
+                "type": "tracks",
+                "id": "71632758"
+              },
+              {
+                "type": "tracks",
+                "id": "81877871"
+              },
+              {
+                "type": "tracks",
+                "id": "218940434"
+              },
+              {
+                "type": "tracks",
+                "id": "81877895"
+              },
+              {
+                "type": "tracks",
+                "id": "121711486"
+              },
+              {
+                "type": "tracks",
+                "id": "188906767"
+              },
+              {
+                "type": "tracks",
+                "id": "445391637"
+              },
+              {
+                "type": "tracks",
+                "id": "4101414"
+              },
+              {
+                "type": "tracks",
+                "id": "181473181"
+              },
+              {
+                "type": "tracks",
+                "id": "472085664"
+              },
+              {
+                "type": "tracks",
+                "id": "3120864"
+              },
+              {
+                "type": "tracks",
+                "id": "71632768"
+              },
+              {
+                "type": "tracks",
+                "id": "384525645"
+              },
+              {
+                "type": "tracks",
+                "id": "181473163"
+              },
+              {
+                "type": "tracks",
+                "id": "187700552"
+              },
+              {
+                "type": "tracks",
+                "id": "181473161"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/B0rcSajEI5NmNemck5EoPxYOsleo288CfF6ZrONvhGDVrvydE3TF7xJoTf/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "121711486",
+        "attributes": {
+          "title": "Ti amo (Live)",
+          "isrc": "ITWFD1900028",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 Friends & Partners SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472299545137936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/121711486",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181263099",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6534274520033394,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181263099",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181473161",
+        "attributes": {
+          "title": "Donna amante mia",
+          "isrc": "ITR007600201",
+          "duration": "PT4M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 Sugar s.r.l., distributed by Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0892197242736772,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181473161",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181473163",
+        "attributes": {
+          "title": "Io camminerò",
+          "isrc": "ITR007600351",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 Sugar s.r.l., distributed by Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21170293333967005,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181473163",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181473181",
+        "attributes": {
+          "title": "Stella Stai",
+          "isrc": "ITR008000571",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1980 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1834617016766289,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181473181",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "187700552",
+        "attributes": {
+          "title": "Tu (Tu)",
+          "version": "Remix",
+          "isrc": "ITR000100033",
+          "duration": "PT4M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2001 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1657966748512274,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/187700552",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "187700553",
+        "attributes": {
+          "title": "Te Amo (Ti Amo)",
+          "version": "Spanish Version",
+          "isrc": "ITZ042100117",
+          "duration": "PT4M4S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.29214125360804044,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/187700553",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "188906767",
+        "attributes": {
+          "title": "You and I (Ti amo)",
+          "isrc": "ITR009300211",
+          "duration": "PT4M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1993 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/188906767",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218940434",
+        "attributes": {
+          "title": "Ti amo",
+          "isrc": "ITE010907277",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2014 Nar International Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218940434",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218940494",
+        "attributes": {
+          "title": "Ti amo",
+          "isrc": "FR9W11201933",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Momy Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1188037667257426,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218940494",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3120864",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "USAT20903048",
+          "duration": "PT4M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Atlantic Recording Corp."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.513703637585253,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3120864",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "384525645",
+        "attributes": {
+          "title": "Ti Amo Umberto Tozzi/ Base Strumentale Bachata (Summer Version)",
+          "isrc": "QZTBB2466188",
+          "duration": "PT4M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "HRDigitalStudio Records di Umberto Fragagnano"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1563723677114679,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/384525645",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4101414",
+        "attributes": {
+          "title": "Ti amo",
+          "isrc": "DEU240808654",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Membran Music Ltd"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4101414",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "445391637",
+        "attributes": {
+          "title": "Ti amo",
+          "version": "Live",
+          "isrc": "ITR008800531",
+          "duration": "PT4M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1988 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04709029814574942,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/445391637",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "472085664",
+        "attributes": {
+          "title": "Ti amo (L'ultima notte rosa - The final tour)",
+          "version": "Live",
+          "isrc": "FR9W12558559",
+          "duration": "PT4M54S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Momy Records, Friends and Partners, Concerto Music under exclusive license to DIY Italia, a trademark owned by Do It Yourself Multimedia Group S.r.l. (Italy)"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2522748087706444,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/472085664",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "71284377",
+        "attributes": {
+          "title": "Ti amo (feat. Anastacia)",
+          "isrc": "FR9W11701439",
+          "duration": "PT4M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 Momy Records under Esclusive License to Sony Music Entertainment Italy S.p.a."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33763674679020655,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/71284377",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "71632758",
+        "attributes": {
+          "title": "Ti amo",
+          "isrc": "FR9W11701425",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 Momy Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2093181436360845,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/71632758",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "71632768",
+        "attributes": {
+          "title": "Tu",
+          "isrc": "FR9W11701435",
+          "duration": "PT4M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 Momy Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24872050923158526,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/71632768",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "81877871",
+        "attributes": {
+          "title": "Ti amo",
+          "version": "Live",
+          "isrc": "FR9W11723218",
+          "duration": "PT4M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 Momy Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0344887691558548,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/81877871",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "81877895",
+        "attributes": {
+          "title": "Ti amo (feat. Anastacia)",
+          "isrc": "FR9W11701439",
+          "duration": "PT4M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 Momy Records under Esclusive License to Sony Music Entertainment Italy S.p.a."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12119903174015118,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/81877895",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "121711486",
+          "attributes": {
+            "title": "Ti amo (Live)",
+            "isrc": "ITWFD1900028",
+            "duration": "PT4M44S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2019 Friends & Partners SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472299545137936,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/121711486",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "121711484"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "50784113"
+                },
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181263099",
+          "attributes": {
+            "title": "Ti Amo",
+            "isrc": "ITR007700021",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6534274520033394,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181263099",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181263098"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181473161",
+          "attributes": {
+            "title": "Donna amante mia",
+            "isrc": "ITR007600201",
+            "duration": "PT4M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0892197242736772,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181473161",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181473160"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181473163",
+          "attributes": {
+            "title": "Io camminerò",
+            "isrc": "ITR007600351",
+            "duration": "PT4M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21170293333967005,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181473163",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181473160"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181473181",
+          "attributes": {
+            "title": "Stella Stai",
+            "isrc": "ITR008000571",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1980 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1834617016766289,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181473181",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181473180"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "187700552",
+          "attributes": {
+            "title": "Tu (Tu)",
+            "version": "Remix",
+            "isrc": "ITR000100033",
+            "duration": "PT4M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2001 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1657966748512274,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/187700552",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "187700550"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "187700553",
+          "attributes": {
+            "title": "Te Amo (Ti Amo)",
+            "version": "Spanish Version",
+            "isrc": "ITZ042100117",
+            "duration": "PT4M4S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.29214125360804044,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/187700553",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "187700550"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "188906767",
+          "attributes": {
+            "title": "You and I (Ti amo)",
+            "isrc": "ITR009300211",
+            "duration": "PT4M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1993 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/188906767",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "188906763"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218940434",
+          "attributes": {
+            "title": "Ti amo",
+            "isrc": "ITE010907277",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2014 Nar International Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0644018833628713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218940434",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218940421"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218940494",
+          "attributes": {
+            "title": "Ti amo",
+            "isrc": "FR9W11201933",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Momy Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1188037667257426,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218940494",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218940490"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3120864",
+          "attributes": {
+            "title": "Ti Amo",
+            "isrc": "USAT20903048",
+            "duration": "PT4M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Atlantic Recording Corp."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.513703637585253,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3120864",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3120861"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "384525645",
+          "attributes": {
+            "title": "Ti Amo Umberto Tozzi/ Base Strumentale Bachata (Summer Version)",
+            "isrc": "QZTBB2466188",
+            "duration": "PT4M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "HRDigitalStudio Records di Umberto Fragagnano"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1563723677114679,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/384525645",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "384525644"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6316172"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4101414",
+          "attributes": {
+            "title": "Ti amo",
+            "isrc": "DEU240808654",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Membran Music Ltd"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09622494509875713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4101414",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4101409"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3709152"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "445391637",
+          "attributes": {
+            "title": "Ti amo",
+            "version": "Live",
+            "isrc": "ITR008800531",
+            "duration": "PT4M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1988 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04709029814574942,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/445391637",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "445391634"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "472085664",
+          "attributes": {
+            "title": "Ti amo (L'ultima notte rosa - The final tour)",
+            "version": "Live",
+            "isrc": "FR9W12558559",
+            "duration": "PT4M54S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Momy Records, Friends and Partners, Concerto Music under exclusive license to DIY Italia, a trademark owned by Do It Yourself Multimedia Group S.r.l. (Italy)"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2522748087706444,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/472085664",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "472085662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                },
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "71284377",
+          "attributes": {
+            "title": "Ti amo (feat. Anastacia)",
+            "isrc": "FR9W11701439",
+            "duration": "PT4M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 Momy Records under Esclusive License to Sony Music Entertainment Italy S.p.a."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.33763674679020655,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/71284377",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "71284376"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                },
+                {
+                  "type": "artists",
+                  "id": "325"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "71632758",
+          "attributes": {
+            "title": "Ti amo",
+            "isrc": "FR9W11701425",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 Momy Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2093181436360845,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/71632758",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "71632755"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "71632768",
+          "attributes": {
+            "title": "Tu",
+            "isrc": "FR9W11701435",
+            "duration": "PT4M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 Momy Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24872050923158526,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/71632768",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "71632755"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "81877871",
+          "attributes": {
+            "title": "Ti amo",
+            "version": "Live",
+            "isrc": "FR9W11723218",
+            "duration": "PT4M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 Momy Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0344887691558548,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/81877871",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "81877868"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "81877895",
+          "attributes": {
+            "title": "Ti amo (feat. Anastacia)",
+            "isrc": "FR9W11701439",
+            "duration": "PT4M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 Momy Records under Esclusive License to Sony Music Entertainment Italy S.p.a."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12119903174015118,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/81877895",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "81877868"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                },
+                {
+                  "type": "artists",
+                  "id": "325"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "121711484",
+          "attributes": {
+            "title": "Due, la nostra storia (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-11-29",
+            "copyright": {
+              "text": "© 2019 Friends & Partners SpA distributed by Warner Music Italy a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "50784113"
+                },
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "181263098",
+          "attributes": {
+            "title": "E' nell' aria…ti amo",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-02-25",
+            "copyright": {
+              "text": "© 1977 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "181473160",
+          "attributes": {
+            "title": "Donna amante mia",
+            "albumType": "ALBUM",
+            "releaseDate": "1996-12-03",
+            "copyright": {
+              "text": "© 1976 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "181473180",
+          "attributes": {
+            "title": "Tozzi",
+            "albumType": "ALBUM",
+            "releaseDate": "1996-04-11",
+            "copyright": {
+              "text": "© 1980 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "187700550",
+          "attributes": {
+            "title": "Grandes Exitos",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-09-06",
+            "copyright": {
+              "text": "© 2021 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "188906763",
+          "attributes": {
+            "title": "International Singles",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-06-25",
+            "copyright": {
+              "text": "© 2021 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218940421",
+          "attributes": {
+            "title": "Non Solo Live",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-02-03",
+            "copyright": {
+              "text": "2014 Nar International Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218940490",
+          "attributes": {
+            "title": "The Best of Umberto Tozzi",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-12-20",
+            "copyright": {
+              "text": "© 2014 Nar International Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3120861",
+          "attributes": {
+            "title": "Self Control",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-04-01",
+            "copyright": {
+              "text": "© 1984 Atlantic Recording Corp."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "384525644",
+          "attributes": {
+            "title": "Ti Amo Umberto Tozzi/ Base Strumentale Bachata (Summer Version)",
+            "albumType": "SINGLE",
+            "releaseDate": "2024-08-31",
+            "copyright": {
+              "text": "HRDigitalStudio Records di Umberto Fragagnano"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6316172"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4101409",
+          "attributes": {
+            "title": "Canzone Italiana Vol. 2 (Coverversions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-01-01",
+            "copyright": {
+              "text": "Membran Music Ltd."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3709152"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "445391634",
+          "attributes": {
+            "title": "Live at Royal Albert Hall",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-09-06",
+            "copyright": {
+              "text": "© 2025 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "472085662",
+          "attributes": {
+            "title": "L'ultima notte rosa (The final tour) (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-11-28",
+            "copyright": {
+              "text": "DIY Italia, a trademark owned by Do It Yourself Multimedia Group S.r.l. (Italy) under exclusive license from Momy Records, Friends and Partners, Concerto Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "71284376",
+          "attributes": {
+            "title": "Ti amo (feat. Anastacia)",
+            "albumType": "SINGLE",
+            "releaseDate": "2017-03-10",
+            "copyright": {
+              "text": "(P) 2017 Momy Records under Esclusive License to Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                },
+                {
+                  "type": "artists",
+                  "id": "325"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "71632755",
+          "attributes": {
+            "title": "Quarant'anni che ti amo",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-03-31",
+            "copyright": {
+              "text": "(P) 2017 Momy Records under Esclusive License to Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "81877868",
+          "attributes": {
+            "title": "Live all'Arena di Verona - 40 anni che ti amo",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-12-01",
+            "copyright": {
+              "text": "(P) 2017 Momy Records distributed by Sony Music Entertainment Italy S.p.A"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "11926",
+          "attributes": {
+            "name": "Umberto Tozzi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "12133",
+          "attributes": {
+            "name": "Laura Pausini"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "14798",
+          "attributes": {
+            "name": "Laura Branigan"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "325",
+          "attributes": {
+            "name": "Anastacia"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3709152",
+          "attributes": {
+            "name": "A Tribute To Umberto Tozzi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "50784113",
+          "attributes": {
+            "name": "Raf"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6316172",
+          "attributes": {
+            "name": "Umberto Fragagnano"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "121711486",
+        "attributes": {
+          "title": "Ti amo (Live)",
+          "isrc": "ITWFD1900028",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 Friends & Partners SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472299545137936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/121711486",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "121711484"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "50784113"
+              },
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "121711484",
+        "attributes": {
+          "title": "Due, la nostra storia (Live)",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-11-29",
+          "copyright": {
+            "text": "© 2019 Friends & Partners SpA distributed by Warner Music Italy a Warner Music Group Company"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "50784113"
+              },
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "11926",
+        "attributes": {
+          "name": "Umberto Tozzi"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "50784113",
+        "attributes": {
+          "name": "Raf"
+        }
+      }
+    ]
+  }
+}

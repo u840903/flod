@@ -1,0 +1,2264 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Telex",
+    "title": "Moskow Diskow"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "9hQMRXNIXtVtTZqP5NdKuD9eRR6wRwwffnTCleGJNzpy6B09OECPt1",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "181811519"
+              },
+              {
+                "type": "tracks",
+                "id": "574103554"
+              },
+              {
+                "type": "tracks",
+                "id": "288124743"
+              },
+              {
+                "type": "tracks",
+                "id": "556262243"
+              },
+              {
+                "type": "tracks",
+                "id": "299473304"
+              },
+              {
+                "type": "tracks",
+                "id": "129792592"
+              },
+              {
+                "type": "tracks",
+                "id": "460249446"
+              },
+              {
+                "type": "tracks",
+                "id": "63515461"
+              },
+              {
+                "type": "tracks",
+                "id": "460249447"
+              },
+              {
+                "type": "tracks",
+                "id": "469888821"
+              },
+              {
+                "type": "tracks",
+                "id": "86569182"
+              },
+              {
+                "type": "tracks",
+                "id": "31939346"
+              },
+              {
+                "type": "tracks",
+                "id": "189260309"
+              },
+              {
+                "type": "tracks",
+                "id": "186051664"
+              },
+              {
+                "type": "tracks",
+                "id": "3609107"
+              },
+              {
+                "type": "tracks",
+                "id": "85643680"
+              },
+              {
+                "type": "tracks",
+                "id": "202065424"
+              },
+              {
+                "type": "tracks",
+                "id": "63515462"
+              },
+              {
+                "type": "tracks",
+                "id": "481761124"
+              },
+              {
+                "type": "tracks",
+                "id": "86569181"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/9hQMRXNIXtVtTZqP5NdKuD9eRR6wRwwffnTCleGJNzpy6B09OECPt1/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "129792592",
+        "attributes": {
+          "title": "Moskow Diskow (feat. Steven Jones)",
+          "isrc": "QZFYZ2065471",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Parrish Digital"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23807957698405788,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/129792592",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181811519",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "version": "2021 Remaster",
+          "isrc": "BES762001002",
+          "duration": "PT3M19S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Telex under exclusive license to Mute Artists Ltd."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.44384753299275004,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181811519",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "186051664",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "isrc": "QZHN92162313",
+          "duration": "PT4M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "883694 Records DK"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/186051664",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "189260309",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "isrc": "BED980600012",
+          "duration": "PT3M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2007 Petrol"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10399124026298523,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/189260309",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "202065424",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "isrc": "BEKR32100014",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Silverbyrd"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10399124026298523,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/202065424",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "288124743",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "version": "2021 Remaster",
+          "isrc": "BES762001002",
+          "duration": "PT3M19S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Telex under exclusive license to Mute Artists Ltd."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19132857000434594,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/288124743",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "299473304",
+        "attributes": {
+          "title": "DISKOTEKA",
+          "isrc": "SEYQH2301201",
+          "duration": "PT2M13S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Roxy Recordings, a division of Playground Music Scandinavia AB"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7287452235824388,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/299473304",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "31939346",
+        "attributes": {
+          "title": "Moscow Discow",
+          "version": "Lex Newton Remix (UK Version)",
+          "isrc": "CH5681000034",
+          "duration": "PT6M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2011 Pschent"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22028203147047085,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/31939346",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3609107",
+        "attributes": {
+          "title": "Moskau",
+          "version": "2007 Version",
+          "isrc": "DEUM70703331",
+          "duration": "PT3M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "A Koch Music recording; ℗ 2007 Universal Music GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6112461821522248,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3609107",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "460249446",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "version": "Extended Mix",
+          "isrc": "UKU932582316",
+          "duration": "PT6M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Feverball"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22165006399154663,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/460249446",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "460249447",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "isrc": "UKU932582317",
+          "duration": "PT3M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Feverball"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15956692397594452,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/460249447",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "469888821",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "isrc": "FR8PO2510110",
+          "duration": "PT2M30S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Square Rivoli Publishing / Muses Prod"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10784671157264578,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/469888821",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "481761124",
+        "attributes": {
+          "title": "Moskow Diskow",
+          "version": "Extended Mix",
+          "isrc": "UKU932582316",
+          "duration": "PT6M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2025 Feverball"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.046057893019177384,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/481761124",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "556262243",
+        "attributes": {
+          "title": "Maxi Moskow Diskow",
+          "isrc": "BES762601014",
+          "duration": "PT5M22S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Telex under exclusive license to Mute Artists Ltd."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.050004405229285696,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/556262243",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574103554",
+        "attributes": {
+          "title": "Maxi Moskow Diskow",
+          "isrc": "BES762601014",
+          "duration": "PT5M22S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Telex under exclusive license to Mute Artists Ltd."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.37709667349122883,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574103554",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "63515461",
+        "attributes": {
+          "title": "Moskow Diskow (80th Version)",
+          "isrc": "DEA311005512",
+          "duration": "PT5M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2010 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22059296071529388,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/63515461",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "63515462",
+        "attributes": {
+          "title": "Moskow Diskow (Dance Mix)",
+          "isrc": "DEA311005513",
+          "duration": "PT5M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2010 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/63515462",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "85643680",
+        "attributes": {
+          "title": "Moskau",
+          "isrc": "DEC717900024",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1979 Jupiter Records under exclusive license to Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5567296318940086,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/85643680",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "86569181",
+        "attributes": {
+          "title": "Moskow Diskow (Trax Mix)",
+          "isrc": "CH6541814064",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Leonardo Pancaldi"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11022718250751495,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/86569181",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "86569182",
+        "attributes": {
+          "title": "Moskow Diskow (Vocal Mix)",
+          "isrc": "CH6541814065",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Leonardo Pancaldi"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16384828090667725,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/86569182",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "129792592",
+          "attributes": {
+            "title": "Moskow Diskow (feat. Steven Jones)",
+            "isrc": "QZFYZ2065471",
+            "duration": "PT3M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Parrish Digital"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23807957698405788,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/129792592",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "129792591"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3950178"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181811519",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "version": "2021 Remaster",
+            "isrc": "BES762001002",
+            "duration": "PT3M19S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Telex under exclusive license to Mute Artists Ltd."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.44384753299275004,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181811519",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181811517"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "186051664",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "isrc": "QZHN92162313",
+            "duration": "PT4M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "883694 Records DK"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0644018833628713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/186051664",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "186051663"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10372579"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "189260309",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "isrc": "BED980600012",
+            "duration": "PT3M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2007 Petrol"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10399124026298523,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/189260309",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "189260297"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4360264"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "202065424",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "isrc": "BEKR32100014",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Silverbyrd"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10399124026298523,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/202065424",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "202065418"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "18060269"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "288124743",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "version": "2021 Remaster",
+            "isrc": "BES762001002",
+            "duration": "PT3M19S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Telex under exclusive license to Mute Artists Ltd."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19132857000434594,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/288124743",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "288124742"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "299473304",
+          "attributes": {
+            "title": "DISKOTEKA",
+            "isrc": "SEYQH2301201",
+            "duration": "PT2M13S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Roxy Recordings, a division of Playground Music Scandinavia AB"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7287452235824388,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/299473304",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "299473303"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "23103259"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "31939346",
+          "attributes": {
+            "title": "Moscow Discow",
+            "version": "Lex Newton Remix (UK Version)",
+            "isrc": "CH5681000034",
+            "duration": "PT6M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2011 Pschent"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22028203147047085,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/31939346",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "31939336"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4505301"
+                },
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3609107",
+          "attributes": {
+            "title": "Moskau",
+            "version": "2007 Version",
+            "isrc": "DEUM70703331",
+            "duration": "PT3M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "A Koch Music recording; ℗ 2007 Universal Music GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6112461821522248,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3609107",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3609097"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1905"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "460249446",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "version": "Extended Mix",
+            "isrc": "UKU932582316",
+            "duration": "PT6M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Feverball"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22165006399154663,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/460249446",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "460249445"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "43858735"
+                },
+                {
+                  "type": "artists",
+                  "id": "3532133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "460249447",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "isrc": "UKU932582317",
+            "duration": "PT3M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Feverball"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15956692397594452,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/460249447",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "460249445"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "43858735"
+                },
+                {
+                  "type": "artists",
+                  "id": "3532133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "469888821",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "isrc": "FR8PO2510110",
+            "duration": "PT2M30S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Square Rivoli Publishing / Muses Prod"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10784671157264578,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/469888821",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "469888818"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "33381818"
+                },
+                {
+                  "type": "artists",
+                  "id": "3668405"
+                },
+                {
+                  "type": "artists",
+                  "id": "6924891"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "481761124",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "version": "Extended Mix",
+            "isrc": "UKU932582316",
+            "duration": "PT6M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2025 Feverball"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.046057893019177384,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/481761124",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "481761103"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "43858735"
+                },
+                {
+                  "type": "artists",
+                  "id": "3532133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "556262243",
+          "attributes": {
+            "title": "Maxi Moskow Diskow",
+            "isrc": "BES762601014",
+            "duration": "PT5M22S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Telex under exclusive license to Mute Artists Ltd."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.050004405229285696,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/556262243",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "556262242"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574103554",
+          "attributes": {
+            "title": "Maxi Moskow Diskow",
+            "isrc": "BES762601014",
+            "duration": "PT5M22S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Telex under exclusive license to Mute Artists Ltd."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.37709667349122883,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574103554",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574103552"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "63515461",
+          "attributes": {
+            "title": "Moskow Diskow (80th Version)",
+            "isrc": "DEA311005512",
+            "duration": "PT5M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22059296071529388,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/63515461",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "63515460"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8027594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "63515462",
+          "attributes": {
+            "title": "Moskow Diskow (Dance Mix)",
+            "isrc": "DEA311005513",
+            "duration": "PT5M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09622494509875713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/63515462",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "63515460"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8027594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "85643680",
+          "attributes": {
+            "title": "Moskau",
+            "isrc": "DEC717900024",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1979 Jupiter Records under exclusive license to Sony Music Entertainment Germany GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5567296318940086,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/85643680",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "85643678"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1905"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "86569181",
+          "attributes": {
+            "title": "Moskow Diskow (Trax Mix)",
+            "isrc": "CH6541814064",
+            "duration": "PT3M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Leonardo Pancaldi"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11022718250751495,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/86569181",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "86569158"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8479333"
+                },
+                {
+                  "type": "artists",
+                  "id": "5107182"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "86569182",
+          "attributes": {
+            "title": "Moskow Diskow (Vocal Mix)",
+            "isrc": "CH6541814065",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Leonardo Pancaldi"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16384828090667725,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/86569182",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "86569158"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8479333"
+                },
+                {
+                  "type": "artists",
+                  "id": "5107182"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "129792591",
+          "attributes": {
+            "title": "Moskow Diskow (feat. Steven Jones)",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-03-01",
+            "copyright": {
+              "text": "Parrish Digital"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3950178"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "181811517",
+          "attributes": {
+            "title": "This Is Telex",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-04-30",
+            "copyright": {
+              "text": "Telex under exclusive license to Mute Artists Ltd."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "186051663",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-05-27",
+            "copyright": {
+              "text": "883694 Records DK"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10372579"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "189260297",
+          "attributes": {
+            "title": "Pop Off",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-01-01",
+            "copyright": {
+              "text": "© 2007 El Fish vzw. Exclusively Licensed To Petrol"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4360264"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "202065418",
+          "attributes": {
+            "title": "Autumn Sessions",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-11-01",
+            "copyright": {
+              "text": "© 2021 Silverbyrd"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "18060269"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "288124742",
+          "attributes": {
+            "title": "Looking For Saint-Tropez (Remastered)",
+            "albumType": "ALBUM",
+            "releaseDate": "1979-01-01",
+            "copyright": {
+              "text": "Telex under exclusive license to Mute Artists Ltd."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "299473303",
+          "attributes": {
+            "title": "DISKOTEKA",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-06-30",
+            "copyright": {
+              "text": "Roxy Recordings, a division of Playground Music Scandinavia AB"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "23103259"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "31939336",
+          "attributes": {
+            "title": "Les Régates Impériales",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-05-23",
+            "copyright": {
+              "text": "2011 Pschent"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3609097",
+          "attributes": {
+            "title": "7 Leben",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-05-11",
+            "copyright": {
+              "text": "© 2007 Universal Music GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1905"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "460249445",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-10-17",
+            "copyright": {
+              "text": "Feverball"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "43858735"
+                },
+                {
+                  "type": "artists",
+                  "id": "3532133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "469888818",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-03-06",
+            "copyright": {
+              "text": "Square Rivoli Publishing / Muses Prod"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "33381818"
+                },
+                {
+                  "type": "artists",
+                  "id": "3668405"
+                },
+                {
+                  "type": "artists",
+                  "id": "6924891"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "481761103",
+          "attributes": {
+            "title": "Best of 2025",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-01-30",
+            "copyright": {
+              "text": "Feverball"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "556262242",
+          "attributes": {
+            "title": "Maxi Moskow Diskow",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-09-02",
+            "copyright": {
+              "text": "Telex under exclusive license to Mute Artists Ltd."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574103552",
+          "attributes": {
+            "title": "Maxi Twist À Saint-Tropez",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-03",
+            "copyright": {
+              "text": "Telex under exclusive license to Mute Artists Ltd."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8862"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "63515460",
+          "attributes": {
+            "title": "Moskow Diskow",
+            "albumType": "SINGLE",
+            "releaseDate": "2010-03-27",
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8027593"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "85643678",
+          "attributes": {
+            "title": "Moskau - Das Neue Best Of Album",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-04-06",
+            "copyright": {
+              "text": "(P) 2018 Sony Music Entertainment Germany GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1905"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "86569158",
+          "attributes": {
+            "title": "Very Humble",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-04-05",
+            "copyright": {
+              "text": "free"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8479333"
+                },
+                {
+                  "type": "artists",
+                  "id": "5107182"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10372579",
+          "attributes": {
+            "name": "Klabotskop"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "18060269",
+          "attributes": {
+            "name": "The Great Belgian Songbook"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "1905",
+          "attributes": {
+            "name": "Dschinghis Khan"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "23103259",
+          "attributes": {
+            "name": "Hooja"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "33381818",
+          "attributes": {
+            "name": "AVORIAZ"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3532133",
+          "attributes": {
+            "name": "Ladies On Mars"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3668405",
+          "attributes": {
+            "name": "Joachim Garraud"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3950178",
+          "attributes": {
+            "name": "Man Parrish"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4360264",
+          "attributes": {
+            "name": "The Rhythm Junks"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "43858735",
+          "attributes": {
+            "name": "Fer De Leo"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4505301",
+          "attributes": {
+            "name": "JD Davis"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5107182",
+          "attributes": {
+            "name": "The Butcher"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6924891",
+          "attributes": {
+            "name": "DeLaurentis"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8027593",
+          "attributes": {
+            "name": "Super Train"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8027594",
+          "attributes": {
+            "name": "Super Train J."
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8479333",
+          "attributes": {
+            "name": "Leonardo Pancaldi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8862",
+          "attributes": {
+            "name": "Telex"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "129792592",
+        "attributes": {
+          "title": "Moskow Diskow (feat. Steven Jones)",
+          "isrc": "QZFYZ2065471",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Parrish Digital"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23807957698405788,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/129792592",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "129792591"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3950178"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "161031609",
+        "attributes": {
+          "title": "Moscow Diskow",
+          "isrc": "QZFYZ2065471",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2020 Man Parrish"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19565054774284363,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/161031609",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "161031607"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3950178"
+              },
+              {
+                "type": "artists",
+                "id": "6643976"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "129792591",
+        "attributes": {
+          "title": "Moskow Diskow (feat. Steven Jones)",
+          "albumType": "SINGLE",
+          "releaseDate": "2020-03-01",
+          "copyright": {
+            "text": "Parrish Digital"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3950178"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "161031607",
+        "attributes": {
+          "title": "The Art of Pop, Vol. 1",
+          "albumType": "ALBUM",
+          "releaseDate": "2020-11-06",
+          "copyright": {
+            "text": "2020 Man Parrish"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3950178"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3950178",
+        "attributes": {
+          "name": "Man Parrish"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "6643976",
+        "attributes": {
+          "name": "Steven Jones"
+        }
+      }
+    ]
+  }
+}

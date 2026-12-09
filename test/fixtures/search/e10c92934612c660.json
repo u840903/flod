@@ -1,0 +1,2240 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Ryan Paris",
+    "title": "Dolce Vita"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "jTZOo3el0gEBlgOlyHdABBu0V4zdJGGbkZrsuhjX1sip54YM1CjU8AWjBK5",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "63515489"
+              },
+              {
+                "type": "tracks",
+                "id": "12863395"
+              },
+              {
+                "type": "tracks",
+                "id": "63515606"
+              },
+              {
+                "type": "tracks",
+                "id": "174237935"
+              },
+              {
+                "type": "tracks",
+                "id": "135531659"
+              },
+              {
+                "type": "tracks",
+                "id": "9982166"
+              },
+              {
+                "type": "tracks",
+                "id": "12023306"
+              },
+              {
+                "type": "tracks",
+                "id": "221174178"
+              },
+              {
+                "type": "tracks",
+                "id": "63514595"
+              },
+              {
+                "type": "tracks",
+                "id": "12863381"
+              },
+              {
+                "type": "tracks",
+                "id": "20873233"
+              },
+              {
+                "type": "tracks",
+                "id": "158164304"
+              },
+              {
+                "type": "tracks",
+                "id": "260725995"
+              },
+              {
+                "type": "tracks",
+                "id": "181897286"
+              },
+              {
+                "type": "tracks",
+                "id": "221174177"
+              },
+              {
+                "type": "tracks",
+                "id": "23522045"
+              },
+              {
+                "type": "tracks",
+                "id": "267106803"
+              },
+              {
+                "type": "tracks",
+                "id": "296972575"
+              },
+              {
+                "type": "tracks",
+                "id": "260727946"
+              },
+              {
+                "type": "tracks",
+                "id": "439889017"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/jTZOo3el0gEBlgOlyHdABBu0V4zdJGGbkZrsuhjX1sip54YM1CjU8AWjBK5/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "12023306",
+        "attributes": {
+          "title": "Dolce vita",
+          "isrc": "ITA610006583",
+          "duration": "PT4M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2000 DV More"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.261844535477458,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12023306",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12863381",
+        "attributes": {
+          "title": "Dolce Vita (Maxi Single)",
+          "isrc": "USA370579830",
+          "duration": "PT7M18S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2006 Harmony Music Productions"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3417415587064923,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12863381",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12863395",
+        "attributes": {
+          "title": "Dolce Vita (Radio Vers.)",
+          "isrc": "USA370579844",
+          "duration": "PT4M13S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2004 Harmony Music Productions"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5346666608039453,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12863395",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "135531659",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "DEA312007084",
+          "duration": "PT3M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2020 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3833565096596655,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/135531659",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "158164304",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "DEA312007407",
+          "duration": "PT2M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2020 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11940941210338692,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/158164304",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "174237935",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "ITB008400442",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1984 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3879428732397311,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/174237935",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181897286",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "FR96X2111127",
+          "duration": "PT2M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "芮河音樂有限公司"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10727794283247562,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181897286",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "20873233",
+        "attributes": {
+          "title": "Dolce Vita (TV Mix/ReMaster)",
+          "isrc": "DEF280902201",
+          "duration": "PT3M17S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "JAY KAY Event & Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13702261684598518,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/20873233",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "221174177",
+        "attributes": {
+          "title": "Dolce Vita (Block & Crown Radio Edit)",
+          "isrc": "DEA312200226",
+          "duration": "PT3M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2022 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19178996014717,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/221174177",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "221174178",
+        "attributes": {
+          "title": "Dolce Vita (Block & Crown Remix)",
+          "isrc": "DEA312200227",
+          "duration": "PT4M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2022 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.249381929146182,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/221174178",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23522045",
+        "attributes": {
+          "title": "Dolce vita",
+          "isrc": "QMDA61355039",
+          "duration": "PT5M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2013 Butterfly Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06470566342070429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23522045",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "260725995",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "DEA311903771",
+          "duration": "PT4M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "ZYX Music GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04636077582836151,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/260725995",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "260727946",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "DEA312007307",
+          "duration": "PT58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "ZYX Music GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16513483226299286,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/260727946",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "267106803",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "DEA312200226",
+          "duration": "PT3M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "ZYX Music GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472423091485788,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/267106803",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "296972575",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "DEA311102527",
+          "duration": "PT8M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "ZYX Music GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21799211345891376,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/296972575",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "439889017",
+        "attributes": {
+          "title": "Dolce vita",
+          "isrc": "ITS042500314",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2025 Playaudio"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1641257107257843,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/439889017",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "63514595",
+        "attributes": {
+          "title": "Dolce Vita  (Vocal)",
+          "isrc": "DEA311005051",
+          "duration": "PT4M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2010 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2975358350364052,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/63514595",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "63515489",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "DEA310904718",
+          "duration": "PT7M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2009 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6196781846166318,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/63515489",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "63515606",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "DEA319701197",
+          "duration": "PT3M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2010 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4569365088127053,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/63515606",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "9982166",
+        "attributes": {
+          "title": "La Dolce Vita",
+          "isrc": "ITS040800476",
+          "duration": "PT3M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2011 Blue Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.45725594272770337,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/9982166",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "12023306",
+          "attributes": {
+            "title": "Dolce vita",
+            "isrc": "ITA610006583",
+            "duration": "PT4M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2000 DV More"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.261844535477458,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12023306",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12023305"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12863381",
+          "attributes": {
+            "title": "Dolce Vita (Maxi Single)",
+            "isrc": "USA370579830",
+            "duration": "PT7M18S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "2006 Harmony Music Productions"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3417415587064923,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12863381",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12863380"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12863395",
+          "attributes": {
+            "title": "Dolce Vita (Radio Vers.)",
+            "isrc": "USA370579844",
+            "duration": "PT4M13S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "2004 Harmony Music Productions"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5346666608039453,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12863395",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12863380"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "135531659",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "DEA312007084",
+            "duration": "PT3M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2020 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3833565096596655,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/135531659",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "135531658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "158164304",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "DEA312007407",
+            "duration": "PT2M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2020 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11940941210338692,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/158164304",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "158164303"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                },
+                {
+                  "type": "artists",
+                  "id": "4207155"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "174237935",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "ITB008400442",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1984 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3879428732397311,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/174237935",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "174237927"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181897286",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "FR96X2111127",
+            "duration": "PT2M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "芮河音樂有限公司"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10727794283247562,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181897286",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181897281"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "20873233",
+          "attributes": {
+            "title": "Dolce Vita (TV Mix/ReMaster)",
+            "isrc": "DEF280902201",
+            "duration": "PT3M17S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "JAY KAY Event & Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13702261684598518,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/20873233",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "20873232"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "221174177",
+          "attributes": {
+            "title": "Dolce Vita (Block & Crown Radio Edit)",
+            "isrc": "DEA312200226",
+            "duration": "PT3M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2022 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19178996014717,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/221174177",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "221174176"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                },
+                {
+                  "type": "artists",
+                  "id": "3639828"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "221174178",
+          "attributes": {
+            "title": "Dolce Vita (Block & Crown Remix)",
+            "isrc": "DEA312200227",
+            "duration": "PT4M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2022 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.249381929146182,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/221174178",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "221174176"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                },
+                {
+                  "type": "artists",
+                  "id": "3639828"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23522045",
+          "attributes": {
+            "title": "Dolce vita",
+            "isrc": "QMDA61355039",
+            "duration": "PT5M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2013 Butterfly Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06470566342070429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23522045",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23522042"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "260725995",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "DEA311903771",
+            "duration": "PT4M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "ZYX Music GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04636077582836151,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/260725995",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "260725992"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "260727946",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "DEA312007307",
+            "duration": "PT58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "ZYX Music GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16513483226299286,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/260727946",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "260727939"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "267106803",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "DEA312200226",
+            "duration": "PT3M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "ZYX Music GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472423091485788,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/267106803",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "267106741"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "296972575",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "DEA311102527",
+            "duration": "PT8M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "ZYX Music GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21799211345891376,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/296972575",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "296972560"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "439889017",
+          "attributes": {
+            "title": "Dolce vita",
+            "isrc": "ITS042500314",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2025 Playaudio"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1641257107257843,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/439889017",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "439889015"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "63514595",
+          "attributes": {
+            "title": "Dolce Vita  (Vocal)",
+            "isrc": "DEA311005051",
+            "duration": "PT4M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2975358350364052,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/63514595",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "63514593"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "63515489",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "DEA310904718",
+            "duration": "PT7M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2009 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6196781846166318,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/63515489",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "63515482"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "63515606",
+          "attributes": {
+            "title": "Dolce Vita",
+            "isrc": "DEA319701197",
+            "duration": "PT3M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4569365088127053,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/63515606",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "63515602"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "9982166",
+          "attributes": {
+            "title": "La Dolce Vita",
+            "isrc": "ITS040800476",
+            "duration": "PT3M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2011 Blue Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.45725594272770337,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/9982166",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "9982150"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "12023305",
+          "attributes": {
+            "title": "Ryan Paris - I Successi",
+            "albumType": "ALBUM",
+            "releaseDate": "2000-04-11",
+            "copyright": {
+              "text": "(C) 2000 DV More"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "12863380",
+          "attributes": {
+            "title": "Best Of Ryan Paris",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-07-11",
+            "copyright": {
+              "text": "2006 Selsdon International Inc"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "135531658",
+          "attributes": {
+            "title": "Dolce Vita (Original Remastered Version 2020)",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-03-27",
+            "copyright": {
+              "text": "(C)2020 ZYX Music GmbH &Co. KG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "158164303",
+          "attributes": {
+            "title": "Dolce Vita (DJ Blackstone Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-09-25",
+            "copyright": {
+              "text": "(C)2020 ZYX Music GmbH &Co. KG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "174237927",
+          "attributes": {
+            "title": "Ryan Paris",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-01-01",
+            "copyright": {
+              "text": "(P) 1984 Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "181897281",
+          "attributes": {
+            "title": "Spaghetti Dance",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-01-03",
+            "copyright": {
+              "text": "芮河音樂有限公司"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "20873232",
+          "attributes": {
+            "title": "Dolce Vita",
+            "albumType": "EP",
+            "releaseDate": "1995-01-01",
+            "copyright": {
+              "text": "JAY KAY Event & Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "221174176",
+          "attributes": {
+            "title": "Dolce Vita (Block & Crown Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-09-25",
+            "copyright": {
+              "text": "(C)2022 ZYX Music GmbH &Co. KG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "23522042",
+          "attributes": {
+            "title": "Dance Club Mix",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-10-22",
+            "copyright": {
+              "text": "2013 Butterfly Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "260725992",
+          "attributes": {
+            "title": "Jazz After Midnight",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-08-09",
+            "copyright": {
+              "text": "ZYX Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "260727939",
+          "attributes": {
+            "title": "Italo Disco Multimix",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-05-15",
+            "copyright": {
+              "text": "ZYX Music GmbH & Co. KG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "267106741",
+          "attributes": {
+            "title": "ZYX Best Of Dance 2022",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-12-16",
+            "copyright": {
+              "text": "ZYX Music GmbH & Co. KG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "296972560",
+          "attributes": {
+            "title": "Dolce Vita",
+            "albumType": "SINGLE",
+            "releaseDate": "1983-01-01",
+            "copyright": {
+              "text": "ZYX Music GmbH & Co. KG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "439889015",
+          "attributes": {
+            "title": "Dolce vita",
+            "albumType": "SINGLE",
+            "releaseDate": "1983-01-01",
+            "copyright": {
+              "text": "2025 Playaudio"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "63514593",
+          "attributes": {
+            "title": "Dolce Vita",
+            "albumType": "SINGLE",
+            "releaseDate": "1983-01-01",
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "26355"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "63515482",
+          "attributes": {
+            "title": "ZYX Italo Disco Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "1989-01-01",
+            "copyright": {
+              "text": "(C)2009 ZYX Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "63515602",
+          "attributes": {
+            "title": "80s Hit News",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-11-02",
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "9982150",
+          "attributes": {
+            "title": "Smalltown boy - 25 great hits of the 80's (Digital Only)",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-08-31",
+            "copyright": {
+              "text": "2011 Blue Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Digital Only"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "26355",
+          "attributes": {
+            "name": "Ryan Paris"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3639828",
+          "attributes": {
+            "name": "Block & Crown"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4207155",
+          "attributes": {
+            "name": "DJ Blackstone"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "12023306",
+        "attributes": {
+          "title": "Dolce vita",
+          "isrc": "ITA610006583",
+          "duration": "PT4M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2000 DV More"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.261844535477458,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12023306",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "12023305"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "26355"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6347699",
+        "attributes": {
+          "title": "Dolce vita",
+          "isrc": "ITA610006583",
+          "duration": "PT4M8S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2011 DV More"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19266984328009953,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6347699",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "6347698"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "5801842",
+        "attributes": {
+          "title": "Dolce vita",
+          "isrc": "ITA610006583",
+          "duration": "PT4M8S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2011 DV More"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21323829565575422,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/5801842",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "5801841"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "21688124",
+        "attributes": {
+          "title": "Dolce Vita",
+          "isrc": "ITA610006583",
+          "duration": "PT4M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Dv Digital"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762297451496124,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/21688124",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "21688117"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "26355"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "12023305",
+        "attributes": {
+          "title": "Ryan Paris - I Successi",
+          "albumType": "ALBUM",
+          "releaseDate": "2000-04-11",
+          "copyright": {
+            "text": "(C) 2000 DV More"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "26355"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "21688117",
+        "attributes": {
+          "title": "'80 Disco",
+          "albumType": "ALBUM",
+          "releaseDate": "2013-08-02",
+          "copyright": {
+            "text": "Dv Digital"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "5801841",
+        "attributes": {
+          "title": "Disco Music",
+          "albumType": "ALBUM",
+          "releaseDate": "2011-02-21",
+          "copyright": {
+            "text": "2011 d.v.more records"
+          },
+          "mediaTags": []
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "6347698",
+        "attributes": {
+          "title": "80 Forever",
+          "albumType": "ALBUM",
+          "releaseDate": "2011-02-21",
+          "copyright": {
+            "text": "2011 d.v.more records"
+          },
+          "mediaTags": []
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "26355",
+        "attributes": {
+          "name": "Ryan Paris"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      }
+    ]
+  }
+}

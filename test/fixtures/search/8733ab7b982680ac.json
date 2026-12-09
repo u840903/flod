@@ -1,0 +1,2187 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Space",
+    "title": "Tango in Space"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "B0rcSajEI5NmNemck5EoPxYOW5meI3Vp8ZMklvDPr3LhVNYthOCWEmWYq5",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "392507797"
+              },
+              {
+                "type": "tracks",
+                "id": "560065998"
+              },
+              {
+                "type": "tracks",
+                "id": "560066001"
+              },
+              {
+                "type": "tracks",
+                "id": "549815096"
+              },
+              {
+                "type": "tracks",
+                "id": "549815095"
+              },
+              {
+                "type": "tracks",
+                "id": "524301538"
+              },
+              {
+                "type": "tracks",
+                "id": "52593177"
+              },
+              {
+                "type": "tracks",
+                "id": "192539039"
+              },
+              {
+                "type": "tracks",
+                "id": "134049293"
+              },
+              {
+                "type": "tracks",
+                "id": "572346173"
+              },
+              {
+                "type": "tracks",
+                "id": "366676181"
+              },
+              {
+                "type": "tracks",
+                "id": "322901082"
+              },
+              {
+                "type": "tracks",
+                "id": "361722589"
+              },
+              {
+                "type": "tracks",
+                "id": "51545433"
+              },
+              {
+                "type": "tracks",
+                "id": "90694689"
+              },
+              {
+                "type": "tracks",
+                "id": "218126"
+              },
+              {
+                "type": "tracks",
+                "id": "12743795"
+              },
+              {
+                "type": "tracks",
+                "id": "128192077"
+              },
+              {
+                "type": "tracks",
+                "id": "186840191"
+              },
+              {
+                "type": "tracks",
+                "id": "293401719"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/B0rcSajEI5NmNemck5EoPxYOW5meI3Vp8ZMklvDPr3LhVNYthOCWEmWYq5/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "12743795",
+        "attributes": {
+          "title": "Tango In Space",
+          "isrc": "USA370572674",
+          "duration": "PT4M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1999 Hypnotic Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12929139513146234,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12743795",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "128192077",
+        "attributes": {
+          "title": "Lost In Space",
+          "isrc": "TCADJ1795795",
+          "duration": "PT3M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "TH3RD BRAIN"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4746932380743855,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/128192077",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "134049293",
+        "attributes": {
+          "title": "Ladies and gentlemen we are floating in space",
+          "isrc": "GBARK9700152",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Fat Possum Records under exclusive license from Sony Music Entertainment Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6939361736529851,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/134049293",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "186840191",
+        "attributes": {
+          "title": "Floating In Space",
+          "isrc": "SE6RU2110501",
+          "duration": "PT2M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Duck Pond Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4344811297753247,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/186840191",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "192539039",
+        "attributes": {
+          "title": "Tango in Space",
+          "isrc": "CALVP1933782",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Jürg Kindle"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2633489966392517,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/192539039",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218126",
+        "attributes": {
+          "title": "In the Meantime",
+          "isrc": "USEE10250270",
+          "duration": "PT5M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 Elektra Entertainment for the United States and WEA International Inc. for the world outside of the United States."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6301080199289791,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218126",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "293401719",
+        "attributes": {
+          "title": "Birds In Space",
+          "isrc": "AUFM02100001",
+          "duration": "PT6M32S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Feral Media"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12269784633512412,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/293401719",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "322901082",
+        "attributes": {
+          "title": "Dance in space",
+          "isrc": "BK4DA2320084",
+          "duration": "PT2M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2023 MAGICKK MUSIC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5242125988006592,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/322901082",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "361722589",
+        "attributes": {
+          "title": "Lost In Space",
+          "isrc": "USAT22403022",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2024 Foster The People, LLC under exclusive license to Atlantic Recording Corporation"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.44799364969546845,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/361722589",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "366676181",
+        "attributes": {
+          "title": "A Tear in Space (Airlock)",
+          "isrc": "GBUM72400788",
+          "duration": "PT3M24S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2024 Universal Music Operations Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5026302338213876,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/366676181",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "392507797",
+        "attributes": {
+          "title": "Tango In Space",
+          "isrc": "GBPUP0915202",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30891198397333847,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/392507797",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "51545433",
+        "attributes": {
+          "title": "One Night in Space",
+          "isrc": "USA560750482",
+          "duration": "PT6M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2008 Purple Pyramid Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5397074625195446,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/51545433",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "524301538",
+        "attributes": {
+          "title": "Tango In Space",
+          "version": "Bottin Remix",
+          "isrc": "GBPUP0915263",
+          "duration": "PT7M2S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2009 Nang"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12540530989937215,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/524301538",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "52593177",
+        "attributes": {
+          "title": "In Space",
+          "isrc": "GBCFC0100045",
+          "duration": "PT3M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2001 Parlophone / Warner Music France, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5653850417242936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/52593177",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "549815095",
+        "attributes": {
+          "title": "Tango In Space",
+          "version": "Antoine Bourachot Remix",
+          "isrc": "FR6P12600060",
+          "duration": "PT5M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2729455468820951,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/549815095",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "549815096",
+        "attributes": {
+          "title": "Tango In Space",
+          "version": "Alex Gopher Rework",
+          "isrc": "FR6P12600070",
+          "duration": "PT4M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24926810745750877,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/549815096",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "560065998",
+        "attributes": {
+          "title": "Tango In Space",
+          "version": "Alex Gopher Rework",
+          "isrc": "FR6P12600070",
+          "duration": "PT4M32S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2191314294528792,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/560065998",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "560066001",
+        "attributes": {
+          "title": "Tango In Space",
+          "version": "Antoine Bourachot Remix",
+          "isrc": "FR6P12600060",
+          "duration": "PT5M25S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16213698022228842,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/560066001",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "572346173",
+        "attributes": {
+          "title": "Tango In Space",
+          "isrc": "QZWDE2634002",
+          "duration": "PT2M8S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2026 Hybrid Classix"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21347663877609163,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/572346173",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "90694689",
+        "attributes": {
+          "title": "The Space In Between",
+          "version": "Ben Böhmer Remix",
+          "isrc": "NLF711806853",
+          "duration": "PT4M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Armada Music B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6214980573035217,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/90694689",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "12743795",
+          "attributes": {
+            "title": "Tango In Space",
+            "isrc": "USA370572674",
+            "duration": "PT4M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1999 Hypnotic Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12929139513146234,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12743795",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12743786"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4383993"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "128192077",
+          "attributes": {
+            "title": "Lost In Space",
+            "isrc": "TCADJ1795795",
+            "duration": "PT3M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "TH3RD BRAIN"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4746932380743855,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/128192077",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "128192076"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7604803"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "134049293",
+          "attributes": {
+            "title": "Ladies and gentlemen we are floating in space",
+            "isrc": "GBARK9700152",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1997 Fat Possum Records under exclusive license from Sony Music Entertainment Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6939361736529851,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/134049293",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "134049292"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5175"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "186840191",
+          "attributes": {
+            "title": "Floating In Space",
+            "isrc": "SE6RU2110501",
+            "duration": "PT2M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Duck Pond Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4344811297753247,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/186840191",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "186840190"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "23650992"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "192539039",
+          "attributes": {
+            "title": "Tango in Space",
+            "isrc": "CALVP1933782",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2019 Jürg Kindle"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2633489966392517,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/192539039",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "192539038"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5509462"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218126",
+          "attributes": {
+            "title": "In the Meantime",
+            "isrc": "USEE10250270",
+            "duration": "PT5M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 Elektra Entertainment for the United States and WEA International Inc. for the world outside of the United States."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6301080199289791,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218126",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218125"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13761"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "293401719",
+          "attributes": {
+            "title": "Birds In Space",
+            "isrc": "AUFM02100001",
+            "duration": "PT6M32S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Feral Media"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12269784633512412,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/293401719",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "293401718"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "21957545"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "322901082",
+          "attributes": {
+            "title": "Dance in space",
+            "isrc": "BK4DA2320084",
+            "duration": "PT2M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2023 MAGICKK MUSIC"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5242125988006592,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/322901082",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "322901081"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "43059339"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "361722589",
+          "attributes": {
+            "title": "Lost In Space",
+            "isrc": "USAT22403022",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2024 Foster The People, LLC under exclusive license to Atlantic Recording Corporation"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.44799364969546845,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/361722589",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "361722587"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3933641"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "366676181",
+          "attributes": {
+            "title": "A Tear in Space (Airlock)",
+            "isrc": "GBUM72400788",
+            "duration": "PT3M24S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2024 Universal Music Operations Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5026302338213876,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/366676181",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "366676180"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4611746"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "392507797",
+          "attributes": {
+            "title": "Tango In Space",
+            "isrc": "GBPUP0915202",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.30891198397333847,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/392507797",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "392507792"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "51545433",
+          "attributes": {
+            "title": "One Night in Space",
+            "isrc": "USA560750482",
+            "duration": "PT6M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2008 Purple Pyramid Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5397074625195446,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/51545433",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "51545432"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "524301538",
+          "attributes": {
+            "title": "Tango In Space",
+            "version": "Bottin Remix",
+            "isrc": "GBPUP0915263",
+            "duration": "PT7M2S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2009 Nang"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12540530989937215,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/524301538",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "524301534"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "52593177",
+          "attributes": {
+            "title": "In Space",
+            "isrc": "GBCFC0100045",
+            "duration": "PT3M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2001 Parlophone / Warner Music France, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5653850417242936,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/52593177",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "52593173"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9246"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "549815095",
+          "attributes": {
+            "title": "Tango In Space",
+            "version": "Antoine Bourachot Remix",
+            "isrc": "FR6P12600060",
+            "duration": "PT5M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2729455468820951,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/549815095",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "549815094"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                },
+                {
+                  "type": "artists",
+                  "id": "32229661"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "549815096",
+          "attributes": {
+            "title": "Tango In Space",
+            "version": "Alex Gopher Rework",
+            "isrc": "FR6P12600070",
+            "duration": "PT4M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24926810745750877,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/549815096",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "549815094"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                },
+                {
+                  "type": "artists",
+                  "id": "3583931"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "560065998",
+          "attributes": {
+            "title": "Tango In Space",
+            "version": "Alex Gopher Rework",
+            "isrc": "FR6P12600070",
+            "duration": "PT4M32S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2191314294528792,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/560065998",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "560065983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "560066001",
+          "attributes": {
+            "title": "Tango In Space",
+            "version": "Antoine Bourachot Remix",
+            "isrc": "FR6P12600060",
+            "duration": "PT5M25S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16213698022228842,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/560066001",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "560065983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "572346173",
+          "attributes": {
+            "title": "Tango In Space",
+            "isrc": "QZWDE2634002",
+            "duration": "PT2M8S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2026 Hybrid Classix"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21347663877609163,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/572346173",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "572346156"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "20683218"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "90694689",
+          "attributes": {
+            "title": "The Space In Between",
+            "version": "Ben Böhmer Remix",
+            "isrc": "NLF711806853",
+            "duration": "PT4M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6214980573035217,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/90694689",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "90694688"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4560292"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "12743786",
+          "attributes": {
+            "title": "Synthesizer Classics - A Homage To The Biggest Synthesizer Hits Of The 70's & 80's",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-08-31",
+            "copyright": {
+              "text": "1999 Hypnotic Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "128192076",
+          "attributes": {
+            "title": "Lost In Space",
+            "albumType": "SINGLE",
+            "releaseDate": "2017-12-12",
+            "copyright": {
+              "text": "TH3RD BRAIN"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7604803"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "134049292",
+          "attributes": {
+            "title": "Ladies and gentlemen we are floating in space",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-07-01",
+            "copyright": {
+              "text": "(C) 1997 Fat Possum Records under exclusive license from Sony Music Entertainment Limited"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5175"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "186840190",
+          "attributes": {
+            "title": "Floating In Space",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-06-21",
+            "copyright": {
+              "text": "Duck Pond Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "23650992"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "192539038",
+          "attributes": {
+            "title": "Tango in Space",
+            "albumType": "SINGLE",
+            "releaseDate": "2019-12-27",
+            "copyright": {
+              "text": "2019 Jürg Kindle"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5509462"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218125",
+          "attributes": {
+            "title": "Resident Alien",
+            "albumType": "ALBUM",
+            "releaseDate": "1995-10-24",
+            "copyright": {
+              "text": "© 2004 Elektra Entertainment. Manufactured & Marketed by Warner Strategic Marketing"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13761"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "293401718",
+          "attributes": {
+            "title": "Birds In Space",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-07-07",
+            "copyright": {
+              "text": "Funeral Tango"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "21957545"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "322901081",
+          "attributes": {
+            "title": "Dance in space",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-10-26",
+            "copyright": {
+              "text": "2023 MAGICKK MUSIC"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "43059339"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "361722587",
+          "attributes": {
+            "title": "Lost In Space",
+            "albumType": "SINGLE",
+            "releaseDate": "2024-01-01",
+            "copyright": {
+              "text": "© 2024 Atlantic Recording Corporation"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3933641"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "366676180",
+          "attributes": {
+            "title": "A Tear in Space (Airlock)",
+            "albumType": "SINGLE",
+            "releaseDate": "2024-06-07",
+            "copyright": {
+              "text": "© 2024 Universal Music Operations Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4611746"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "392507792",
+          "attributes": {
+            "title": "Magic Fly",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-01-01",
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "51545432",
+          "attributes": {
+            "title": "The Very Best",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-09-08",
+            "copyright": {
+              "text": "(C) 2015 Cleopatra Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "524301534",
+          "attributes": {
+            "title": "The Space Remixes Volume 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-11-08",
+            "copyright": {
+              "text": "2009 Nang"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "52593173",
+          "attributes": {
+            "title": "Melody A.M.",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-01-01",
+            "copyright": {
+              "text": "Label Parlophone, © 2001 Warner Music France"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9246"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "549815094",
+          "attributes": {
+            "title": "Tango In Space Remixes",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-09-04",
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                },
+                {
+                  "type": "artists",
+                  "id": "32229661"
+                },
+                {
+                  "type": "artists",
+                  "id": "3583931"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "560065983",
+          "attributes": {
+            "title": "The Art Of Space Disco (1977-1978)",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-10-16",
+            "copyright": {
+              "text": "Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "572346156",
+          "attributes": {
+            "title": "Tiny Flock (Original Game Soundtrack)",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-11-13",
+            "copyright": {
+              "text": "2026 Hybrid Classix"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "20683218"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "90694688",
+          "attributes": {
+            "title": "The Space In Between (Ben Böhmer Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2018-06-29",
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4560292"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "13761",
+          "attributes": {
+            "name": "Spacehog"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "20683218",
+          "attributes": {
+            "name": "Future Cello"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "21957545",
+          "attributes": {
+            "name": "Funeral Tango"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "23650992",
+          "attributes": {
+            "name": "Nicolello"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "32229661",
+          "attributes": {
+            "name": "Antoine Bourachot"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3583931",
+          "attributes": {
+            "name": "Alex Gopher"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3634238",
+          "attributes": {
+            "name": "Space"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3933641",
+          "attributes": {
+            "name": "Foster The People"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "43059339",
+          "attributes": {
+            "name": "Luz Maxwell"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4352",
+          "attributes": {
+            "name": "Tangerine Dream"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4383993",
+          "attributes": {
+            "name": "Aquatic Ghost"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4560292",
+          "attributes": {
+            "name": "Jan Blomqvist"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4611746",
+          "attributes": {
+            "name": "Glass Animals"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5175",
+          "attributes": {
+            "name": "Spiritualized"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5509462",
+          "attributes": {
+            "name": "Jürg Kindle"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7604803",
+          "attributes": {
+            "name": "Emmit Fenn"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9246",
+          "attributes": {
+            "name": "Röyksopp"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "12743795",
+        "attributes": {
+          "title": "Tango In Space",
+          "isrc": "USA370572674",
+          "duration": "PT4M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1999 Hypnotic Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12929139513146234,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12743795",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "12743786"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4383993"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "12743786",
+        "attributes": {
+          "title": "Synthesizer Classics - A Homage To The Biggest Synthesizer Hits Of The 70's & 80's",
+          "albumType": "ALBUM",
+          "releaseDate": "1999-08-31",
+          "copyright": {
+            "text": "1999 Hypnotic Records"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4383993",
+        "attributes": {
+          "name": "Aquatic Ghost"
+        }
+      }
+    ]
+  }
+}

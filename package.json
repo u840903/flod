@@ -1,0 +1,33 @@
+{
+  "name": "flod",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Build TIDAL playlists from a prompt, driven by Claude Code. Official TIDAL API only.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "bin": {
+    "flod": "bin/flod.ts"
+  },
+  "scripts": {
+    "test": "node --test \"test/**/*.test.ts\"",
+    "coverage": "node --test --experimental-test-coverage --test-coverage-include=\"src/core/**\" --test-coverage-include=\"src/store/**\" --test-coverage-lines=85 \"test/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test",
+    "gen:types": "openapi-typescript spec/tidal-api-oas.json -o src/tidal/schema.d.ts",
+    "spec:update": "node scripts/update-spec.ts",
+    "m0": "node scripts/m0.ts",
+    "fixtures:golden": "node scripts/record-fixtures.ts --golden",
+    "golden": "node test/golden/golden.check.ts"
+  },
+  "dependencies": {
+    "openapi-fetch": "0.17.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "openapi-typescript": "7.13.0",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,2143 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Laura Pausini",
+    "title": "La solitudine"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "wcs9tb3jr0nFnLoxQXuzjAryND3AxifYK2YfUs4WNYlUqZK6Bn3t5dvoePJfx8zLN2b",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "186888"
+              },
+              {
+                "type": "tracks",
+                "id": "202090"
+              },
+              {
+                "type": "tracks",
+                "id": "186878"
+              },
+              {
+                "type": "tracks",
+                "id": "3191941"
+              },
+              {
+                "type": "tracks",
+                "id": "2117167"
+              },
+              {
+                "type": "tracks",
+                "id": "287912"
+              },
+              {
+                "type": "tracks",
+                "id": "23412740"
+              },
+              {
+                "type": "tracks",
+                "id": "197977"
+              },
+              {
+                "type": "tracks",
+                "id": "209346002"
+              },
+              {
+                "type": "tracks",
+                "id": "346263741"
+              },
+              {
+                "type": "tracks",
+                "id": "210210968"
+              },
+              {
+                "type": "tracks",
+                "id": "345836296"
+              },
+              {
+                "type": "tracks",
+                "id": "210037986"
+              },
+              {
+                "type": "tracks",
+                "id": "210210960"
+              },
+              {
+                "type": "tracks",
+                "id": "210222311"
+              },
+              {
+                "type": "tracks",
+                "id": "482405"
+              },
+              {
+                "type": "tracks",
+                "id": "197979"
+              },
+              {
+                "type": "tracks",
+                "id": "202092"
+              },
+              {
+                "type": "tracks",
+                "id": "202091"
+              },
+              {
+                "type": "tracks",
+                "id": "202097"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/wcs9tb3jr0nFnLoxQXuzjAryND3AxifYK2YfUs4WNYlUqZK6Bn3t5dvoePJfx8zLN2b/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "186878",
+        "attributes": {
+          "title": "Loneliness (La solitudine English Version)",
+          "isrc": "ITR009401361",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2423816259518325,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/186878",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "186888",
+        "attributes": {
+          "title": "La solitudine",
+          "isrc": "ITR009300061",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1993 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4190402771510457,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/186888",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "197977",
+        "attributes": {
+          "title": "La soledad",
+          "isrc": "ITR009400041",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1994 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3105834749739759,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/197977",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "197979",
+        "attributes": {
+          "title": "Se fué",
+          "isrc": "ITR009401391",
+          "duration": "PT4M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1993 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34422518591602635,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/197979",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "202090",
+        "attributes": {
+          "title": "La solitudine",
+          "isrc": "ITR000100057",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2001 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3751771062278491,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/202090",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "202091",
+        "attributes": {
+          "title": "Non c'è",
+          "isrc": "ITR000100058",
+          "duration": "PT4M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2001 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35721212521916496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/202091",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "202092",
+        "attributes": {
+          "title": "Strani amori",
+          "isrc": "ITR000100059",
+          "duration": "PT4M17S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2001 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4789726494708732,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/202092",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "202097",
+        "attributes": {
+          "title": "Ascolta il tuo cuore",
+          "isrc": "ITR009600931",
+          "duration": "PT4M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1996 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.374561713497198,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/202097",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "209346002",
+        "attributes": {
+          "title": "La solitudine",
+          "isrc": "ITQ002100446",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1858733594417572,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/209346002",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "210037986",
+        "attributes": {
+          "title": "La solitudine",
+          "isrc": "ITQ002100446",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21187296509742737,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/210037986",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "210210960",
+        "attributes": {
+          "title": "La solitudine / La soledad / Loneliness",
+          "isrc": "ITQ002100806",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24615563452243805,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/210210960",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "210210968",
+        "attributes": {
+          "title": "La solitudine",
+          "isrc": "ITQ002100446",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22896438837051392,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/210210968",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "210222311",
+        "attributes": {
+          "title": "La solitudine (Live at San Siro, Milano, 2007)",
+          "isrc": "ITQ002101043",
+          "duration": "PT4M14S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27226126194000244,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/210222311",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2117167",
+        "attributes": {
+          "title": "La solitudine (Live)",
+          "isrc": "ITR000700180",
+          "duration": "PT4M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2007 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2117167",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23412740",
+        "attributes": {
+          "title": "La solitudine (with Ennio Morricone)",
+          "isrc": "ITR001300173",
+          "duration": "PT5M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2013 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21109217048487838,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23412740",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "287912",
+        "attributes": {
+          "title": "La solitudine (Live)",
+          "isrc": "ITR000500105",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18368573741356584,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/287912",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3191941",
+        "attributes": {
+          "title": "La solitudine - Napoli (Live)",
+          "isrc": "ITR000900059",
+          "duration": "PT4M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09235081577351609,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3191941",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "345836296",
+        "attributes": {
+          "title": "La solitudine",
+          "isrc": "ITR009300061",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2024 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17351290583610535,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/345836296",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "346263741",
+        "attributes": {
+          "title": "La solitudine",
+          "isrc": "ITR009300061",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2024 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1934155456351753,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/346263741",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "482405",
+        "attributes": {
+          "title": "Entre tú y mil mares",
+          "isrc": "ITR000001131",
+          "duration": "PT3M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2000 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3954297451420671,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/482405",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "186878",
+          "attributes": {
+            "title": "Loneliness (La solitudine English Version)",
+            "isrc": "ITR009401361",
+            "duration": "PT4M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2423816259518325,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/186878",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "186877"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "186888",
+          "attributes": {
+            "title": "La solitudine",
+            "isrc": "ITR009300061",
+            "duration": "PT3M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1993 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4190402771510457,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/186888",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "186877"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "197977",
+          "attributes": {
+            "title": "La soledad",
+            "isrc": "ITR009400041",
+            "duration": "PT4M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1994 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3105834749739759,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/197977",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "197971"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "197979",
+          "attributes": {
+            "title": "Se fué",
+            "isrc": "ITR009401391",
+            "duration": "PT4M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1993 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34422518591602635,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/197979",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "197971"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "202090",
+          "attributes": {
+            "title": "La solitudine",
+            "isrc": "ITR000100057",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2001 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3751771062278491,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/202090",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "202088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "202091",
+          "attributes": {
+            "title": "Non c'è",
+            "isrc": "ITR000100058",
+            "duration": "PT4M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2001 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.35721212521916496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/202091",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "202088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "202092",
+          "attributes": {
+            "title": "Strani amori",
+            "isrc": "ITR000100059",
+            "duration": "PT4M17S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2001 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4789726494708732,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/202092",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "202088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "202097",
+          "attributes": {
+            "title": "Ascolta il tuo cuore",
+            "isrc": "ITR009600931",
+            "duration": "PT4M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1996 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.374561713497198,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/202097",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "202088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "209346002",
+          "attributes": {
+            "title": "La solitudine",
+            "isrc": "ITQ002100446",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1858733594417572,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/209346002",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "209346000"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "210037986",
+          "attributes": {
+            "title": "La solitudine",
+            "isrc": "ITQ002100446",
+            "duration": "PT3M57S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21187296509742737,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/210037986",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "210037978"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "210210960",
+          "attributes": {
+            "title": "La solitudine / La soledad / Loneliness",
+            "isrc": "ITQ002100806",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24615563452243805,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/210210960",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "210210943"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "210210968",
+          "attributes": {
+            "title": "La solitudine",
+            "isrc": "ITQ002100446",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22896438837051392,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/210210968",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "210210943"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "210222311",
+          "attributes": {
+            "title": "La solitudine (Live at San Siro, Milano, 2007)",
+            "isrc": "ITQ002101043",
+            "duration": "PT4M14S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Warner Music Italy, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27226126194000244,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/210222311",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "210222305"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2117167",
+          "attributes": {
+            "title": "La solitudine (Live)",
+            "isrc": "ITR000700180",
+            "duration": "PT4M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2007 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0644018833628713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2117167",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2117162"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23412740",
+          "attributes": {
+            "title": "La solitudine (with Ennio Morricone)",
+            "isrc": "ITR001300173",
+            "duration": "PT5M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2013 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21109217048487838,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23412740",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23412738"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                },
+                {
+                  "type": "artists",
+                  "id": "4082"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "287912",
+          "attributes": {
+            "title": "La solitudine (Live)",
+            "isrc": "ITR000500105",
+            "duration": "PT4M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.18368573741356584,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/287912",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "287908"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3191941",
+          "attributes": {
+            "title": "La solitudine - Napoli (Live)",
+            "isrc": "ITR000900059",
+            "duration": "PT4M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09235081577351609,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3191941",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3191927"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "345836296",
+          "attributes": {
+            "title": "La solitudine",
+            "isrc": "ITR009300061",
+            "duration": "PT3M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2024 Warner Music Group - X5 Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17351290583610535,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/345836296",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "345836276"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "346263741",
+          "attributes": {
+            "title": "La solitudine",
+            "isrc": "ITR009300061",
+            "duration": "PT3M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2024 Warner Music Group - X5 Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1934155456351753,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/346263741",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "346263720"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "482405",
+          "attributes": {
+            "title": "Entre tú y mil mares",
+            "isrc": "ITR000001131",
+            "duration": "PT3M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2000 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3954297451420671,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/482405",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "482401"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "186877",
+          "attributes": {
+            "title": "Laura Pausini",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-08-03",
+            "copyright": {
+              "text": "© 2000 V2 to V3 Conversion - Default C Credit."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "197971",
+          "attributes": {
+            "title": "Laura Pausini",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-01-01",
+            "copyright": {
+              "text": "© 1994 CGD East West S.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "202088",
+          "attributes": {
+            "title": "The Best of Laura Pausini - E ritorno da te",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-10-16",
+            "copyright": {
+              "text": "© 2001CGD East West srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "209346000",
+          "attributes": {
+            "title": "The Best of Laura Pausini: E ritorno da te",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-10-16",
+            "copyright": {
+              "text": "Under exclusive license to Warner Music Italy, a Warner Music Group Company, © 2001 Warner Music Italy, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "210037978",
+          "attributes": {
+            "title": "Laura Pausini",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-08-03",
+            "copyright": {
+              "text": "© 1993 Warner Music Italy, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "210210943",
+          "attributes": {
+            "title": "Laura Pausini: 25 Aniversario (Spanish Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-08-03",
+            "copyright": {
+              "text": "© 2019 Atlantic/Warner Music Italy a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "210222305",
+          "attributes": {
+            "title": "San Siro 2007 (Live) [Deluxe]",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-11-30",
+            "copyright": {
+              "text": "© 2007 Warner Music Italy, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2117162",
+          "attributes": {
+            "title": "San Siro 2007",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-11-30",
+            "copyright": {
+              "text": "© 2007 Warner Music Italia S.r.l. a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "23412738",
+          "attributes": {
+            "title": "20 The Greatest Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-11-19",
+            "copyright": {
+              "text": "© 2013 Warner Music Italia Srl - Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "287908",
+          "attributes": {
+            "title": "Live in Paris 05",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-11-29",
+            "copyright": {
+              "text": "© 2005 Warner Music Italia S.r.l. a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3191927",
+          "attributes": {
+            "title": "Laura live world tour 09",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-12-22",
+            "copyright": {
+              "text": "© 2009 Warner Music Italia S.r.l. a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "345836276",
+          "attributes": {
+            "title": "Sanremo '24",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-02-20",
+            "copyright": {
+              "text": "2024 Warner Music Group - X5 Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "346263720",
+          "attributes": {
+            "title": "Scaletta Sanremo 2024",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-02-21",
+            "copyright": {
+              "text": "2024 Warner Music Group - X5 Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "482401",
+          "attributes": {
+            "title": "Entre tú y mil mares",
+            "albumType": "ALBUM",
+            "releaseDate": "2000-09-12",
+            "copyright": {
+              "text": "© 2000 CGD East West S.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "12133",
+          "attributes": {
+            "name": "Laura Pausini"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4082",
+          "attributes": {
+            "name": "Ennio Morricone"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "186878",
+        "attributes": {
+          "title": "Loneliness (La solitudine English Version)",
+          "isrc": "ITR009401361",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2423816259518325,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/186878",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "186877"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "12133"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "121501374",
+        "attributes": {
+          "title": "Loneliness (La solitudine English Version)",
+          "isrc": "ITR009401361",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3149070739746094,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/121501374",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "121501343"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "12133"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "365320503",
+        "attributes": {
+          "title": "Loneliness",
+          "isrc": "ITR009401361",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2024 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.082083039377122,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/365320503",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "365320477"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "12133"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "365297335",
+        "attributes": {
+          "title": "Loneliness",
+          "isrc": "ITR009401361",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2024 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/365297335",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "365297308"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "12133"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "121501343",
+        "attributes": {
+          "title": "Laura Pausini: 25 Aniversario (Spanish Version)",
+          "albumType": "ALBUM",
+          "releaseDate": "1994-01-01",
+          "copyright": {
+            "text": "© 2019 Atlantic/Warner Music Italy a Warner Music Group Company"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "12133"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "186877",
+        "attributes": {
+          "title": "Laura Pausini",
+          "albumType": "ALBUM",
+          "releaseDate": "1993-08-03",
+          "copyright": {
+            "text": "© 2000 V2 to V3 Conversion - Default C Credit."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "12133"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "365297308",
+        "attributes": {
+          "title": "Feeling Good - Adult Pop Favorites",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-05-28",
+          "copyright": {
+            "text": "2024 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "365320477",
+        "attributes": {
+          "title": "Feeling Good - Adult Pop Favorites",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-05-28",
+          "copyright": {
+            "text": "2024 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "12133",
+        "attributes": {
+          "name": "Laura Pausini"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      }
+    ]
+  }
+}

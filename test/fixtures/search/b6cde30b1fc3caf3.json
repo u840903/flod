@@ -1,0 +1,2178 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Spagna",
+    "title": "Easy Lady"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "8XhHnFtufcizPK8aAPRGPsaFPjpVt4SE5LIjxQJZ0L8FNTuaOf",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "16204559"
+              },
+              {
+                "type": "tracks",
+                "id": "2855410"
+              },
+              {
+                "type": "tracks",
+                "id": "19388431"
+              },
+              {
+                "type": "tracks",
+                "id": "17564169"
+              },
+              {
+                "type": "tracks",
+                "id": "34019578"
+              },
+              {
+                "type": "tracks",
+                "id": "33998868"
+              },
+              {
+                "type": "tracks",
+                "id": "651184"
+              },
+              {
+                "type": "tracks",
+                "id": "28368"
+              },
+              {
+                "type": "tracks",
+                "id": "653802"
+              },
+              {
+                "type": "tracks",
+                "id": "653791"
+              },
+              {
+                "type": "tracks",
+                "id": "90240361"
+              },
+              {
+                "type": "tracks",
+                "id": "2815819"
+              },
+              {
+                "type": "tracks",
+                "id": "181882617"
+              },
+              {
+                "type": "tracks",
+                "id": "181882625"
+              },
+              {
+                "type": "tracks",
+                "id": "15193772"
+              },
+              {
+                "type": "tracks",
+                "id": "75051384"
+              },
+              {
+                "type": "tracks",
+                "id": "75652243"
+              },
+              {
+                "type": "tracks",
+                "id": "220660612"
+              },
+              {
+                "type": "tracks",
+                "id": "181882619"
+              },
+              {
+                "type": "tracks",
+                "id": "181882622"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/8XhHnFtufcizPK8aAPRGPsaFPjpVt4SE5LIjxQJZ0L8FNTuaOf/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "15193772",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Radio Mix",
+          "isrc": "DEB550400101",
+          "duration": "PT3M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2011 Hitbox"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/15193772",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "16204559",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4345283786206957,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/16204559",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "17564169",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITS041100079",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Azzurra Music srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2855782506639918,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/17564169",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181882617",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Nicola Fasano & Steve Forest Radio Mix",
+          "isrc": "IT0210902001",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Off Limits"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2578273117542267,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181882617",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181882619",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Favretto Remix Radio Edit",
+          "isrc": "IT0210902021",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Off Limits"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21320074796676636,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181882619",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181882622",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Congorock Extended",
+          "isrc": "IT0210902012",
+          "duration": "PT6M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Off Limits"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14453071355819702,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181882622",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181882625",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Original Alike",
+          "isrc": "IT0210902042",
+          "duration": "PT4M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Off Limits"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13702261684598518,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181882625",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "19388431",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITS041100079",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Azzurra Music Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22374310839737607,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/19388431",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "220660612",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Remix",
+          "isrc": "QZGWW2135149",
+          "duration": "PT2M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "xart"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22305884957313538,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/220660612",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2815819",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10128350824336164,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2815819",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "28368",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17177640903508645,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/28368",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2855410",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.37278644249417836,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2855410",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "33998868",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31335486501868365,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/33998868",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34019578",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.32199373841285706,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34019578",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "651184",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21835456992950114,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/651184",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "653791",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Band Of Gipsies 12\" Remix",
+          "isrc": "ITM000102522",
+          "duration": "PT5M17S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1993 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472107434646057,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/653791",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "653802",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1188037667257426,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/653802",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "75051384",
+        "attributes": {
+          "title": "Easy Lady",
+          "isrc": "ITM009901396",
+          "duration": "PT4M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06765097145403548,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/75051384",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "75652243",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Reggae Version",
+          "isrc": "ITD561700046",
+          "duration": "PT3M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Soul Trade Music Publishing Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472299545137936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/75652243",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "90240361",
+        "attributes": {
+          "title": "Easy Lady (Radio Mix)",
+          "isrc": "DEB550400101",
+          "duration": "PT3M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Hitbox"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27506932616233826,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/90240361",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "15193772",
+          "attributes": {
+            "title": "Easy Lady",
+            "version": "Radio Mix",
+            "isrc": "DEB550400101",
+            "duration": "PT3M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2011 Hitbox"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10133492164004973,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/15193772",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "15193740"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6968828"
+                },
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "16204559",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4345283786206957,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/16204559",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "16204212"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "17564169",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITS041100079",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Azzurra Music srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2855782506639918,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/17564169",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "17564124"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181882617",
+          "attributes": {
+            "title": "Easy Lady",
+            "version": "Nicola Fasano & Steve Forest Radio Mix",
+            "isrc": "IT0210902001",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Off Limits"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2578273117542267,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181882617",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181882616"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181882619",
+          "attributes": {
+            "title": "Easy Lady",
+            "version": "Favretto Remix Radio Edit",
+            "isrc": "IT0210902021",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Off Limits"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21320074796676636,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181882619",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181882616"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181882622",
+          "attributes": {
+            "title": "Easy Lady",
+            "version": "Congorock Extended",
+            "isrc": "IT0210902012",
+            "duration": "PT6M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Off Limits"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14453071355819702,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181882622",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181882616"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "181882625",
+          "attributes": {
+            "title": "Easy Lady",
+            "version": "Original Alike",
+            "isrc": "IT0210902042",
+            "duration": "PT4M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Off Limits"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13702261684598518,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181882625",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181882616"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "19388431",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITS041100079",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Azzurra Music Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22374310839737607,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/19388431",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "19388376"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "220660612",
+          "attributes": {
+            "title": "Easy Lady",
+            "version": "Remix",
+            "isrc": "QZGWW2135149",
+            "duration": "PT2M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "xart"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22305884957313538,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/220660612",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "220660611"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2815819",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10128350824336164,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2815819",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2815803"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "28368",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17177640903508645,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/28368",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "28367"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2855410",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.37278644249417836,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2855410",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2855409"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "33998868",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.31335486501868365,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/33998868",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "33998866"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "34019578",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.32199373841285706,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/34019578",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "34019577"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "651184",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21835456992950114,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/651184",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "651182"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "653791",
+          "attributes": {
+            "title": "Easy Lady",
+            "version": "Band Of Gipsies 12\" Remix",
+            "isrc": "ITM000102522",
+            "duration": "PT5M17S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1993 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472107434646057,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/653791",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "653790"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "653802",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1188037667257426,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/653802",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "653790"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "75051384",
+          "attributes": {
+            "title": "Easy Lady",
+            "isrc": "ITM009901396",
+            "duration": "PT4M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A. under exclusive license to BMG Rights Management S.R.L."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06765097145403548,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/75051384",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "75051366"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "75652243",
+          "attributes": {
+            "title": "Easy Lady",
+            "version": "Reggae Version",
+            "isrc": "ITD561700046",
+            "duration": "PT3M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Soul Trade Music Publishing Group Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472299545137936,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/75652243",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "75652237"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "90240361",
+          "attributes": {
+            "title": "Easy Lady (Radio Mix)",
+            "isrc": "DEB550400101",
+            "duration": "PT3M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Hitbox"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27506932616233826,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/90240361",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "90240356"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6968828"
+                },
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "15193740",
+          "attributes": {
+            "title": "House the 80s",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-05-01",
+            "copyright": {
+              "text": "2012 Sounds United Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "16204212",
+          "attributes": {
+            "title": "Pure... 80s",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-07-13",
+            "copyright": {
+              "text": "(P) 2012 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "17564124",
+          "attributes": {
+            "title": "Mamma Maria - 50 successi italiani anni 80 (Sarà perchè ti amo, Storie di tutti i giorni, Su di noi, Felicità)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-09-21",
+            "copyright": {
+              "text": "Blue Music Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Sarà perchè ti amo, Storie di tutti i giorni, Su di noi, Felicità"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "181882616",
+          "attributes": {
+            "title": "Easy Lady (2009 Remake)",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-09-11",
+            "copyright": {
+              "text": "Off Limits"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "19388376",
+          "attributes": {
+            "title": "80's Forever! 75 Greatest Hits... (I Need a Hero, Nothing Compares 2 U, Fiore Di Maggio, All Night Long, Another Brick in the Wall, Figli Delle Stelle...)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-10-18",
+            "copyright": {
+              "text": "Blue Music Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "I Need a Hero, Nothing Compares 2 U, Fiore Di Maggio, All Night Long, Another Brick in the Wall, Figli Delle Stelle..."
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "220660611",
+          "attributes": {
+            "title": "Easy Lady (Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-07-21",
+            "copyright": {
+              "text": "xart"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                },
+                {
+                  "type": "artists",
+                  "id": "10117438"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2815803",
+          "attributes": {
+            "title": "Le Sue Più Belle Canzoni",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-05-07",
+            "copyright": {
+              "text": "This Compilation (P) 2004 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "28367",
+          "attributes": {
+            "title": "I Grandi Successi",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-02-01",
+            "copyright": {
+              "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAINMENT (Italy) Spa"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2855409",
+          "attributes": {
+            "title": "Ivana Spagna",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-05-31",
+            "copyright": {
+              "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "33998866",
+          "attributes": {
+            "title": "Dance Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-04-29",
+            "copyright": {
+              "text": "This Product (P) 1997 Sony Music Entertainment (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "34019577",
+          "attributes": {
+            "title": "Ivana Spagna",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-05-31",
+            "copyright": {
+              "text": "This Compilation (P) 2007 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "651182",
+          "attributes": {
+            "title": "Dance Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-04-29",
+            "copyright": {
+              "text": "This Product (P) 1997 Sony Music Entertainment (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "653790",
+          "attributes": {
+            "title": "Spagna & Spagna Greatest Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-08-19",
+            "copyright": {
+              "text": "This Compilation (P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "75051366",
+          "attributes": {
+            "title": "Dig'Hits All 80'S",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-10-02",
+            "copyright": {
+              "text": "(P) 2006 SONY BMG MUSIC ENTERTAINMENT"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "75652237",
+          "attributes": {
+            "title": "L'arte di arrangiarsi",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-07-04",
+            "copyright": {
+              "text": "Soul Trade Music Publishing Group Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3312"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "90240356",
+          "attributes": {
+            "title": "New Italo Disco: Reloaded Hits & New Songs",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-07-20",
+            "copyright": {
+              "text": "Sounds United"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10117438",
+          "attributes": {
+            "name": "Alex Sauvage"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3312",
+          "attributes": {
+            "name": "Ivana Spagna"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6968828",
+          "attributes": {
+            "name": "Ice & Cream"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "15193772",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Radio Mix",
+          "isrc": "DEB550400101",
+          "duration": "PT3M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2011 Hitbox"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/15193772",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "15193740"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "6968828"
+              },
+              {
+                "type": "artists",
+                "id": "3312"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "10972527",
+        "attributes": {
+          "title": "Easy Lady",
+          "version": "Radio Mix",
+          "isrc": "DEB550400101",
+          "duration": "PT3M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2011 Hitbox"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06763927857612613,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/10972527",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "10972516"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "6968828"
+              },
+              {
+                "type": "artists",
+                "id": "3312"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "90240361",
+        "attributes": {
+          "title": "Easy Lady (Radio Mix)",
+          "isrc": "DEB550400101",
+          "duration": "PT3M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Hitbox"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27506932616233826,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/90240361",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "90240356"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "6968828"
+              },
+              {
+                "type": "artists",
+                "id": "3312"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "10972516",
+        "attributes": {
+          "title": "Eurodance 2012",
+          "albumType": "ALBUM",
+          "releaseDate": "2011-12-07",
+          "copyright": {
+            "text": "2011 Sounds United"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "15193740",
+        "attributes": {
+          "title": "House the 80s",
+          "albumType": "ALBUM",
+          "releaseDate": "2012-05-01",
+          "copyright": {
+            "text": "2012 Sounds United Records"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "90240356",
+        "attributes": {
+          "title": "New Italo Disco: Reloaded Hits & New Songs",
+          "albumType": "ALBUM",
+          "releaseDate": "2018-07-20",
+          "copyright": {
+            "text": "Sounds United"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3312",
+        "attributes": {
+          "name": "Ivana Spagna"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "6968828",
+        "attributes": {
+          "name": "Ice & Cream"
+        }
+      }
+    ]
+  }
+}

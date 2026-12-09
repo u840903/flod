@@ -1,0 +1,3032 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Jacno",
+    "title": "Rectangle"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "7WWZpWooHF2uk21EqhRp2G6mMLIv6cbI5XZFu4p7ufvxcz",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "95009705"
+              },
+              {
+                "type": "tracks",
+                "id": "69652794"
+              },
+              {
+                "type": "tracks",
+                "id": "78595798"
+              },
+              {
+                "type": "tracks",
+                "id": "95009707"
+              },
+              {
+                "type": "tracks",
+                "id": "330793229"
+              },
+              {
+                "type": "tracks",
+                "id": "112326467"
+              },
+              {
+                "type": "tracks",
+                "id": "147364397"
+              },
+              {
+                "type": "tracks",
+                "id": "270529173"
+              },
+              {
+                "type": "tracks",
+                "id": "114293947"
+              },
+              {
+                "type": "tracks",
+                "id": "95009709"
+              },
+              {
+                "type": "tracks",
+                "id": "491448632"
+              },
+              {
+                "type": "tracks",
+                "id": "86466918"
+              },
+              {
+                "type": "tracks",
+                "id": "78331269"
+              },
+              {
+                "type": "tracks",
+                "id": "67967913"
+              },
+              {
+                "type": "tracks",
+                "id": "95507542"
+              },
+              {
+                "type": "tracks",
+                "id": "196824619"
+              },
+              {
+                "type": "tracks",
+                "id": "437315651"
+              },
+              {
+                "type": "tracks",
+                "id": "96770583"
+              },
+              {
+                "type": "tracks",
+                "id": "205787817"
+              },
+              {
+                "type": "tracks",
+                "id": "577425148"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/7WWZpWooHF2uk21EqhRp2G6mMLIv6cbI5XZFu4p7ufvxcz/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "112326467",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix)",
+          "version": "Radio Edit",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Columbia Berlin distributed by The Orchard, a Sony Music Entertainment company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6982141984586235,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/112326467",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "114293947",
+        "attributes": {
+          "title": "Rectangle",
+          "isrc": "TCAEG1987088",
+          "duration": "PT5M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Echoberyl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09673085083831444,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/114293947",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147364397",
+        "attributes": {
+          "title": "Rectangle",
+          "isrc": "QZHN92084904",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1020859 Records DK"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08880270021230958,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147364397",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "196824619",
+        "attributes": {
+          "title": "Iguana (Reggaeton Instrumental)",
+          "isrc": "QZMEP2139414",
+          "duration": "PT3M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Ultra Beats"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16156503190993382,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/196824619",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "205787817",
+        "attributes": {
+          "title": "Janáček: On an Overgrown Path, JW VIII/17 (Arr. Rumler for String Orchestra), Book 2: XII. Allegretto",
+          "isrc": "DEB331759723",
+          "duration": "PT3M27S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 ECM Records GmbH, under exclusive license to Deutsche Grammophon GmbH, Berlin"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3265167430275962,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/205787817",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "270529173",
+        "attributes": {
+          "title": "REACT",
+          "isrc": "GBARL2202525",
+          "duration": "PT3M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 Relentless Records under exclusive licence to Sony Music Entertainment UK Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6665457387050919,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/270529173",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "330793229",
+        "attributes": {
+          "title": "Rectangle",
+          "isrc": "CH7812368761",
+          "duration": "PT2M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Dance Magic Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16080603055089104,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/330793229",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "437315651",
+        "attributes": {
+          "title": "CAMINO RECTO",
+          "isrc": "QZRP42594823",
+          "duration": "PT1M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "MR$"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26712703684665084,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/437315651",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491448632",
+        "attributes": {
+          "title": "rectangle lens",
+          "isrc": "GBBPW2602406",
+          "duration": "PT1M37S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "10k & Tan Cressida & Surf Gang Records under exclusive license to The Harp"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2606978226583591,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491448632",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "577425148",
+        "attributes": {
+          "title": "limerent object",
+          "isrc": "QT6RW2603394",
+          "duration": "PT3M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "jacal"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43154258621822084,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/577425148",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "67967913",
+        "attributes": {
+          "title": "The Age of Rectangles",
+          "isrc": "USA4D0515207",
+          "duration": "PT3M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2005 Darla Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/67967913",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "69652794",
+        "attributes": {
+          "title": "Rectangle",
+          "isrc": "FRZ551100011",
+          "duration": "PT3M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2017 IDOL"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19860410735266587,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/69652794",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "78331269",
+        "attributes": {
+          "title": "Rectangles",
+          "isrc": "SE5IB1600653",
+          "duration": "PT2M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "DJ Derelict"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10985797461573134,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/78331269",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "78595798",
+        "attributes": {
+          "title": "Rectangle",
+          "version": "",
+          "isrc": "GBHCD1150034",
+          "duration": "PT3M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 ZE Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/78595798",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "86466918",
+        "attributes": {
+          "title": "Rectangles",
+          "isrc": "DES381807004",
+          "duration": "PT7M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Neue Meister/Edel Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09670642509888933,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/86466918",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "95009705",
+        "attributes": {
+          "title": "Rectangle",
+          "isrc": "GBHCD1150551",
+          "duration": "PT3M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Celluloid"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3453921860184192,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/95009705",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "95009707",
+        "attributes": {
+          "title": "Triangle",
+          "isrc": "GBHCD1150553",
+          "duration": "PT3M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Celluloid"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22112927610546415,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/95009707",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "95009709",
+        "attributes": {
+          "title": "Cercle",
+          "isrc": "GBHCD1150555",
+          "duration": "PT3M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Celluloid"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13631726139503625,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/95009709",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "95507542",
+        "attributes": {
+          "title": "Knights of the Jaguar",
+          "version": "Original Mix",
+          "isrc": "DEY471815086",
+          "duration": "PT6M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Good For You Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5557928175709838,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/95507542",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "96770583",
+        "attributes": {
+          "title": "Eigen Rechten",
+          "isrc": "NLG661800898",
+          "duration": "PT2M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2018 Top Notch Music BV"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06470470605169346,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/96770583",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "112326467",
+          "attributes": {
+            "title": "One Day / Reckoning Song (Wankelmut Remix)",
+            "version": "Radio Edit",
+            "isrc": "DEQ321200132",
+            "duration": "PT3M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 Columbia Berlin distributed by The Orchard, a Sony Music Entertainment company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6982141984586235,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/112326467",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "112326466"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4751617"
+                },
+                {
+                  "type": "artists",
+                  "id": "39153715"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "114293947",
+          "attributes": {
+            "title": "Rectangle",
+            "isrc": "TCAEG1987088",
+            "duration": "PT5M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2019 Echoberyl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09673085083831444,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/114293947",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "114293940"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16418910"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147364397",
+          "attributes": {
+            "title": "Rectangle",
+            "isrc": "QZHN92084904",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1020859 Records DK"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08880270021230958,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147364397",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147364393"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10503906"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "196824619",
+          "attributes": {
+            "title": "Iguana (Reggaeton Instrumental)",
+            "isrc": "QZMEP2139414",
+            "duration": "PT3M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Ultra Beats"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16156503190993382,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/196824619",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "196824618"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "19141257"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "205787817",
+          "attributes": {
+            "title": "Janáček: On an Overgrown Path, JW VIII/17 (Arr. Rumler for String Orchestra), Book 2: XII. Allegretto",
+            "isrc": "DEB331759723",
+            "duration": "PT3M27S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 ECM Records GmbH, under exclusive license to Deutsche Grammophon GmbH, Berlin"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3265167430275962,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/205787817",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "205787794"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6110026"
+                },
+                {
+                  "type": "artists",
+                  "id": "8392545"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "270529173",
+          "attributes": {
+            "title": "REACT",
+            "isrc": "GBARL2202525",
+            "duration": "PT3M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 Relentless Records under exclusive licence to Sony Music Entertainment UK Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6665457387050919,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/270529173",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "270529171"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "25809475"
+                },
+                {
+                  "type": "artists",
+                  "id": "5171506"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "330793229",
+          "attributes": {
+            "title": "Rectangle",
+            "isrc": "CH7812368761",
+            "duration": "PT2M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Dance Magic Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16080603055089104,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/330793229",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "330793228"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4064554"
+                },
+                {
+                  "type": "artists",
+                  "id": "6162857"
+                },
+                {
+                  "type": "artists",
+                  "id": "13594116"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "437315651",
+          "attributes": {
+            "title": "CAMINO RECTO",
+            "isrc": "QZRP42594823",
+            "duration": "PT1M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "MR$"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26712703684665084,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/437315651",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "437315650"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "42954342"
+                },
+                {
+                  "type": "artists",
+                  "id": "45114051"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491448632",
+          "attributes": {
+            "title": "rectangle lens",
+            "isrc": "GBBPW2602406",
+            "duration": "PT1M37S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "10k & Tan Cressida & Surf Gang Records under exclusive license to The Harp"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2606978226583591,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491448632",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491448608"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4774205"
+                },
+                {
+                  "type": "artists",
+                  "id": "18556562"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "577425148",
+          "attributes": {
+            "title": "limerent object",
+            "isrc": "QT6RW2603394",
+            "duration": "PT3M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "jacal"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43154258621822084,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/577425148",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "577425146"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16293587"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "67967913",
+          "attributes": {
+            "title": "The Age of Rectangles",
+            "isrc": "USA4D0515207",
+            "duration": "PT3M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2005 Darla Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09622494509875713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/67967913",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "67967906"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3560503"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "69652794",
+          "attributes": {
+            "title": "Rectangle",
+            "isrc": "FRZ551100011",
+            "duration": "PT3M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2017 IDOL"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19860410735266587,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/69652794",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "69652783"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "17802"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "78331269",
+          "attributes": {
+            "title": "Rectangles",
+            "isrc": "SE5IB1600653",
+            "duration": "PT2M33S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "DJ Derelict"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10985797461573134,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/78331269",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "78331268"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9083195"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "78595798",
+          "attributes": {
+            "title": "Rectangle",
+            "version": "",
+            "isrc": "GBHCD1150034",
+            "duration": "PT3M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 ZE Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09622494509875713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/78595798",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "78595790"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "17802"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "86466918",
+          "attributes": {
+            "title": "Rectangles",
+            "isrc": "DES381807004",
+            "duration": "PT7M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Neue Meister/Edel Germany GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09670642509888933,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/86466918",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "86466913"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4909902"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "95009705",
+          "attributes": {
+            "title": "Rectangle",
+            "isrc": "GBHCD1150551",
+            "duration": "PT3M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Celluloid"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3453921860184192,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/95009705",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "95009704"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "17802"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "95009707",
+          "attributes": {
+            "title": "Triangle",
+            "isrc": "GBHCD1150553",
+            "duration": "PT3M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Celluloid"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22112927610546415,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/95009707",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "95009704"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "17802"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "95009709",
+          "attributes": {
+            "title": "Cercle",
+            "isrc": "GBHCD1150555",
+            "duration": "PT3M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Celluloid"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13631726139503625,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/95009709",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "95009704"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "17802"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "95507542",
+          "attributes": {
+            "title": "Knights of the Jaguar",
+            "version": "Original Mix",
+            "isrc": "DEY471815086",
+            "duration": "PT6M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2018 Good For You Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5557928175709838,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/95507542",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "95507538"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4135315"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "96770583",
+          "attributes": {
+            "title": "Eigen Rechten",
+            "isrc": "NLG661800898",
+            "duration": "PT2M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2018 Top Notch Music BV"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06470470605169346,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/96770583",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "96770573"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6281163"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "112326466",
+          "attributes": {
+            "title": "One Day / Reckoning Song (Wankelmut Remix)",
+            "albumType": "EP",
+            "releaseDate": "2012-08-03",
+            "copyright": {
+              "text": "(C) 2012 FOUR MUSIC PRODUCTIONS GmbH a Sony Music Entertainment company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4751617"
+                },
+                {
+                  "type": "artists",
+                  "id": "39153715"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "114293940",
+          "attributes": {
+            "title": "Apparition",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-07-27",
+            "copyright": {
+              "text": "2019 Echoberyl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16418910"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147364393",
+          "attributes": {
+            "title": "Shapez.Io (Original Game Soundtrack)",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-07-10",
+            "copyright": {
+              "text": "1020859 Records DK"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10503906"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "196824618",
+          "attributes": {
+            "title": "Iguana (Reggaeton Instrumental)",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-09-05",
+            "copyright": {
+              "text": "Ultra Beats"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "19141257"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "205787794",
+          "attributes": {
+            "title": "Leoš Janáček: On An Overgrown Path",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-11-26",
+            "copyright": {
+              "text": "© 2021 ECM Records GmbH, under exclusive license to Deutsche Grammophon GmbH, Berlin"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "29356820"
+                },
+                {
+                  "type": "artists",
+                  "id": "6110026"
+                },
+                {
+                  "type": "artists",
+                  "id": "8392545"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "270529171",
+          "attributes": {
+            "title": "REACT",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-07-31",
+            "copyright": {
+              "text": "(P) 2023 Relentless Records under exclusive licence to Sony Music Entertainment UK Limited"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "25809475"
+                },
+                {
+                  "type": "artists",
+                  "id": "5171506"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "330793228",
+          "attributes": {
+            "title": "Rectangle",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-12-08",
+            "copyright": {
+              "text": "Dance Magic Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4064554"
+                },
+                {
+                  "type": "artists",
+                  "id": "6162857"
+                },
+                {
+                  "type": "artists",
+                  "id": "13594116"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "437315650",
+          "attributes": {
+            "title": "DEAF AF",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-05-27",
+            "copyright": {
+              "text": "MR$"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "42954342"
+                },
+                {
+                  "type": "artists",
+                  "id": "45114051"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "491448608",
+          "attributes": {
+            "title": "POMPEII // UTILITY",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-04-03",
+            "copyright": {
+              "text": "10k & Tan Cressida & Surf Gang Records under exclusive license to The Harp"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4774205"
+                },
+                {
+                  "type": "artists",
+                  "id": "36706055"
+                },
+                {
+                  "type": "artists",
+                  "id": "18556562"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "577425146",
+          "attributes": {
+            "title": "limerent object",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-13",
+            "copyright": {
+              "text": "jacal"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16293587"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "67967906",
+          "attributes": {
+            "title": "Memory Column, Early Works & Rarities",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-03-29",
+            "copyright": {
+              "text": "(C) 2005 Darla Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3560503"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "69652783",
+          "attributes": {
+            "title": "France 70 (Folk, Rock & Electronic Rare Gems from the 70's)",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-01-27",
+            "copyright": {
+              "text": "2017 IDOL"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "78331268",
+          "attributes": {
+            "title": "Rectangles",
+            "albumType": "SINGLE",
+            "releaseDate": "2017-09-16",
+            "copyright": {
+              "text": "DJ Derelict"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9083195"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "78595790",
+          "attributes": {
+            "title": "Frenchy & Chic",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-09-15",
+            "copyright": {
+              "text": "(C) 2017 ZE Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "86466913",
+          "attributes": {
+            "title": "Waende",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-06-01",
+            "copyright": {
+              "text": "Neue Meister/Edel Germany GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4909902"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "95009704",
+          "attributes": {
+            "title": "Jacno",
+            "albumType": "ALBUM",
+            "releaseDate": "1979-05-02",
+            "copyright": {
+              "text": "Celluloid"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "17802"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "95507538",
+          "attributes": {
+            "title": "Paradise Garage: Inspirations",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-10-12",
+            "copyright": {
+              "text": "2018 Good For You Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "96770573",
+          "attributes": {
+            "title": "Andere Leven",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-10-19",
+            "copyright": {
+              "text": "© 2018 Top Notch Music BV"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6281163"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10503906",
+          "attributes": {
+            "name": "Peppsen"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "13594116",
+          "attributes": {
+            "name": "Michael Roman"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16293587",
+          "attributes": {
+            "name": "Jacal"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16418910",
+          "attributes": {
+            "name": "Echoberyl"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "17802",
+          "attributes": {
+            "name": "JACNO"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "18556562",
+          "attributes": {
+            "name": "SURF GANG"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "19141257",
+          "attributes": {
+            "name": "Ultra Beats"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "25809475",
+          "attributes": {
+            "name": "Switch Disco"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "29356820",
+          "attributes": {
+            "name": "Maia Brami"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3560503",
+          "attributes": {
+            "name": "Mahogany"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "36706055",
+          "attributes": {
+            "name": "MIKE"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "39153715",
+          "attributes": {
+            "name": "The Mojos"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4064554",
+          "attributes": {
+            "name": "Marc Korn"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4135315",
+          "attributes": {
+            "name": "DJ Rolando"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "42954342",
+          "attributes": {
+            "name": "Biberon"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "45114051",
+          "attributes": {
+            "name": "JOHNNYFUU"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4751617",
+          "attributes": {
+            "name": "Asaf Avidan"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4774205",
+          "attributes": {
+            "name": "Earl Sweatshirt"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4909902",
+          "attributes": {
+            "name": "CEEYS"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5171506",
+          "attributes": {
+            "name": "Ella Henderson"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6110026",
+          "attributes": {
+            "name": "Camerata Zürich"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6162857",
+          "attributes": {
+            "name": "Semitoo"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6281163",
+          "attributes": {
+            "name": "Lijpe"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8392545",
+          "attributes": {
+            "name": "Igor Karsko"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9083195",
+          "attributes": {
+            "name": "DJ Derelict"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "112326467",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix)",
+          "version": "Radio Edit",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Columbia Berlin distributed by The Orchard, a Sony Music Entertainment company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6982141984586235,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/112326467",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "112326466"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "112067941",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix) [Radio Edit]",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Columbia Berlin a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5147270693585699,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/112067941",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "112067940"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "20588705",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix) [Radio Edit]",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Columbia Berlin a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.41439455165392436,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/20588705",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "20588697"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "18603523",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix) [Radio Edit]",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Columbia Berlin a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34291954882456754,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/18603523",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "18603502"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "91170958"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "248754635",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix (Radio Edit))",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Columbia Berlin, a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18806551499152158,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/248754635",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "248754615"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "62971262",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix) [Radio Edit]",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Columbia Berlin a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472423091485788,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/62971262",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "62971256"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34904047",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix) [Radio Edit]",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Columbia Berlin a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21459779319631322,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34904047",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "34904015"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "395684935",
+        "attributes": {
+          "title": "One Day / Reckoning Song",
+          "version": "Wankelmut Remix, Radio Edit",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Telmavar Records under exclusive license to NaNa Disc"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20835329061948024,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/395684935",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "395684934"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34888098",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix) [Radio Edit]",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Columbia Berlin a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17080825068497912,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34888098",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "34888066"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "17690401",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix / Radio Edit)",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2012 Columbia Berlin a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15069040252131186,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/17690401",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "17690381"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "18977713",
+        "attributes": {
+          "title": "One Day - Reckoning Song (Wankelmut Remix) [Radio Edit]",
+          "isrc": "DEQ321200132",
+          "duration": "PT3M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 The copyright in this sound recording is owned by Columbia Berlin a unit of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04621705412864685,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/18977713",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "18977700"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "112067940",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix)",
+          "albumType": "EP",
+          "releaseDate": "2012-08-03",
+          "copyright": {
+            "text": "(P) 2012 FOUR MUSIC PRODUCTIONS GmbH a Sony Music Entertainment company"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "112326466",
+        "attributes": {
+          "title": "One Day / Reckoning Song (Wankelmut Remix)",
+          "albumType": "EP",
+          "releaseDate": "2012-08-03",
+          "copyright": {
+            "text": "(C) 2012 FOUR MUSIC PRODUCTIONS GmbH a Sony Music Entertainment company"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "17690381",
+        "attributes": {
+          "title": "NRJ Hits 17",
+          "albumType": "ALBUM",
+          "releaseDate": "2012-01-01",
+          "copyright": {
+            "text": "© 2012 Universal Music Oy"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "18603502",
+        "attributes": {
+          "title": "Dancefloor Winter Hits 2013",
+          "albumType": "ALBUM",
+          "releaseDate": "2013-01-27",
+          "copyright": {
+            "text": "(P) 2013 This compilation, A joint venture between Sony Music Entertainment Sweden AB and Catchy Tunes/Family Tree Music AB."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "18977700",
+        "attributes": {
+          "title": "RIX FM - Bäst musik just nu",
+          "albumType": "ALBUM",
+          "releaseDate": "2013-02-20",
+          "copyright": {
+            "text": "(C) 2013 Eva Records. Distributed by EMI Music Sweden AB This Labelcopy information is the subject of Copyright Protection. All rights reserved. (C) 2013 Eva Records. Distributed by EMI Music Sweden AB."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "20588697",
+        "attributes": {
+          "title": "Radio adidas Original Presents: Hits & Remixes, Vol. 2",
+          "albumType": "ALBUM",
+          "releaseDate": "2013-06-17",
+          "copyright": {
+            "text": "(P) 2013 SONY MUSIC ENTERTAINMENT TURKEY"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "248754615",
+        "attributes": {
+          "title": "Wankelmoods Vol. 1",
+          "albumType": "ALBUM",
+          "releaseDate": "2012-11-20",
+          "copyright": {
+            "text": "Poesie Musik / Get Physical Music GmbH"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4765783"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "34888066",
+        "attributes": {
+          "title": "SongFIT: Workout Essential Club Tunes",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-03-04",
+          "copyright": {
+            "text": "(P) 2013 Sony Music Entertainment Asia Inc"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "34904015",
+        "attributes": {
+          "title": "SongFIT: Workout Essential Club Tunes",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-03-04",
+          "copyright": {
+            "text": "(P) 2014 Sony Music Entertainment Asia Inc"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "395684934",
+        "attributes": {
+          "title": "Reckoning Song / One Day (Wankelmut Remix)",
+          "albumType": "SINGLE",
+          "releaseDate": "2012-08-03",
+          "copyright": {
+            "text": "Telmavar Records under exclusive license to NaNa Disc"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "Wankelmut Remix"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4751617"
+              },
+              {
+                "type": "artists",
+                "id": "39153715"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "62971256",
+        "attributes": {
+          "title": "Laidback Beats",
+          "albumType": "ALBUM",
+          "releaseDate": "2016-07-29",
+          "copyright": {
+            "text": "This compilation (P) 2016 Sony Music Entertainment"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "39153715",
+        "attributes": {
+          "name": "The Mojos"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4751617",
+        "attributes": {
+          "name": "Asaf Avidan"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4765783",
+        "attributes": {
+          "name": "Wankelmut"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "91170958",
+        "attributes": {
+          "name": "The Mojos"
+        }
+      }
+    ]
+  }
+}

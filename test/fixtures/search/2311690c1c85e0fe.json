@@ -1,0 +1,3360 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Umberto Tozzi",
+    "title": "Gloria"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "e3IqfhoCZxDh480NaDaQK6Jrg3Fek9QTT2jcX1z9kk6TQdAQmTqaEuP",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "32540248"
+              },
+              {
+                "type": "tracks",
+                "id": "184391968"
+              },
+              {
+                "type": "tracks",
+                "id": "578220589"
+              },
+              {
+                "type": "tracks",
+                "id": "28713751"
+              },
+              {
+                "type": "tracks",
+                "id": "187700565"
+              },
+              {
+                "type": "tracks",
+                "id": "309632019"
+              },
+              {
+                "type": "tracks",
+                "id": "183411451"
+              },
+              {
+                "type": "tracks",
+                "id": "240562416"
+              },
+              {
+                "type": "tracks",
+                "id": "200412842"
+              },
+              {
+                "type": "tracks",
+                "id": "443261484"
+              },
+              {
+                "type": "tracks",
+                "id": "370143333"
+              },
+              {
+                "type": "tracks",
+                "id": "317696661"
+              },
+              {
+                "type": "tracks",
+                "id": "308144491"
+              },
+              {
+                "type": "tracks",
+                "id": "181263099"
+              },
+              {
+                "type": "tracks",
+                "id": "224706878"
+              },
+              {
+                "type": "tracks",
+                "id": "187700551"
+              },
+              {
+                "type": "tracks",
+                "id": "196378117"
+              },
+              {
+                "type": "tracks",
+                "id": "468971740"
+              },
+              {
+                "type": "tracks",
+                "id": "218940496"
+              },
+              {
+                "type": "tracks",
+                "id": "71632769"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/e3IqfhoCZxDh480NaDaQK6Jrg3Fek9QTT2jcX1z9kk6TQdAQmTqaEuP/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "181263099",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6534274520033394,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181263099",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "183411451",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900629",
+          "duration": "PT5M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/183411451",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "184391968",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5215880339386104,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/184391968",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "187700551",
+        "attributes": {
+          "title": "Gloria",
+          "version": "Version 2001",
+          "isrc": "ITR000100032",
+          "duration": "PT4M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2001 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11940941210338692,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/187700551",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "187700565",
+        "attributes": {
+          "title": "Gloria",
+          "version": "Spanish Version",
+          "isrc": "ITR007900052",
+          "duration": "PT4M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1980 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22900204231055854,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/187700565",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "196378117",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/196378117",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "200412842",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.29170374410057964,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/200412842",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218940496",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "FR9W11201935",
+          "duration": "PT4M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2015 Momy Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1626519751656852,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218940496",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "224706878",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15276943200298848,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/224706878",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "240562416",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.317343145608902,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/240562416",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "28713751",
+        "attributes": {
+          "title": "Umberto Tozzi: Gloria",
+          "isrc": "FR6V81174295",
+          "duration": "PT4M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Kicco Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19177947425392752,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/28713751",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "308144491",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21739473945079069,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/308144491",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "309632019",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31516116686128637,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/309632019",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "317696661",
+        "attributes": {
+          "title": "Gloria",
+          "version": "Spanish Version",
+          "isrc": "ITR007900052",
+          "duration": "PT4M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1980 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.294364333152771,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/317696661",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "32540248",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ESA031419191",
+          "duration": "PT4M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2014 Soul Vibes"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.545471151620763,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/32540248",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "370143333",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2865554988384247,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/370143333",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "443261484",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.292534006239481,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/443261484",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "468971740",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06838062229138758,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/468971740",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "578220589",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "ITR007900051",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.49896596012905525,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/578220589",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "71632769",
+        "attributes": {
+          "title": "Gloria",
+          "isrc": "FR9W11701436",
+          "duration": "PT5M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 Momy Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1284636247387676,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/71632769",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "181263099",
+          "attributes": {
+            "title": "Ti Amo",
+            "isrc": "ITR007700021",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6534274520033394,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/181263099",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "181263098"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "183411451",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900629",
+            "duration": "PT5M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/183411451",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "183411448"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "184391968",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5215880339386104,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/184391968",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "184391967"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "187700551",
+          "attributes": {
+            "title": "Gloria",
+            "version": "Version 2001",
+            "isrc": "ITR000100032",
+            "duration": "PT4M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2001 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11940941210338692,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/187700551",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "187700550"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "187700565",
+          "attributes": {
+            "title": "Gloria",
+            "version": "Spanish Version",
+            "isrc": "ITR007900052",
+            "duration": "PT4M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1980 Sugar s.r.l., distributed by Universal Music Italia"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22900204231055854,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/187700565",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "187700550"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "196378117",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/196378117",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "196378034"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "200412842",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.29170374410057964,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/200412842",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "200412839"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218940496",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "FR9W11201935",
+            "duration": "PT4M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2015 Momy Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1626519751656852,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218940496",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218940490"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "224706878",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15276943200298848,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/224706878",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "224706842"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "240562416",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.317343145608902,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/240562416",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "240562385"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "28713751",
+          "attributes": {
+            "title": "Umberto Tozzi: Gloria",
+            "isrc": "FR6V81174295",
+            "duration": "PT4M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Kicco Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19177947425392752,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/28713751",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "28713748"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3599976"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "308144491",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21739473945079069,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/308144491",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "308144426"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "309632019",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.31516116686128637,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/309632019",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "309632013"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "317696661",
+          "attributes": {
+            "title": "Gloria",
+            "version": "Spanish Version",
+            "isrc": "ITR007900052",
+            "duration": "PT4M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1980 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.294364333152771,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/317696661",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "317696574"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "32540248",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ESA031419191",
+            "duration": "PT4M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2014 Soul Vibes"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.545471151620763,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/32540248",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "32540238"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "370143333",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2865554988384247,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/370143333",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "370143311"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "443261484",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.292534006239481,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/443261484",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "443261448"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "468971740",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06838062229138758,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/468971740",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "468971715"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "578220589",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "ITR007900051",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.49896596012905525,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/578220589",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "578220563"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "71632769",
+          "attributes": {
+            "title": "Gloria",
+            "isrc": "FR9W11701436",
+            "duration": "PT5M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 Momy Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1284636247387676,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/71632769",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "71632755"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "181263098",
+          "attributes": {
+            "title": "E' nell' aria…ti amo",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-02-25",
+            "copyright": {
+              "text": "© 1977 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "183411448",
+          "attributes": {
+            "title": "Anni ottanta- Canzoni Italiane",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-03-20",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "184391967",
+          "attributes": {
+            "title": "Gloria",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-05-23",
+            "copyright": {
+              "text": "© 2021 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "187700550",
+          "attributes": {
+            "title": "Grandes Exitos",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-09-06",
+            "copyright": {
+              "text": "© 2021 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "196378034",
+          "attributes": {
+            "title": "Italian Best Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-09-05",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "200412839",
+          "attributes": {
+            "title": "vintage italian summer",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-10-11",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218940490",
+          "attributes": {
+            "title": "The Best of Umberto Tozzi",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-12-20",
+            "copyright": {
+              "text": "© 2014 Nar International Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "224706842",
+          "attributes": {
+            "title": "Love is Love  - Italia Pride 2022",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-04-19",
+            "copyright": {
+              "text": "© 2022 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "240562385",
+          "attributes": {
+            "title": "Italian Classics Unforgettable Songs",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-08-01",
+            "copyright": {
+              "text": "© 2022 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "28713748",
+          "attributes": {
+            "title": "Giovanna and Her Friends",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-01-01",
+            "copyright": {
+              "text": "Kicco Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "308144426",
+          "attributes": {
+            "title": "Summer in Italy",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-08-07",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "309632013",
+          "attributes": {
+            "title": "Bella Italia - die besten Italo Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-08-07",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "317696574",
+          "attributes": {
+            "title": "Verbenas Y Fiestas De Pueblo",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-09-29",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "32540238",
+          "attributes": {
+            "title": "Great Italian Songs",
+            "albumType": "ALBUM",
+            "releaseDate": "2000-05-07",
+            "copyright": {
+              "text": "(C) 2014 Soul Vibes"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "370143311",
+          "attributes": {
+            "title": "L’ultima Notte rosa: The Final tour - Setlist",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-06-21",
+            "copyright": {
+              "text": "© 2024 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "443261448",
+          "attributes": {
+            "title": "Italy Trip Vibes",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-06-27",
+            "copyright": {
+              "text": "© 2025 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "468971715",
+          "attributes": {
+            "title": "Musique italienne",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-10-31",
+            "copyright": {
+              "text": "© 2025 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "578220563",
+          "attributes": {
+            "title": "GLORIA - Il Musical",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-11-13",
+            "copyright": {
+              "text": "© 2026 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "71632755",
+          "attributes": {
+            "title": "Quarant'anni che ti amo",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-03-31",
+            "copyright": {
+              "text": "(P) 2017 Momy Records under Esclusive License to Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "11926",
+          "attributes": {
+            "name": "Umberto Tozzi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3599976",
+          "attributes": {
+            "name": "Giovanna"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "181263099",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6534274520033394,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181263099",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "181263098"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "182245019",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l., distributed by Universal Music Italia"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31084675003703893,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/182245019",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "182245018"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "265351506",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2042528816350873,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/265351506",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "265351501"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "196378075",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13631726139503625,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/196378075",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "196378034"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "309632015",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09673085083831444,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/309632015",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "309632013"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "549485189",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06757316351888774,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/549485189",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "549485187"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "424575020",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06422194369928634,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/424575020",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "424574982"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "468971719",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0619886225706681,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/468971719",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "468971715"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "443261479",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03440270271685854,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/443261479",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "443261448"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "370143313",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03436951249741603,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/370143313",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "370143311"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "215226362",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.030535621457075543,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/215226362",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "215226361"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "578220575",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.49918056571387875,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/578220575",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "578220563"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "240562437",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3220341205596924,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/240562437",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "240562385"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "296507018",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3124653697013855,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/296507018",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "296507016"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "394832358",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30728639266580354,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/394832358",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "394832348"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "308144437",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.25659897923469543,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/308144437",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "308144426"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "364689438",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24590273178561942,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/364689438",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "364689436"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "189463766",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23975858092308044,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/189463766",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "189463739"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "311513002",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19875688970562563,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/311513002",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "311512994"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "227533982",
+        "attributes": {
+          "title": "Ti Amo",
+          "isrc": "ITR007700021",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.192654324334746,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/227533982",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "227533966"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "181263098",
+        "attributes": {
+          "title": "E' nell' aria…ti amo",
+          "albumType": "ALBUM",
+          "releaseDate": "1999-02-25",
+          "copyright": {
+            "text": "© 1977 Sugar s.r.l., distributed by Universal Music Italia Srl"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "182245018",
+        "attributes": {
+          "title": "Ti amo",
+          "albumType": "SINGLE",
+          "releaseDate": "1977-01-01",
+          "copyright": {
+            "text": "© 1977 Sugar s.r.l., distributed by Universal Music Italia Srl"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "189463739",
+        "attributes": {
+          "title": "ITALIAN HITS",
+          "albumType": "ALBUM",
+          "releaseDate": "2021-07-05",
+          "copyright": {
+            "text": "© 2021 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "196378034",
+        "attributes": {
+          "title": "Italian Best Hits",
+          "albumType": "ALBUM",
+          "releaseDate": "2021-09-05",
+          "copyright": {
+            "text": "© 2021 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "215226361",
+        "attributes": {
+          "title": "Love Songs",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-02-11",
+          "copyright": {
+            "text": "© 2022 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "227533966",
+        "attributes": {
+          "title": "Italian Hits Unforgettable Songs",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-05-10",
+          "copyright": {
+            "text": "© 2022 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "240562385",
+        "attributes": {
+          "title": "Italian Classics Unforgettable Songs",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-08-01",
+          "copyright": {
+            "text": "© 2022 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "265351501",
+        "attributes": {
+          "title": "GLORIA FOREVER Il Tour",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-12-16",
+          "copyright": {
+            "text": "© 2022 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "296507016",
+        "attributes": {
+          "title": "Best Of Bella Italia",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-05-31",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "308144426",
+        "attributes": {
+          "title": "Summer in Italy",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-08-07",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "309632013",
+        "attributes": {
+          "title": "Bella Italia - die besten Italo Hits",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-08-07",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "311512994",
+        "attributes": {
+          "title": "Canciones De Hace Un Tiempo - Baladas",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-08-25",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "364689436",
+        "attributes": {
+          "title": "Italienischer Abend",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-05-29",
+          "copyright": {
+            "text": "© 2024 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "370143311",
+        "attributes": {
+          "title": "L’ultima Notte rosa: The Final tour - Setlist",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-06-21",
+          "copyright": {
+            "text": "© 2024 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "394832348",
+        "attributes": {
+          "title": "Ciao Italia Die beste italienische Musik",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-10-25",
+          "copyright": {
+            "text": "© 2024 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "424574982",
+        "attributes": {
+          "title": "Cooking an Italian Dinner",
+          "albumType": "ALBUM",
+          "releaseDate": "2025-03-21",
+          "copyright": {
+            "text": "© 2025 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "443261448",
+        "attributes": {
+          "title": "Italy Trip Vibes",
+          "albumType": "ALBUM",
+          "releaseDate": "2025-06-27",
+          "copyright": {
+            "text": "© 2025 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "468971715",
+        "attributes": {
+          "title": "Musique italienne",
+          "albumType": "ALBUM",
+          "releaseDate": "2025-10-31",
+          "copyright": {
+            "text": "© 2025 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "549485187",
+        "attributes": {
+          "title": "Italo Classics",
+          "albumType": "ALBUM",
+          "releaseDate": "2026-08-07",
+          "copyright": {
+            "text": "© 2026 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "578220563",
+        "attributes": {
+          "title": "GLORIA - Il Musical",
+          "albumType": "ALBUM",
+          "releaseDate": "2026-11-13",
+          "copyright": {
+            "text": "© 2026 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "11926",
+        "attributes": {
+          "name": "Umberto Tozzi"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      }
+    ],
+    "links": {
+      "next": "/tracks?filter%5Bisrc%5D=ITR007700021&include=albums.artists%2Cartists&countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+    }
+  }
+}

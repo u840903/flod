@@ -1,0 +1,2201 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Fiorella Mannoia",
+    "title": "Quello che le donne non dicono"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "CF8vKpSfw9dGBYuFyoo30hLLsjjhxhiHdjEP8w2jfMTZI3U2ZzD9Usoj8aYhOqosBuqUN069pgmE1gqFNWJZCDDGMgRyrcXAcCt4ahOSV",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "20157851"
+              },
+              {
+                "type": "tracks",
+                "id": "11457952"
+              },
+              {
+                "type": "tracks",
+                "id": "70175985"
+              },
+              {
+                "type": "tracks",
+                "id": "17555226"
+              },
+              {
+                "type": "tracks",
+                "id": "4418327"
+              },
+              {
+                "type": "tracks",
+                "id": "166134013"
+              },
+              {
+                "type": "tracks",
+                "id": "11609967"
+              },
+              {
+                "type": "tracks",
+                "id": "38057743"
+              },
+              {
+                "type": "tracks",
+                "id": "218455278"
+              },
+              {
+                "type": "tracks",
+                "id": "503002891"
+              },
+              {
+                "type": "tracks",
+                "id": "70175971"
+              },
+              {
+                "type": "tracks",
+                "id": "444739849"
+              },
+              {
+                "type": "tracks",
+                "id": "24979227"
+              },
+              {
+                "type": "tracks",
+                "id": "219732859"
+              },
+              {
+                "type": "tracks",
+                "id": "102987540"
+              },
+              {
+                "type": "tracks",
+                "id": "512172"
+              },
+              {
+                "type": "tracks",
+                "id": "3580869"
+              },
+              {
+                "type": "tracks",
+                "id": "25943608"
+              },
+              {
+                "type": "tracks",
+                "id": "265340588"
+              },
+              {
+                "type": "tracks",
+                "id": "54312669"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/CF8vKpSfw9dGBYuFyoo30hLLsjjhxhiHdjEP8w2jfMTZI3U2ZzD9Usoj8aYhOqosBuqUN069pgmE1gqFNWJZCDDGMgRyrcXAcCt4ahOSV/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "102987540",
+        "attributes": {
+          "title": "Il peso del coraggio",
+          "isrc": "ITM381900014",
+          "duration": "PT3M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4120084557030514,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/102987540",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11457952",
+        "attributes": {
+          "title": "Quello che le donne non dicono",
+          "isrc": "ITM000300416",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2564412727404426,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11457952",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11609967",
+        "attributes": {
+          "title": "Quello Che Le Donne Non Dicono",
+          "version": "Live 1998",
+          "isrc": "ITF029800034",
+          "duration": "PT4M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11609967",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "166134013",
+        "attributes": {
+          "title": "Quello che le donne non dicono (with Fiorella Mannoia) [Live]",
+          "isrc": "ITR008700907",
+          "duration": "PT4M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive license to Warner Music Italy, a Warner Music Group Company, ℗ 1987 NAR International Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472299545137936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/166134013",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "17555226",
+        "attributes": {
+          "title": "Quello che le donne non dicono",
+          "version": "live 2012",
+          "isrc": "ITAK71200054",
+          "duration": "PT5M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22265709933538247,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/17555226",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "20157851",
+        "attributes": {
+          "title": "Quello che le donne non dicono",
+          "isrc": "ITB008700548",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3075168639501003,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/20157851",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218455278",
+        "attributes": {
+          "title": "Quello che le donne non dicono (Originally Performed By Fiorella Mannoia)",
+          "isrc": "ITE019803762",
+          "duration": "PT4M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 Nar International"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09443024545907974,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218455278",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "219732859",
+        "attributes": {
+          "title": "Quello che le donne non dicono",
+          "isrc": "ITE010402399",
+          "duration": "PT2M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2011 Nar International"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10242721594227486,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/219732859",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "24979227",
+        "attributes": {
+          "title": "Quell che le donne non dicono (As Made Famous By Fiorella Mannoia)",
+          "isrc": "GRHR11289017",
+          "duration": "PT3M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Karaoke Experts"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08336396515369415,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/24979227",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "25943608",
+        "attributes": {
+          "title": "Quell che le donne non dicono (As Made Famous By Fiorella Mannoia)",
+          "isrc": "GRHR11276512",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Karaoke Experts"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04621705412864685,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/25943608",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "265340588",
+        "attributes": {
+          "title": "Ok. Respira",
+          "isrc": "ITF0C2200009",
+          "duration": "PT2M42S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 Double Trouble Club Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4930179715156555,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/265340588",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3580869",
+        "attributes": {
+          "title": "Quello che le donne non dicono",
+          "isrc": "ITA610008216",
+          "duration": "PT4M28S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2009 DV More"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14078295370535526,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3580869",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "38057743",
+        "attributes": {
+          "title": "Quello che le donne non dicono (with Laura Pausini)",
+          "isrc": "ITAK71400017",
+          "duration": "PT4M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2014 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06763970147036968,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/38057743",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4418327",
+        "attributes": {
+          "title": "Quello che le donne non dicono (live 2010)",
+          "isrc": "ITAK71000021",
+          "duration": "PT4M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2010 Sony Music Entertainment Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.25040486454963684,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4418327",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "444739849",
+        "attributes": {
+          "title": "Quello che le donne non dicono",
+          "isrc": "ITE931600015",
+          "duration": "PT4M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2016 Nar International S.r.l. su licenza Anyway Music S.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1974128965242052,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/444739849",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "503002891",
+        "attributes": {
+          "title": "Quello che le donne non dicono",
+          "isrc": "IT3HS2600003",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2026 Pipshow Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35411200883241095,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/503002891",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "512172",
+        "attributes": {
+          "title": "Quello Che Le Donne Non Dicono",
+          "version": "Live",
+          "isrc": "ITM000102338",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2001 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13736627976483465,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/512172",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "54312669",
+        "attributes": {
+          "title": "Quello che le donne non dicono (Karaoke Version Originally Performed by Fiorella Mannoia)",
+          "isrc": "USA371577123",
+          "duration": "PT4M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2011 Doc"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/54312669",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "70175971",
+        "attributes": {
+          "title": "Combattente",
+          "isrc": "ITAK71600002",
+          "duration": "PT3M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 Sony Music Entertainment Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.45428820041027573,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/70175971",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "70175985",
+        "attributes": {
+          "title": "Quello che le donne non dicono",
+          "version": "Live 2017",
+          "isrc": "ITAK71700004",
+          "duration": "PT4M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 Sony Music Entertainment Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.32023712378051156,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/70175985",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "102987540",
+          "attributes": {
+            "title": "Il peso del coraggio",
+            "isrc": "ITM381900014",
+            "duration": "PT3M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4120084557030514,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/102987540",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "102987539"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11457952",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "isrc": "ITM000300416",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2564412727404426,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11457952",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11457943"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11609967",
+          "attributes": {
+            "title": "Quello Che Le Donne Non Dicono",
+            "version": "Live 1998",
+            "isrc": "ITF029800034",
+            "duration": "PT4M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11609967",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11609671"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "166134013",
+          "attributes": {
+            "title": "Quello che le donne non dicono (with Fiorella Mannoia) [Live]",
+            "isrc": "ITR008700907",
+            "duration": "PT4M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive license to Warner Music Italy, a Warner Music Group Company, ℗ 1987 NAR International Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472299545137936,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/166134013",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "166133998"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12559"
+                },
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "17555226",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "version": "live 2012",
+            "isrc": "ITAK71200054",
+            "duration": "PT5M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22265709933538247,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/17555226",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "17555209"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "20157851",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "isrc": "ITB008700548",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3075168639501003,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/20157851",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "20157850"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218455278",
+          "attributes": {
+            "title": "Quello che le donne non dicono (Originally Performed By Fiorella Mannoia)",
+            "isrc": "ITE019803762",
+            "duration": "PT4M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 Nar International"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09443024545907974,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218455278",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218455266"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "219732859",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "isrc": "ITE010402399",
+            "duration": "PT2M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2011 Nar International"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10242721594227486,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/219732859",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "219732855"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4748186"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "24979227",
+          "attributes": {
+            "title": "Quell che le donne non dicono (As Made Famous By Fiorella Mannoia)",
+            "isrc": "GRHR11289017",
+            "duration": "PT3M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 Karaoke Experts"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08336396515369415,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/24979227",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "24979210"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "25943608",
+          "attributes": {
+            "title": "Quell che le donne non dicono (As Made Famous By Fiorella Mannoia)",
+            "isrc": "GRHR11276512",
+            "duration": "PT4M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 Karaoke Experts"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04621705412864685,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/25943608",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "25943596"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "265340588",
+          "attributes": {
+            "title": "Ok. Respira",
+            "isrc": "ITF0C2200009",
+            "duration": "PT2M42S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 Double Trouble Club Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4930179715156555,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/265340588",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "265340586"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3554299"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3580869",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "isrc": "ITA610008216",
+            "duration": "PT4M28S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "2009 DV More"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14078295370535526,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3580869",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3580861"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12559"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "38057743",
+          "attributes": {
+            "title": "Quello che le donne non dicono (with Laura Pausini)",
+            "isrc": "ITAK71400017",
+            "duration": "PT4M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2014 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06763970147036968,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/38057743",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "38057738"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                },
+                {
+                  "type": "artists",
+                  "id": "12133"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4418327",
+          "attributes": {
+            "title": "Quello che le donne non dicono (live 2010)",
+            "isrc": "ITAK71000021",
+            "duration": "PT4M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2010 Sony Music Entertainment Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.25040486454963684,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4418327",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4418138"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "444739849",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "isrc": "ITE931600015",
+            "duration": "PT4M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2016 Nar International S.r.l. su licenza Anyway Music S.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1974128965242052,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/444739849",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "444739828"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12559"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "503002891",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "isrc": "IT3HS2600003",
+            "duration": "PT3M40S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2026 Pipshow Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.35411200883241095,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/503002891",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "503002890"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3587208"
+                },
+                {
+                  "type": "artists",
+                  "id": "8136309"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "512172",
+          "attributes": {
+            "title": "Quello Che Le Donne Non Dicono",
+            "version": "Live",
+            "isrc": "ITM000102338",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2001 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13736627976483465,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/512172",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "512168"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12559"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "54312669",
+          "attributes": {
+            "title": "Quello che le donne non dicono (Karaoke Version Originally Performed by Fiorella Mannoia)",
+            "isrc": "USA371577123",
+            "duration": "PT4M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2011 Doc"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/54312669",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "54312660"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4449763"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "70175971",
+          "attributes": {
+            "title": "Combattente",
+            "isrc": "ITAK71600002",
+            "duration": "PT3M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 Sony Music Entertainment Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.45428820041027573,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/70175971",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "70175969"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "70175985",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "version": "Live 2017",
+            "isrc": "ITAK71700004",
+            "duration": "PT4M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 Sony Music Entertainment Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.32023712378051156,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/70175985",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "70175969"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "102987539",
+          "attributes": {
+            "title": "Il peso del coraggio",
+            "albumType": "SINGLE",
+            "releaseDate": "2019-02-01",
+            "copyright": {
+              "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "11457943",
+          "attributes": {
+            "title": "Le Canzoni",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-11-15",
+            "copyright": {
+              "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "11609671",
+          "attributes": {
+            "title": "Certe Piccole Voci",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-04-20",
+            "copyright": {
+              "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "166133998",
+          "attributes": {
+            "title": "Vai Rrouge",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-08-30",
+            "copyright": {
+              "text": "Under exclusive license to Warner Music Italy, a Warner Music Group Company, © 2017 NAR International Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12559"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "17555209",
+          "attributes": {
+            "title": "Sud il Tour",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-10-09",
+            "copyright": {
+              "text": "(P) 2012 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "20157850",
+          "attributes": {
+            "title": "Le Mie Canzoni",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-05-28",
+            "copyright": {
+              "text": "This product (P) 2013 Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218455266",
+          "attributes": {
+            "title": "Basi Musicali: Fiorella Mannoia (Backing Tracks)",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-07-22",
+            "copyright": {
+              "text": "© 2010 Nar International"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "219732855",
+          "attributes": {
+            "title": "Italian All Stars Compilation",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-04-15",
+            "copyright": {
+              "text": "© 2011 Nar International"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "24979210",
+          "attributes": {
+            "title": "Grandi Successi Sanremo – Karaoke Edition",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-10-08",
+            "copyright": {
+              "text": "(C) 2012 Karaoke Experts"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "25943596",
+          "attributes": {
+            "title": "Pop Italiano in Karaoke – Le Voci della Gente",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-04-18",
+            "copyright": {
+              "text": "(C) 2012 Karaoke Experts"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "265340586",
+          "attributes": {
+            "title": "Ok. Respira",
+            "albumType": "SINGLE",
+            "releaseDate": "2022-12-08",
+            "copyright": {
+              "text": "© 2022 Double Trouble Club Srl, under exclusive license to Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3554299"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3580861",
+          "attributes": {
+            "title": "Enrico Ruggeri Live",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-03-08",
+            "copyright": {
+              "text": "2009 DV More"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12559"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "38057738",
+          "attributes": {
+            "title": "Fiorella",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-10-28",
+            "copyright": {
+              "text": "(P) 2014 Oyà"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4418138",
+          "attributes": {
+            "title": "Il Tempo E L'Armonia",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-09-14",
+            "copyright": {
+              "text": "(P) 2010 Oyà"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "444739828",
+          "attributes": {
+            "title": "Un viaggio incredibile",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-02-19",
+            "copyright": {
+              "text": "2016 Nar International S.r.l. su licenza Anyway Music S.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12559"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "503002890",
+          "attributes": {
+            "title": "Quello che le donne non dicono",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-02-28",
+            "copyright": {
+              "text": "A Warner Records Italy release, © 2026 Pipshow Records distributed by Warner Music Italy"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3587208"
+                },
+                {
+                  "type": "artists",
+                  "id": "8136309"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "512168",
+          "attributes": {
+            "title": "La Vie En Rouge",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-11-13",
+            "copyright": {
+              "text": "(P) 2001 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12559"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "54312660",
+          "attributes": {
+            "title": "Karaoke Italia Vol. 8",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-12-10",
+            "copyright": {
+              "text": "2011 D.O.C Digital Old Collection (f/k/a Duck Records)"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4449763"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "70175969",
+          "attributes": {
+            "title": "Combattente",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-11-11",
+            "copyright": {
+              "text": "(P) 2017 Oyà S.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "12133",
+          "attributes": {
+            "name": "Laura Pausini"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "12559",
+          "attributes": {
+            "name": "Enrico Ruggeri"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3554299",
+          "attributes": {
+            "name": "Elodie"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3587208",
+          "attributes": {
+            "name": "Arisa"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4148446",
+          "attributes": {
+            "name": "Karaoke Experts Band"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4449763",
+          "attributes": {
+            "name": "Doc Karaoke Ensemble"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4626539",
+          "attributes": {
+            "name": "ALTA MAREA"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4748186",
+          "attributes": {
+            "name": "Silvia Salemi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7708",
+          "attributes": {
+            "name": "Fiorella Mannoia"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8136309",
+          "attributes": {
+            "name": "Coro del Teatro Regio di Parma"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "105913603",
+        "attributes": {
+          "title": "Il peso del coraggio",
+          "isrc": "ITM381900014",
+          "duration": "PT3M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0344887691558548,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/105913603",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "105913602"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7708"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "102987540",
+        "attributes": {
+          "title": "Il peso del coraggio",
+          "isrc": "ITM381900014",
+          "duration": "PT3M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4120084557030514,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/102987540",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "102987539"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7708"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "102987539",
+        "attributes": {
+          "title": "Il peso del coraggio",
+          "albumType": "SINGLE",
+          "releaseDate": "2019-02-01",
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7708"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "105913602",
+        "attributes": {
+          "title": "Personale",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-03-29",
+          "copyright": {
+            "text": "(P) 2019 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7708"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "7708",
+        "attributes": {
+          "name": "Fiorella Mannoia"
+        }
+      }
+    ]
+  }
+}

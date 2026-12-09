@@ -1,0 +1,3251 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Kraftwerk",
+    "title": "Computer Love"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "jTZOo3el0gEBlgOlyHdABBtvAAQpsPuPORJm9sdtTAPSBTWKYGq0DHNAdIj",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "3131383"
+              },
+              {
+                "type": "tracks",
+                "id": "3131388"
+              },
+              {
+                "type": "tracks",
+                "id": "145240247"
+              },
+              {
+                "type": "tracks",
+                "id": "147049851"
+              },
+              {
+                "type": "tracks",
+                "id": "3120718"
+              },
+              {
+                "type": "tracks",
+                "id": "4076603"
+              },
+              {
+                "type": "tracks",
+                "id": "145210931"
+              },
+              {
+                "type": "tracks",
+                "id": "3131379"
+              },
+              {
+                "type": "tracks",
+                "id": "11209268"
+              },
+              {
+                "type": "tracks",
+                "id": "11209447"
+              },
+              {
+                "type": "tracks",
+                "id": "11209264"
+              },
+              {
+                "type": "tracks",
+                "id": "285564060"
+              },
+              {
+                "type": "tracks",
+                "id": "3131382"
+              },
+              {
+                "type": "tracks",
+                "id": "120869"
+              },
+              {
+                "type": "tracks",
+                "id": "1358985"
+              },
+              {
+                "type": "tracks",
+                "id": "73873055"
+              },
+              {
+                "type": "tracks",
+                "id": "1358983"
+              },
+              {
+                "type": "tracks",
+                "id": "145210929"
+              },
+              {
+                "type": "tracks",
+                "id": "3131384"
+              },
+              {
+                "type": "tracks",
+                "id": "105917201"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/jTZOo3el0gEBlgOlyHdABBtvAAQpsPuPORJm9sdtTAPSBTWKYGq0DHNAdIj/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "105917201",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3390626901277229,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/105917201",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11209264",
+        "attributes": {
+          "title": "Computerwelt (2009 Remaster)",
+          "isrc": "DEC610900220",
+          "duration": "PT5M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 Original (P) 1981 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.46613512756844194,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11209264",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11209268",
+        "attributes": {
+          "title": "Computer Liebe (2009 Remaster)",
+          "isrc": "DEC610900224",
+          "duration": "PT7M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 Original (P) 1981 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4623345320052808,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11209268",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11209447",
+        "attributes": {
+          "title": "Computer Liebe (2009 Remaster)",
+          "isrc": "DEC610900235",
+          "duration": "PT6M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1991 Original (P) 1991 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30802773377860637,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11209447",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "120869",
+        "attributes": {
+          "title": "Home Computer (Live)",
+          "isrc": "GBAYE0402461",
+          "duration": "PT6M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2949040707189823,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/120869",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1358983",
+        "attributes": {
+          "title": "Computer World (Live)",
+          "isrc": "GBAYE0402460",
+          "duration": "PT2M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3789806021684246,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1358983",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1358985",
+        "attributes": {
+          "title": "Home Computer (Live)",
+          "isrc": "GBAYE0402461",
+          "duration": "PT6M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.374877201935377,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1358985",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145210929",
+        "attributes": {
+          "title": "Nummern / Computerwelt",
+          "isrc": "GBAYE1701584",
+          "duration": "PT6M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.359227120736322,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145210929",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145210931",
+        "attributes": {
+          "title": "Computer Liebe",
+          "isrc": "GBAYE1701586",
+          "duration": "PT6M33S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34252958277235057,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145210931",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145240247",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "GBAYE1701544",
+          "duration": "PT6M33S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35810659578920256,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145240247",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147049851",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "GBAYE2000038",
+          "duration": "PT6M36S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12650392155064472,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147049851",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "285564060",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2023 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43186797421144646,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/285564060",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3120718",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB10938916",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1993 Reprise Records, a label of Warner Records Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5612495843472959,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3120718",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131379",
+        "attributes": {
+          "title": "Computer World (2009 Remaster)",
+          "isrc": "GB01A0900379",
+          "duration": "PT5M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6063964830746631,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131379",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131382",
+        "attributes": {
+          "title": "Computer World 2 (2009 Remaster)",
+          "isrc": "GB01A0900382",
+          "duration": "PT3M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5330673248773968,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131382",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131383",
+        "attributes": {
+          "title": "Computer Love (2009 Remaster)",
+          "isrc": "GB01A0900383",
+          "duration": "PT7M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6464368766810129,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131383",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131384",
+        "attributes": {
+          "title": "Home Computer (2009 Remaster)",
+          "isrc": "GB01A0900384",
+          "duration": "PT6M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4940886347052655,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131384",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131388",
+        "attributes": {
+          "title": "Computer Love (2009 Remaster)",
+          "isrc": "GB01A0900405",
+          "duration": "PT6M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4773746831905982,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131388",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4076603",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Warner Records Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.46133206839977475,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4076603",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "73873055",
+        "attributes": {
+          "title": "Numbers / Computer World",
+          "isrc": "GBAYE1701168",
+          "duration": "PT6M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34690629696446373,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/73873055",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "105917201",
+          "attributes": {
+            "title": "Computer Love",
+            "isrc": "USWB18400009",
+            "duration": "PT4M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2019 Warner Music Group - X5 Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3390626901277229,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/105917201",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "105917173"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "15044"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11209264",
+          "attributes": {
+            "title": "Computerwelt (2009 Remaster)",
+            "isrc": "DEC610900220",
+            "duration": "PT5M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 Original (P) 1981 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.46613512756844194,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11209264",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11209263"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11209268",
+          "attributes": {
+            "title": "Computer Liebe (2009 Remaster)",
+            "isrc": "DEC610900224",
+            "duration": "PT7M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 Original (P) 1981 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4623345320052808,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11209268",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11209263"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11209447",
+          "attributes": {
+            "title": "Computer Liebe (2009 Remaster)",
+            "isrc": "DEC610900235",
+            "duration": "PT6M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1991 Original (P) 1991 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.30802773377860637,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11209447",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11209445"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "120869",
+          "attributes": {
+            "title": "Home Computer (Live)",
+            "isrc": "GBAYE0402461",
+            "duration": "PT6M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2949040707189823,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/120869",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "120855"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1358983",
+          "attributes": {
+            "title": "Computer World (Live)",
+            "isrc": "GBAYE0402460",
+            "duration": "PT2M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3789806021684246,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1358983",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1358973"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1358985",
+          "attributes": {
+            "title": "Home Computer (Live)",
+            "isrc": "GBAYE0402461",
+            "duration": "PT6M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.374877201935377,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1358985",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1358973"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145210929",
+          "attributes": {
+            "title": "Nummern / Computerwelt",
+            "isrc": "GBAYE1701584",
+            "duration": "PT6M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.359227120736322,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145210929",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145210910"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145210931",
+          "attributes": {
+            "title": "Computer Liebe",
+            "isrc": "GBAYE1701586",
+            "duration": "PT6M33S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34252958277235057,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145210931",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145210910"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145240247",
+          "attributes": {
+            "title": "Computer Love",
+            "isrc": "GBAYE1701544",
+            "duration": "PT6M33S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.35810659578920256,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145240247",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145240226"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147049851",
+          "attributes": {
+            "title": "Computer Love",
+            "isrc": "GBAYE2000038",
+            "duration": "PT6M36S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12650392155064472,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147049851",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147049830"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "285564060",
+          "attributes": {
+            "title": "Computer Love",
+            "isrc": "USWB18400009",
+            "duration": "PT4M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2023 Warner Music Group - X5 Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43186797421144646,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/285564060",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "285564058"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "15044"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3120718",
+          "attributes": {
+            "title": "Computer Love",
+            "isrc": "USWB10938916",
+            "duration": "PT4M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1993 Reprise Records, a label of Warner Records Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5612495843472959,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3120718",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3120706"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13891"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131379",
+          "attributes": {
+            "title": "Computer World (2009 Remaster)",
+            "isrc": "GB01A0900379",
+            "duration": "PT5M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6063964830746631,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131379",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131378"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131382",
+          "attributes": {
+            "title": "Computer World 2 (2009 Remaster)",
+            "isrc": "GB01A0900382",
+            "duration": "PT3M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5330673248773968,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131382",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131378"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131383",
+          "attributes": {
+            "title": "Computer Love (2009 Remaster)",
+            "isrc": "GB01A0900383",
+            "duration": "PT7M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6464368766810129,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131383",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131378"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131384",
+          "attributes": {
+            "title": "Home Computer (2009 Remaster)",
+            "isrc": "GB01A0900384",
+            "duration": "PT6M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4940886347052655,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131384",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131378"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131388",
+          "attributes": {
+            "title": "Computer Love (2009 Remaster)",
+            "isrc": "GB01A0900405",
+            "duration": "PT6M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4773746831905982,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131388",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131386"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4076603",
+          "attributes": {
+            "title": "Computer Love",
+            "isrc": "USWB18400009",
+            "duration": "PT4M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 Warner Records Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.46133206839977475,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4076603",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4076601"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "15044"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "73873055",
+          "attributes": {
+            "title": "Numbers / Computer World",
+            "isrc": "GBAYE1701168",
+            "duration": "PT6M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34690629696446373,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/73873055",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "73873050"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "105917173",
+          "attributes": {
+            "title": "The Complete Warner Bros. & Reprise Albums",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-03-29",
+            "copyright": {
+              "text": "2019 Warner Music Group - X5 Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13891"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "11209263",
+          "attributes": {
+            "title": "Computerwelt (2009 Remaster) [German Version]",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under Exclusive Licence to Parlophone Records Ltd, a warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "11209445",
+          "attributes": {
+            "title": "The Mix (2009 Remaster) [German Version]",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-11",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "120855",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1358973",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145210910",
+          "attributes": {
+            "title": "3-D Der Katalog (German Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145240226",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147049830",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "285564058",
+          "attributes": {
+            "title": "Black Summer Cookout",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-03-31",
+            "copyright": {
+              "text": "2023 Warner Music Group - X5 Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3120706",
+          "attributes": {
+            "title": "All the Greatest Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-10-26",
+            "copyright": {
+              "text": "© 1993 Reprise Records, a label of Warner Records Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13891"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131378",
+          "attributes": {
+            "title": "Computer World (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131386",
+          "attributes": {
+            "title": "The Mix (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-11",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4076601",
+          "attributes": {
+            "title": "The New Zapp IV U",
+            "albumType": "ALBUM",
+            "releaseDate": "1985-01-01",
+            "copyright": {
+              "text": "© 1985 Warner Records Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "15044"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "73873050",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "13891",
+          "attributes": {
+            "name": "Zapp & Roger"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "15044",
+          "attributes": {
+            "name": "Zapp"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8903",
+          "attributes": {
+            "name": "Kraftwerk"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "4076603",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Warner Records Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.46133206839977475,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4076603",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "4076601"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "83556473",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2905314148995401,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/83556473",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "83556455"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3247647",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Warner Records Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19015507057001224,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3247647",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "3247635"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "90647822",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/90647822",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "90647800"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "87686755",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/87686755",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "87686734"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "193778665",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2021 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/193778665",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "193778649"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "109913072",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/109913072",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "109913049"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "301180597",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2023 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06764879998373323,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/301180597",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "301180581"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "102270318",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0676447684747339,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/102270318",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "102270304"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "106768832",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/106768832",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "106768828"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "87865919",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/87865919",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "87865916"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "132574496",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2020 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/132574496",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "132574459"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "285564060",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2023 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43186797421144646,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/285564060",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "285564058"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "105917201",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3390626901277229,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/105917201",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "105917173"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "75620772",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2017 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2857015170787615,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/75620772",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "75620768"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "217564964",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2022 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2830454228757304,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/217564964",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "217564960"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "85251997",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2747640907764435,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/85251997",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "85251985"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "444008323",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2025 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2427405863007871,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/444008323",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "444008270"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "471816001",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2025 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2316330536429741,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/471816001",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "471815934"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147335831",
+        "attributes": {
+          "title": "Computer Love",
+          "isrc": "USWB18400009",
+          "duration": "PT4M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2020 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22647103667259216,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147335831",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "147335813"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "102270304",
+        "attributes": {
+          "title": "Old School 80's",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-01-25",
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "105917173",
+        "attributes": {
+          "title": "The Complete Warner Bros. & Reprise Albums",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-03-29",
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "13891"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "106768828",
+        "attributes": {
+          "title": "Best Soul and R&B of 1985",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-04-05",
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "109913049",
+        "attributes": {
+          "title": "Friday Funk",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-06-14",
+          "copyright": {
+            "text": "2019 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "132574459",
+        "attributes": {
+          "title": "Best of 1985",
+          "albumType": "ALBUM",
+          "releaseDate": "2020-03-13",
+          "copyright": {
+            "text": "2020 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "147335813",
+        "attributes": {
+          "title": "80s R&B Classics",
+          "albumType": "ALBUM",
+          "releaseDate": "2020-07-10",
+          "copyright": {
+            "text": "2020 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "193778649",
+        "attributes": {
+          "title": "R'n'B 80s",
+          "albumType": "ALBUM",
+          "releaseDate": "2021-08-27",
+          "copyright": {
+            "text": "2021 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "217564960",
+        "attributes": {
+          "title": "Best Soul and R&B of 1985",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-03-18",
+          "copyright": {
+            "text": "2022 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "285564058",
+        "attributes": {
+          "title": "Black Summer Cookout",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-03-31",
+          "copyright": {
+            "text": "2023 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "301180581",
+        "attributes": {
+          "title": "R'n'B 80s",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-06-26",
+          "copyright": {
+            "text": "2023 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "3247635",
+        "attributes": {
+          "title": "All The Greatest Hits",
+          "albumType": "ALBUM",
+          "releaseDate": "1993-10-26",
+          "copyright": {
+            "text": "© 1993 Reprise Records"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "13891"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "4076601",
+        "attributes": {
+          "title": "The New Zapp IV U",
+          "albumType": "ALBUM",
+          "releaseDate": "1985-01-01",
+          "copyright": {
+            "text": "© 1985 Warner Records Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "15044"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "444008270",
+        "attributes": {
+          "title": "Soul Gold - Best of the 80's",
+          "albumType": "ALBUM",
+          "releaseDate": "2025-06-29",
+          "copyright": {
+            "text": "2025 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "471815934",
+        "attributes": {
+          "title": "80's Soul Music",
+          "albumType": "ALBUM",
+          "releaseDate": "2025-11-11",
+          "copyright": {
+            "text": "2025 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "75620768",
+        "attributes": {
+          "title": "Bedroom Classics - Slow Jammin' in The 80's",
+          "albumType": "ALBUM",
+          "releaseDate": "2017-06-29",
+          "copyright": {
+            "text": "2017 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "83556455",
+        "attributes": {
+          "title": "80s Soul Hits",
+          "albumType": "ALBUM",
+          "releaseDate": "2018-01-22",
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "85251985",
+        "attributes": {
+          "title": "Dinner: Groovy Funk",
+          "albumType": "ALBUM",
+          "releaseDate": "2018-03-02",
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "87686734",
+        "attributes": {
+          "title": "Soft 80s",
+          "albumType": "ALBUM",
+          "releaseDate": "2018-04-23",
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "87865916",
+        "attributes": {
+          "title": "More Bounce to the Ounce",
+          "albumType": "ALBUM",
+          "releaseDate": "2018-04-27",
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "13891"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "90647800",
+        "attributes": {
+          "title": "Smoothest Soul",
+          "albumType": "ALBUM",
+          "releaseDate": "2018-06-25",
+          "copyright": {
+            "text": "2018 Warner Music Group - X5 Music Group"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "13891",
+        "attributes": {
+          "name": "Zapp & Roger"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "15044",
+        "attributes": {
+          "name": "Zapp"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      }
+    ],
+    "links": {
+      "next": "/tracks?filter%5Bisrc%5D=USWB18400009&include=albums.artists%2Cartists&countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+    }
+  }
+}

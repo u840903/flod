@@ -1,0 +1,2014 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Al Bano & Romina Power",
+    "title": "Felicità"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "1mcuJT5mlILLc4wDOZbSsrQP8mNQBsUClDMvYo3V3Z1Rns8DLZwc78Ir2UUSONe6neOYztRedHOpuID222wOhY5A",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "519816"
+              },
+              {
+                "type": "tracks",
+                "id": "526508249"
+              },
+              {
+                "type": "tracks",
+                "id": "81055578"
+              },
+              {
+                "type": "tracks",
+                "id": "519824"
+              },
+              {
+                "type": "tracks",
+                "id": "519821"
+              },
+              {
+                "type": "tracks",
+                "id": "466560863"
+              },
+              {
+                "type": "tracks",
+                "id": "246371"
+              },
+              {
+                "type": "tracks",
+                "id": "169057063"
+              },
+              {
+                "type": "tracks",
+                "id": "435517819"
+              },
+              {
+                "type": "tracks",
+                "id": "11149799"
+              },
+              {
+                "type": "tracks",
+                "id": "519819"
+              },
+              {
+                "type": "tracks",
+                "id": "500506"
+              },
+              {
+                "type": "tracks",
+                "id": "519825"
+              },
+              {
+                "type": "tracks",
+                "id": "356135488"
+              },
+              {
+                "type": "tracks",
+                "id": "518879"
+              },
+              {
+                "type": "tracks",
+                "id": "519818"
+              },
+              {
+                "type": "tracks",
+                "id": "519817"
+              },
+              {
+                "type": "tracks",
+                "id": "8495907"
+              },
+              {
+                "type": "tracks",
+                "id": "246645"
+              },
+              {
+                "type": "tracks",
+                "id": "518901"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/1mcuJT5mlILLc4wDOZbSsrQP8mNQBsUClDMvYo3V3Z1Rns8DLZwc78Ir2UUSONe6neOYztRedHOpuID222wOhY5A/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "11149799",
+        "attributes": {
+          "title": "Felicita (Live)",
+          "isrc": "BGA261068707",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1984 Balkanton"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06766932259563012,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11149799",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "169057063",
+        "attributes": {
+          "title": "Felicità",
+          "isrc": "ITG830800053",
+          "duration": "PT3M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2008 Albano Carrisi Production sas under exclusive license to Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17474093120595635,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/169057063",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "246371",
+        "attributes": {
+          "title": "Libertà",
+          "isrc": "ITQ008700080",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 Warner Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4025291902470398,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/246371",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "246645",
+        "attributes": {
+          "title": "Libertà",
+          "isrc": "DEA629351240",
+          "duration": "PT4M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 WEA RECORDS / WARNER MUSIC GERMANY"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1788859595834557,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/246645",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "356135488",
+        "attributes": {
+          "title": "Sempre, Sempre",
+          "isrc": "DEA629350921",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1986 Warner Music Group Germany Holding GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30008613947204466,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/356135488",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "435517819",
+        "attributes": {
+          "title": "Felicità",
+          "version": "Sped Up",
+          "isrc": "DEA812500093",
+          "duration": "PT2M32S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2471502409547475,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/435517819",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "466560863",
+        "attributes": {
+          "title": "Felicità",
+          "version": "Gabry Ponte REMIX 2025",
+          "isrc": "DEE862501134",
+          "duration": "PT2M36S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1303181735653312,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/466560863",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "500506",
+        "attributes": {
+          "title": "Tu soltanto tu (Mi hai fatto innamorare)",
+          "isrc": "DEC719400050",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1982 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3694475684210655,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/500506",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "518879",
+        "attributes": {
+          "title": "Magic Oh Magic",
+          "isrc": "DEA818500083",
+          "duration": "PT3M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P)1985 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3096644101625238,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/518879",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "518901",
+        "attributes": {
+          "title": "Grazie",
+          "isrc": "DEA818400143",
+          "duration": "PT3M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P)1984 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1439387939657056,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/518901",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "519816",
+        "attributes": {
+          "title": "Felicità",
+          "isrc": "USBI10000114",
+          "duration": "PT3M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1982 Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6406856692452352,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/519816",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "519817",
+        "attributes": {
+          "title": "Che angelo sei (Amore mio)",
+          "isrc": "DEA818200224",
+          "duration": "PT3M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1982 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.251035742935936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/519817",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "519818",
+        "attributes": {
+          "title": "Canzone blu",
+          "isrc": "DEA818400125",
+          "duration": "PT3M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P)1984 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26948657515871194,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/519818",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "519819",
+        "attributes": {
+          "title": "Angeli",
+          "isrc": "DEC719400054",
+          "duration": "PT3M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1982 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19108272323982248,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/519819",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "519821",
+        "attributes": {
+          "title": "Sharazan",
+          "isrc": "USBI10000113",
+          "duration": "PT4M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1982 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.46118723073751244,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/519821",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "519824",
+        "attributes": {
+          "title": "Ci sarà",
+          "isrc": "DEC719400058",
+          "duration": "PT3M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1984 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5167210876084736,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/519824",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "519825",
+        "attributes": {
+          "title": "Perché",
+          "isrc": "DEC719400051",
+          "duration": "PT3M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P)1982 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21921268120005016,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/519825",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "526508249",
+        "attributes": {
+          "title": "Felicità",
+          "isrc": "ITG830800001",
+          "duration": "PT3M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "AC Production"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10128896632989576,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/526508249",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "81055578",
+        "attributes": {
+          "title": "Felicità",
+          "version": "Live",
+          "isrc": "ITG831700034",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2017 Al Bano Carrisi Production"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.05598277596635048,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/81055578",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "8495907",
+        "attributes": {
+          "title": "Felicita (Al Bano & Romina Power Cover)",
+          "isrc": "BGA261119914",
+          "duration": "PT3M30S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2010 Yo Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/8495907",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "11149799",
+          "attributes": {
+            "title": "Felicita (Live)",
+            "isrc": "BGA261068707",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1984 Balkanton"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06766932259563012,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11149799",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11149792"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "169057063",
+          "attributes": {
+            "title": "Felicità",
+            "isrc": "ITG830800053",
+            "duration": "PT3M51S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2008 Albano Carrisi Production sas under exclusive license to Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17474093120595635,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/169057063",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "169057046"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "246371",
+          "attributes": {
+            "title": "Libertà",
+            "isrc": "ITQ008700080",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 Warner Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4025291902470398,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/246371",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "246370"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "246645",
+          "attributes": {
+            "title": "Libertà",
+            "isrc": "DEA629351240",
+            "duration": "PT4M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 WEA RECORDS / WARNER MUSIC GERMANY"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1788859595834557,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/246645",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "246644"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "356135488",
+          "attributes": {
+            "title": "Sempre, Sempre",
+            "isrc": "DEA629350921",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1986 Warner Music Group Germany Holding GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.30008613947204466,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/356135488",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "356135483"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "435517819",
+          "attributes": {
+            "title": "Felicità",
+            "version": "Sped Up",
+            "isrc": "DEA812500093",
+            "duration": "PT2M32S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2471502409547475,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/435517819",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "435517817"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "466560863",
+          "attributes": {
+            "title": "Felicità",
+            "version": "Gabry Ponte REMIX 2025",
+            "isrc": "DEE862501134",
+            "duration": "PT2M36S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1303181735653312,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/466560863",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "466560860"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2005"
+                },
+                {
+                  "type": "artists",
+                  "id": "3678611"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "500506",
+          "attributes": {
+            "title": "Tu soltanto tu (Mi hai fatto innamorare)",
+            "isrc": "DEC719400050",
+            "duration": "PT3M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1982 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3694475684210655,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/500506",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "500503"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "518879",
+          "attributes": {
+            "title": "Magic Oh Magic",
+            "isrc": "DEA818500083",
+            "duration": "PT3M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P)1985 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3096644101625238,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/518879",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "518901",
+          "attributes": {
+            "title": "Grazie",
+            "isrc": "DEA818400143",
+            "duration": "PT3M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P)1984 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1439387939657056,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/518901",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "519816",
+          "attributes": {
+            "title": "Felicità",
+            "isrc": "USBI10000114",
+            "duration": "PT3M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1982 Sony Music Entertainment Germany GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6406856692452352,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/519816",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "519817",
+          "attributes": {
+            "title": "Che angelo sei (Amore mio)",
+            "isrc": "DEA818200224",
+            "duration": "PT3M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1982 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.251035742935936,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/519817",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "519818",
+          "attributes": {
+            "title": "Canzone blu",
+            "isrc": "DEA818400125",
+            "duration": "PT3M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P)1984 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26948657515871194,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/519818",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "519819",
+          "attributes": {
+            "title": "Angeli",
+            "isrc": "DEC719400054",
+            "duration": "PT3M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1982 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19108272323982248,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/519819",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "519821",
+          "attributes": {
+            "title": "Sharazan",
+            "isrc": "USBI10000113",
+            "duration": "PT4M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1982 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.46118723073751244,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/519821",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "519824",
+          "attributes": {
+            "title": "Ci sarà",
+            "isrc": "DEC719400058",
+            "duration": "PT3M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1984 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5167210876084736,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/519824",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "519825",
+          "attributes": {
+            "title": "Perché",
+            "isrc": "DEC719400051",
+            "duration": "PT3M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P)1982 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21921268120005016,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/519825",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "518065"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "526508249",
+          "attributes": {
+            "title": "Felicità",
+            "isrc": "ITG830800001",
+            "duration": "PT3M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "AC Production"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10128896632989576,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/526508249",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "526508245"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "81055578",
+          "attributes": {
+            "title": "Felicità",
+            "version": "Live",
+            "isrc": "ITG831700034",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2017 Al Bano Carrisi Production"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.05598277596635048,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/81055578",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "81055560"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "8495907",
+          "attributes": {
+            "title": "Felicita (Al Bano & Romina Power Cover)",
+            "isrc": "BGA261119914",
+            "duration": "PT3M30S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "2010 Yo Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10133492164004973,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/8495907",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "8495893"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4145103"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "11149792",
+          "attributes": {
+            "title": "The Golden Orpheus '84 (feat. Romina Power) (Live In Bulgaria) (Vinyl)",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-06-07",
+            "copyright": {
+              "text": "1984 Balkanton"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Vinyl"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "169057046",
+          "attributes": {
+            "title": "Con la musica nel cuore",
+            "albumType": "ALBUM",
+            "releaseDate": "2008-01-01",
+            "copyright": {
+              "text": "(P) 2008 Albano Carrisi Production sas under exclusive license to Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "246370",
+          "attributes": {
+            "title": "Liberta'",
+            "albumType": "ALBUM",
+            "releaseDate": "1987-01-01",
+            "copyright": {
+              "text": "© 1987 Warner Music Italia"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "246644",
+          "attributes": {
+            "title": "Liberta",
+            "albumType": "ALBUM",
+            "releaseDate": "1987-01-01",
+            "copyright": {
+              "text": "© 1987 WEA RECORDS / WARNER MUSIC GERMANY"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "356135483",
+          "attributes": {
+            "title": "Sempre Sempre",
+            "albumType": "ALBUM",
+            "releaseDate": "1986-01-01",
+            "copyright": {
+              "text": "Originally released by WEA Musik GmbH - A Warner Music Group Company, © 1986 Warner Music Group Germany Holding GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "435517817",
+          "attributes": {
+            "title": "Felicità (Sped Up)",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-10-27",
+            "copyright": {
+              "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Sped Up"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "466560860",
+          "attributes": {
+            "title": "Felicità (Gabry Ponte REMIX 2025)",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-07-03",
+            "copyright": {
+              "text": "(P) 2025 Sony Music Entertainment Germany GmbH"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Gabry Ponte REMIX 2025"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2005"
+                },
+                {
+                  "type": "artists",
+                  "id": "3678611"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "500503",
+          "attributes": {
+            "title": "The Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-01-01",
+            "copyright": {
+              "text": "(P) 1998 BMG Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "518065",
+          "attributes": {
+            "title": "Albano & Romina Power",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-12-22",
+            "copyright": {
+              "text": "This Compilation (P) 2000 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "526508245",
+          "attributes": {
+            "title": "Le nostre emozioni",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-06-12",
+            "copyright": {
+              "text": "AC Production"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "81055560",
+          "attributes": {
+            "title": "Magic Reunion *Live*",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-11-24",
+            "copyright": {
+              "text": "(P) 2017 Al Bano Carrisi Production"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                },
+                {
+                  "type": "artists",
+                  "id": "8070"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "8495893",
+          "attributes": {
+            "title": "Golden Evergreen Memories Vol. 5",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-01-01",
+            "copyright": {
+              "text": "2010 Yo Music"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4145103"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3678611",
+          "attributes": {
+            "name": "Gabry Ponte"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4145103",
+          "attributes": {
+            "name": "Dinamiti Studio Band"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8070",
+          "attributes": {
+            "name": "Romina Power"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8071",
+          "attributes": {
+            "name": "Al Bano"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "11149799",
+        "attributes": {
+          "title": "Felicita (Live)",
+          "isrc": "BGA261068707",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1984 Balkanton"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06766932259563012,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11149799",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11149792"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "8071"
+              },
+              {
+                "type": "artists",
+                "id": "8070"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "11149792",
+        "attributes": {
+          "title": "The Golden Orpheus '84 (feat. Romina Power) (Live In Bulgaria) (Vinyl)",
+          "albumType": "ALBUM",
+          "releaseDate": "1984-06-07",
+          "copyright": {
+            "text": "1984 Balkanton"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "Vinyl"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "8071"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "8070",
+        "attributes": {
+          "name": "Romina Power"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "8071",
+        "attributes": {
+          "name": "Al Bano"
+        }
+      }
+    ]
+  }
+}

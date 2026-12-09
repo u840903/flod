@@ -1,0 +1,2216 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Droids",
+    "title": "(Do You Have) The Force"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "524LUEAkt7Dnapo7sbPV42R45PKvJGtfOSz1yRCGtJFCUhuecWA2WGVNFBj3IldsUkXJuMtNKJ92z",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "3267925"
+              },
+              {
+                "type": "tracks",
+                "id": "147733489"
+              },
+              {
+                "type": "tracks",
+                "id": "2529963"
+              },
+              {
+                "type": "tracks",
+                "id": "15732682"
+              },
+              {
+                "type": "tracks",
+                "id": "86019018"
+              },
+              {
+                "type": "tracks",
+                "id": "73077712"
+              },
+              {
+                "type": "tracks",
+                "id": "86019357"
+              },
+              {
+                "type": "tracks",
+                "id": "188472398"
+              },
+              {
+                "type": "tracks",
+                "id": "31386334"
+              },
+              {
+                "type": "tracks",
+                "id": "246038913"
+              },
+              {
+                "type": "tracks",
+                "id": "87949918"
+              },
+              {
+                "type": "tracks",
+                "id": "112885292"
+              },
+              {
+                "type": "tracks",
+                "id": "295496596"
+              },
+              {
+                "type": "tracks",
+                "id": "394580872"
+              },
+              {
+                "type": "tracks",
+                "id": "116957515"
+              },
+              {
+                "type": "tracks",
+                "id": "79400388"
+              },
+              {
+                "type": "tracks",
+                "id": "177663015"
+              },
+              {
+                "type": "tracks",
+                "id": "78474825"
+              },
+              {
+                "type": "tracks",
+                "id": "302255275"
+              },
+              {
+                "type": "tracks",
+                "id": "288978131"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/524LUEAkt7Dnapo7sbPV42R45PKvJGtfOSz1yRCGtJFCUhuecWA2WGVNFBj3IldsUkXJuMtNKJ92z/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "112885292",
+        "attributes": {
+          "title": "Do You?",
+          "isrc": "USAT21904012",
+          "duration": "PT3M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 OWSLA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5246651900903446,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/112885292",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "116957515",
+        "attributes": {
+          "title": "Dance of the Droids",
+          "isrc": "SEYOK1632938",
+          "duration": "PT6M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2012 Leftfield Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.46900033305290334,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/116957515",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147733489",
+        "attributes": {
+          "title": "Do You Have the Force, Pt. 1",
+          "isrc": "FRUM77900048",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Kwaidan Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.315626298206496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147733489",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "15732682",
+        "attributes": {
+          "title": "The Force Pt1 & 2",
+          "version": "SSUK Edit",
+          "isrc": "USQY50959556",
+          "duration": "PT11M15S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "(c) 2008 Arcobaleno Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3962430395768439,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/15732682",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "177663015",
+        "attributes": {
+          "title": "These Aren't the Droids You're Looking For",
+          "isrc": "GBCEL1001093",
+          "duration": "PT3M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Queens of the Stone Age under exclusive license to Matador Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4527626335697967,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/177663015",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "188472398",
+        "attributes": {
+          "title": "You Right",
+          "isrc": "USRC12100544",
+          "duration": "PT3M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2021 Kemosabe Records/RCA Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7010139849983216,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/188472398",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "246038913",
+        "attributes": {
+          "title": "Roddy",
+          "isrc": "GBKPL1959394",
+          "duration": "PT4M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Djo Music under exclusive license to AWAL Recordings America, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5721512518803563,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/246038913",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2529963",
+        "attributes": {
+          "title": "You Get What You Give",
+          "isrc": "USMC19858327",
+          "duration": "PT5M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1998 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7991083284704186,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2529963",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "288978131",
+        "attributes": {
+          "title": "Droids!",
+          "isrc": "QM84B2368007",
+          "duration": "PT2M18S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "International Anthem"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27671903371810913,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/288978131",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "295496596",
+        "attributes": {
+          "title": "Droids",
+          "isrc": "GBEPM2101664",
+          "duration": "PT9M2S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Bedrock Music LTD"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2768414616584778,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/295496596",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "302255275",
+        "attributes": {
+          "title": "╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌",
+          "isrc": "AUFF01900033",
+          "duration": "PT34S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© 2019 Future Classic"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3444914890572639,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/302255275",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "31386334",
+        "attributes": {
+          "title": "The Force",
+          "isrc": "GBKNX0700050",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1999 Grand Central"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5082893219728053,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/31386334",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3267925",
+        "attributes": {
+          "title": "Drive",
+          "isrc": "USEE10170491",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Elektra/Asylum Records for the United States and WEA International, Inc. for the world outside of The United States."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8400467176914513,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3267925",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "394580872",
+        "attributes": {
+          "title": "The Force",
+          "isrc": "TCACJ1512868",
+          "duration": "PT3M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2015 Lettuce Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.44598332364496235,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/394580872",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "73077712",
+        "attributes": {
+          "title": "The Force Theme",
+          "isrc": "QM5LC1700161",
+          "duration": "PT5M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "FiXT"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.45694131346455114,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/73077712",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "78474825",
+        "attributes": {
+          "title": "The Force Theme",
+          "isrc": "QM5LC1700161",
+          "duration": "PT5M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "FiXT"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.25943059518737105,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/78474825",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "79400388",
+        "attributes": {
+          "title": "The Force Theme",
+          "isrc": "QM5LC1700161",
+          "duration": "PT5M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "FiXT"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2620595605819265,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/79400388",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "86019018",
+        "attributes": {
+          "title": "Drive (2017 Remaster)",
+          "isrc": "USEE11700317",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Elektra Records 2017 Remastered Rhino Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6199331234392812,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/86019018",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "86019357",
+        "attributes": {
+          "title": "Drive (2018 Remaster)",
+          "isrc": "USRH11800272",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Elektra Records 2017 Remastered Rhino Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6187706891936052,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/86019357",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "87949918",
+        "attributes": {
+          "title": "Droid",
+          "isrc": "DEA310401135",
+          "duration": "PT5M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2014 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3245648443698883,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/87949918",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "112885292",
+          "attributes": {
+            "title": "Do You?",
+            "isrc": "USAT21904012",
+            "duration": "PT3M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2019 OWSLA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5246651900903446,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/112885292",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "112885287"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6053024"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "116957515",
+          "attributes": {
+            "title": "Dance of the Droids",
+            "isrc": "SEYOK1632938",
+            "duration": "PT6M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2012 Leftfield Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.46900033305290334,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/116957515",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "116957512"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3853934"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147733489",
+          "attributes": {
+            "title": "Do You Have the Force, Pt. 1",
+            "isrc": "FRUM77900048",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Kwaidan Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.315626298206496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147733489",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147733480"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6648336"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "15732682",
+          "attributes": {
+            "title": "The Force Pt1 & 2",
+            "version": "SSUK Edit",
+            "isrc": "USQY50959556",
+            "duration": "PT11M15S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "(c) 2008 Arcobaleno Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3962430395768439,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/15732682",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "15732681"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4630055"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "177663015",
+          "attributes": {
+            "title": "These Aren't the Droids You're Looking For",
+            "isrc": "GBCEL1001093",
+            "duration": "PT3M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Queens of the Stone Age under exclusive license to Matador Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4527626335697967,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/177663015",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "177662999"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "29902"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "188472398",
+          "attributes": {
+            "title": "You Right",
+            "isrc": "USRC12100544",
+            "duration": "PT3M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2021 Kemosabe Records/RCA Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7010139849983216,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/188472398",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "188472388"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5467779"
+                },
+                {
+                  "type": "artists",
+                  "id": "4761957"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "246038913",
+          "attributes": {
+            "title": "Roddy",
+            "isrc": "GBKPL1959394",
+            "duration": "PT4M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Djo Music under exclusive license to AWAL Recordings America, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5721512518803563,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/246038913",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "246038899"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16373510"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2529963",
+          "attributes": {
+            "title": "You Get What You Give",
+            "isrc": "USMC19858327",
+            "duration": "PT5M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1998 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7991083284704186,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2529963",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2529961"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5922"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "288978131",
+          "attributes": {
+            "title": "Droids!",
+            "isrc": "QM84B2368007",
+            "duration": "PT2M18S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "International Anthem"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27671903371810913,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/288978131",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "288978122"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11813614"
+                },
+                {
+                  "type": "artists",
+                  "id": "3605460"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "295496596",
+          "attributes": {
+            "title": "Droids",
+            "isrc": "GBEPM2101664",
+            "duration": "PT9M2S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Bedrock Music LTD"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2768414616584778,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/295496596",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "295496590"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8981732"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "302255275",
+          "attributes": {
+            "title": "╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌╫§╜φ°⌂▌",
+            "isrc": "AUFF01900033",
+            "duration": "PT34S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "© 2019 Future Classic"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3444914890572639,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/302255275",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "302255270"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4060648"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "31386334",
+          "attributes": {
+            "title": "The Force",
+            "isrc": "GBKNX0700050",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1999 Grand Central"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5082893219728053,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/31386334",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "31386331"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3518502"
+                },
+                {
+                  "type": "artists",
+                  "id": "4438648"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3267925",
+          "attributes": {
+            "title": "Drive",
+            "isrc": "USEE10170491",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Elektra/Asylum Records for the United States and WEA International, Inc. for the world outside of The United States."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8400467176914513,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3267925",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3267921"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "394580872",
+          "attributes": {
+            "title": "The Force",
+            "isrc": "TCACJ1512868",
+            "duration": "PT3M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2015 Lettuce Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.44598332364496235,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/394580872",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "394580871"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3918323"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "73077712",
+          "attributes": {
+            "title": "The Force Theme",
+            "isrc": "QM5LC1700161",
+            "duration": "PT5M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "FiXT"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.45694131346455114,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/73077712",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "73077711"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5030585"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "78474825",
+          "attributes": {
+            "title": "The Force Theme",
+            "isrc": "QM5LC1700161",
+            "duration": "PT5M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "FiXT"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.25943059518737105,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/78474825",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "78474818"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5030585"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "79400388",
+          "attributes": {
+            "title": "The Force Theme",
+            "isrc": "QM5LC1700161",
+            "duration": "PT5M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "FiXT"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2620595605819265,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/79400388",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "79400381"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5030585"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "86019018",
+          "attributes": {
+            "title": "Drive (2017 Remaster)",
+            "isrc": "USEE11700317",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Elektra Records 2017 Remastered Rhino Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6199331234392812,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/86019018",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "86019014"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "86019357",
+          "attributes": {
+            "title": "Drive (2018 Remaster)",
+            "isrc": "USRH11800272",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Elektra Records 2017 Remastered Rhino Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6187706891936052,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/86019357",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "86019353"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "87949918",
+          "attributes": {
+            "title": "Droid",
+            "isrc": "DEA310401135",
+            "duration": "PT5M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2014 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3245648443698883,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/87949918",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "87949917"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3709033"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "112885287",
+          "attributes": {
+            "title": "V!BEZ, Vol. 3",
+            "albumType": "EP",
+            "releaseDate": "2019-07-26",
+            "copyright": {
+              "text": "© 2019 OWSLA"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6053024"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "116957512",
+          "attributes": {
+            "title": "Comfortable Void",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-06-28",
+            "copyright": {
+              "text": "2012 Leftfield Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3853934"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147733480",
+          "attributes": {
+            "title": "Le choc du futur (Original Motion Picture Soundtrack)",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-06-19",
+            "copyright": {
+              "text": "Kwaidan Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "15732681",
+          "attributes": {
+            "title": "The Force Pt1 & 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2008-09-15",
+            "copyright": {
+              "text": "(c) 2008 Arcobaleno Records"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4630055"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "177662999",
+          "attributes": {
+            "title": "Queens of the Stone Age",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-01-01",
+            "copyright": {
+              "text": "Queens of the Stone Age under exclusive license to Matador Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "29902"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "188472388",
+          "attributes": {
+            "title": "Planet Her",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-06-25",
+            "copyright": {
+              "text": "(P) 2021 Kemosabe Records/RCA Records"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5467779"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "246038899",
+          "attributes": {
+            "title": "Twenty Twenty",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-09-13",
+            "copyright": {
+              "text": "(C) 2019  Djo Music under exclusive license to AWAL Recordings America, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16373510"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2529961",
+          "attributes": {
+            "title": "Maybe You've Been Brainwashed Too",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-10-20",
+            "copyright": {
+              "text": "© 1998 MCA Records Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5922"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "288978122",
+          "attributes": {
+            "title": "New Future City Radio",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-07-28",
+            "copyright": {
+              "text": "International Anthem"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11813614"
+                },
+                {
+                  "type": "artists",
+                  "id": "3605460"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "295496590",
+          "attributes": {
+            "title": "Bedrock Collection 2021",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-12-24",
+            "copyright": {
+              "text": "Bedrock Music LTD"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "302255270",
+          "attributes": {
+            "title": "Hi This Is Flume (Mixtape)",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-03-20",
+            "copyright": {
+              "text": "© 2019 Future Classic"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4060648"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "31386331",
+          "attributes": {
+            "title": "Cold Water Music",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-10-11",
+            "copyright": {
+              "text": "(C) 2007 ATIC Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3518502"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3267921",
+          "attributes": {
+            "title": "Heartbeat City",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-03-13",
+            "copyright": {
+              "text": "© 1984 Elektra/Asylum Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "394580871",
+          "attributes": {
+            "title": "Crush",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-11-06",
+            "copyright": {
+              "text": "2015 Lettuce Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3918323"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "73077711",
+          "attributes": {
+            "title": "The Force Theme",
+            "albumType": "SINGLE",
+            "releaseDate": "2017-05-04",
+            "copyright": {
+              "text": "FiXT"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5030585"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "78474818",
+          "attributes": {
+            "title": "Monochrome (Instrumentals)",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-11-03",
+            "copyright": {
+              "text": "FiXT"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5030585"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "79400381",
+          "attributes": {
+            "title": "Monochrome",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-11-03",
+            "copyright": {
+              "text": "FiXT"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5030585"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "86019014",
+          "attributes": {
+            "title": "Heartbeat City (Expanded Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-03-13",
+            "copyright": {
+              "text": "© 2018, 1984 Elektra Records. All Rights Reserved."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "86019353",
+          "attributes": {
+            "title": "Heartbeat City (Expanded Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-03-13",
+            "copyright": {
+              "text": "© 2018, 1984 Elektra Records. All Rights Reserved."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "87949917",
+          "attributes": {
+            "title": "Best Of Hypnosis",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-09-26",
+            "copyright": {
+              "text": "(C)2014 ZYX Music GmbH &Co. KG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3709033"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "11813614",
+          "attributes": {
+            "name": "Damon Locks"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "13594",
+          "attributes": {
+            "name": "The Cars"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16373510",
+          "attributes": {
+            "name": "Djo"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "29902",
+          "attributes": {
+            "name": "Queens Of The Stone Age"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3518502",
+          "attributes": {
+            "name": "AIM"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3605460",
+          "attributes": {
+            "name": "Rob Mazurek"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3709033",
+          "attributes": {
+            "name": "HYPNOSIS"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3853934",
+          "attributes": {
+            "name": "Sync24"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3918323",
+          "attributes": {
+            "name": "Lettuce"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4060648",
+          "attributes": {
+            "name": "Flume"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4438648",
+          "attributes": {
+            "name": "QNC"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4630055",
+          "attributes": {
+            "name": "Droids"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4761957",
+          "attributes": {
+            "name": "The Weeknd"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5030585",
+          "attributes": {
+            "name": "Scandroid"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5467779",
+          "attributes": {
+            "name": "Doja Cat"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5922",
+          "attributes": {
+            "name": "New Radicals"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6053024",
+          "attributes": {
+            "name": "TroyBoi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6648336",
+          "attributes": {
+            "name": "The Droids"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8981732",
+          "attributes": {
+            "name": "Hannes Bieger"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "112885292",
+        "attributes": {
+          "title": "Do You?",
+          "isrc": "USAT21904012",
+          "duration": "PT3M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 OWSLA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5246651900903446,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/112885292",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "112885287"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "6053024"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "112885287",
+        "attributes": {
+          "title": "V!BEZ, Vol. 3",
+          "albumType": "EP",
+          "releaseDate": "2019-07-26",
+          "copyright": {
+            "text": "© 2019 OWSLA"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "6053024"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "6053024",
+        "attributes": {
+          "name": "TroyBoi"
+        }
+      }
+    ]
+  }
+}

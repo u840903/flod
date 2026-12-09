@@ -1,0 +1,2047 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Kraftwerk",
+    "title": "Trans-Europe Express"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "3u4VcrZ1RKtHNDm6PNc3KsWsnVkWW6xZQVUYRhPmH3xPSKI6sIIy0FQgkQmLUT469Kvel",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "3131366"
+              },
+              {
+                "type": "tracks",
+                "id": "1358977"
+              },
+              {
+                "type": "tracks",
+                "id": "3131393"
+              },
+              {
+                "type": "tracks",
+                "id": "145240235"
+              },
+              {
+                "type": "tracks",
+                "id": "11209968"
+              },
+              {
+                "type": "tracks",
+                "id": "73873053"
+              },
+              {
+                "type": "tracks",
+                "id": "120859"
+              },
+              {
+                "type": "tracks",
+                "id": "147049839"
+              },
+              {
+                "type": "tracks",
+                "id": "11209452"
+              },
+              {
+                "type": "tracks",
+                "id": "145210919"
+              },
+              {
+                "type": "tracks",
+                "id": "3131363"
+              },
+              {
+                "type": "tracks",
+                "id": "105864091"
+              },
+              {
+                "type": "tracks",
+                "id": "147057344"
+              },
+              {
+                "type": "tracks",
+                "id": "77365639"
+              },
+              {
+                "type": "tracks",
+                "id": "3131410"
+              },
+              {
+                "type": "tracks",
+                "id": "267756921"
+              },
+              {
+                "type": "tracks",
+                "id": "68808971"
+              },
+              {
+                "type": "tracks",
+                "id": "3131344"
+              },
+              {
+                "type": "tracks",
+                "id": "3131400"
+              },
+              {
+                "type": "tracks",
+                "id": "39664299"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/3u4VcrZ1RKtHNDm6PNc3KsWsnVkWW6xZQVUYRhPmH3xPSKI6sIIy0FQgkQmLUT469Kvel/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "105864091",
+        "attributes": {
+          "title": "Trans Europe Express",
+          "isrc": "DEXO11946070",
+          "duration": "PT5M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "NN"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3256705053730218,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/105864091",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11209452",
+        "attributes": {
+          "title": "Trans-Europa Express (2009 Remaster)",
+          "isrc": "DEC610900240",
+          "duration": "PT3M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2864620771479769,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11209452",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11209968",
+        "attributes": {
+          "title": "Trans-Europa Express (2009 Remaster)",
+          "isrc": "DEC610900209",
+          "duration": "PT6M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.44447153089139085,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11209968",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "120859",
+        "attributes": {
+          "title": "Trans-Europa Express (Live)",
+          "isrc": "GBAYE0402496",
+          "duration": "PT3M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2897928489320893,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/120859",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1358977",
+        "attributes": {
+          "title": "Trans-Europe Express (Live)",
+          "isrc": "GBAYE0402457",
+          "duration": "PT5M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.39615321008527143,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1358977",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145210919",
+        "attributes": {
+          "title": "Trans-Europa Express / Metall Auf Metall / Abzug",
+          "isrc": "GBAYE1701574",
+          "duration": "PT7M55S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3390309732241827,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145210919",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145240235",
+        "attributes": {
+          "title": "Trans-Europe Express / Metal on Metal / Abzug",
+          "isrc": "GBAYE1701532",
+          "duration": "PT7M55S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3444814053874319,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145240235",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147049839",
+        "attributes": {
+          "title": "Trans-Europe Express / Metal on Metal / Abzug",
+          "isrc": "GBAYE2000003",
+          "duration": "PT7M56S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18356812241114395,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147049839",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147057344",
+        "attributes": {
+          "title": "Trans-Europa Express / Metall Auf Metall / Abzug",
+          "isrc": "GBAYE2000468",
+          "duration": "PT7M55S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13631726139503625,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147057344",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "267756921",
+        "attributes": {
+          "title": "Trans-Europe Express",
+          "isrc": "QZTB92229097",
+          "duration": "PT1M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Nostalgia Recordings"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1636268706301657,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/267756921",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131344",
+        "attributes": {
+          "title": "Autobahn (2009 Remaster)",
+          "isrc": "GB01A0900374",
+          "duration": "PT22M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6707957877406515,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131344",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131363",
+        "attributes": {
+          "title": "Europe Endless (2009 Remaster)",
+          "isrc": "USCA20903028",
+          "duration": "PT9M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 Parlophone Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5731654067600466,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131363",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131366",
+        "attributes": {
+          "title": "Trans-Europe Express (2009 Remaster)",
+          "isrc": "USCA20903075",
+          "duration": "PT6M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 Parlophone Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6621801864946947,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131366",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131393",
+        "attributes": {
+          "title": "Trans-Europe Express (1991 Remix) [2009 Remaster]",
+          "isrc": "GB01A0900410",
+          "duration": "PT3M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.45974413154431243,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131393",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131400",
+        "attributes": {
+          "title": "Tour de France (Etape 1) [2009 Remaster]",
+          "isrc": "GB01A0900393",
+          "duration": "PT4M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6018365690719536,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131400",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131410",
+        "attributes": {
+          "title": "Tour De France (2009 Remaster)",
+          "isrc": "GB01A0900403",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6797166888610287,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131410",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "39664299",
+        "attributes": {
+          "title": "Trans-europe Express",
+          "isrc": "USHM20405802",
+          "duration": "PT6M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2003 Soma Mestizo"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13706572923231208,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/39664299",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "68808971",
+        "attributes": {
+          "title": "Trans Europe Express",
+          "isrc": "DEA311303399",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2013 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22097879588625238,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/68808971",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "73873053",
+        "attributes": {
+          "title": "Trans-Europe Express / Metal on Metal / Abzug",
+          "isrc": "GBAYE1701166",
+          "duration": "PT7M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3275314029401797,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/73873053",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "77365639",
+        "attributes": {
+          "title": "Trans Europe Express",
+          "isrc": "DEA311303399",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2017 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19177947425392752,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/77365639",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "105864091",
+          "attributes": {
+            "title": "Trans Europe Express",
+            "isrc": "DEXO11946070",
+            "duration": "PT5M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "NN"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3256705053730218,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/105864091",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "105864088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3546400"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11209452",
+          "attributes": {
+            "title": "Trans-Europa Express (2009 Remaster)",
+            "isrc": "DEC610900240",
+            "duration": "PT3M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2864620771479769,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11209452",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11209445"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11209968",
+          "attributes": {
+            "title": "Trans-Europa Express (2009 Remaster)",
+            "isrc": "DEC610900209",
+            "duration": "PT6M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.44447153089139085,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11209968",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11209964"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "120859",
+          "attributes": {
+            "title": "Trans-Europa Express (Live)",
+            "isrc": "GBAYE0402496",
+            "duration": "PT3M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2897928489320893,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/120859",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "120855"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1358977",
+          "attributes": {
+            "title": "Trans-Europe Express (Live)",
+            "isrc": "GBAYE0402457",
+            "duration": "PT5M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.39615321008527143,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1358977",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1358973"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145210919",
+          "attributes": {
+            "title": "Trans-Europa Express / Metall Auf Metall / Abzug",
+            "isrc": "GBAYE1701574",
+            "duration": "PT7M55S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3390309732241827,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145210919",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145210910"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145240235",
+          "attributes": {
+            "title": "Trans-Europe Express / Metal on Metal / Abzug",
+            "isrc": "GBAYE1701532",
+            "duration": "PT7M55S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3444814053874319,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145240235",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145240226"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147049839",
+          "attributes": {
+            "title": "Trans-Europe Express / Metal on Metal / Abzug",
+            "isrc": "GBAYE2000003",
+            "duration": "PT7M56S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.18356812241114395,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147049839",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147049830"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147057344",
+          "attributes": {
+            "title": "Trans-Europa Express / Metall Auf Metall / Abzug",
+            "isrc": "GBAYE2000468",
+            "duration": "PT7M55S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13631726139503625,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147057344",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147057335"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "267756921",
+          "attributes": {
+            "title": "Trans-Europe Express",
+            "isrc": "QZTB92229097",
+            "duration": "PT1M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Nostalgia Recordings"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1636268706301657,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/267756921",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "267756920"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "19693206"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131344",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "isrc": "GB01A0900374",
+            "duration": "PT22M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6707957877406515,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131344",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131343"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131363",
+          "attributes": {
+            "title": "Europe Endless (2009 Remaster)",
+            "isrc": "USCA20903028",
+            "duration": "PT9M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 Parlophone Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5731654067600466,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131363",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131362"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131366",
+          "attributes": {
+            "title": "Trans-Europe Express (2009 Remaster)",
+            "isrc": "USCA20903075",
+            "duration": "PT6M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 Parlophone Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6621801864946947,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131366",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131362"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131393",
+          "attributes": {
+            "title": "Trans-Europe Express (1991 Remix) [2009 Remaster]",
+            "isrc": "GB01A0900410",
+            "duration": "PT3M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.45974413154431243,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131393",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131386"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131400",
+          "attributes": {
+            "title": "Tour de France (Etape 1) [2009 Remaster]",
+            "isrc": "GB01A0900393",
+            "duration": "PT4M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6018365690719536,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131400",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131398"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131410",
+          "attributes": {
+            "title": "Tour De France (2009 Remaster)",
+            "isrc": "GB01A0900403",
+            "duration": "PT5M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6797166888610287,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131410",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131398"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "39664299",
+          "attributes": {
+            "title": "Trans-europe Express",
+            "isrc": "USHM20405802",
+            "duration": "PT6M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2003 Soma Mestizo"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13706572923231208,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/39664299",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "39664291"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6407639"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "68808971",
+          "attributes": {
+            "title": "Trans Europe Express",
+            "isrc": "DEA311303399",
+            "duration": "PT4M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2013 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22097879588625238,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/68808971",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "68808970"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4509207"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "73873053",
+          "attributes": {
+            "title": "Trans-Europe Express / Metal on Metal / Abzug",
+            "isrc": "GBAYE1701166",
+            "duration": "PT7M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3275314029401797,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/73873053",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "73873050"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "77365639",
+          "attributes": {
+            "title": "Trans Europe Express",
+            "isrc": "DEA311303399",
+            "duration": "PT4M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2017 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19177947425392752,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/77365639",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "77365638"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4509207"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "105864088",
+          "attributes": {
+            "title": "El Baile Alemán",
+            "albumType": "ALBUM",
+            "releaseDate": "2000-01-26",
+            "copyright": {
+              "text": "NN"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3546400"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "11209445",
+          "attributes": {
+            "title": "The Mix (2009 Remaster) [German Version]",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-11",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "11209964",
+          "attributes": {
+            "title": "Trans-Europa Express (2009 Remaster) [German Version]",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "120855",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1358973",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145210910",
+          "attributes": {
+            "title": "3-D Der Katalog (German Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145240226",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147049830",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147057335",
+          "attributes": {
+            "title": "3-D Der Katalog",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "267756920",
+          "attributes": {
+            "title": "Trans-Europe Express",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-01-20",
+            "copyright": {
+              "text": "Nostalgia Recordings"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "19693206"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131343",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1974-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131362",
+          "attributes": {
+            "title": "Trans-Europe Express (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131386",
+          "attributes": {
+            "title": "The Mix (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-11",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131398",
+          "attributes": {
+            "title": "Tour de France (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-08-19",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "39664291",
+          "attributes": {
+            "title": "Peepshow",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-01-01",
+            "copyright": {
+              "text": "2003 Soma Mestizo"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6407639"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "68808970",
+          "attributes": {
+            "title": "Koto plays Synthesizer-Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "1990-01-01",
+            "copyright": {
+              "text": "(C)2013 ZYX Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4509207"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "73873050",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "77365638",
+          "attributes": {
+            "title": "Plays Synthesizer World Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "1990-01-01",
+            "copyright": {
+              "text": "(C)2017 ZYX Music GmbH &Co. KG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4509207"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "19693206",
+          "attributes": {
+            "name": "Just Johnny"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3546400",
+          "attributes": {
+            "name": "Señor Coconut"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4509207",
+          "attributes": {
+            "name": "KOTO"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6407639",
+          "attributes": {
+            "name": "Soma Mestizo"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8903",
+          "attributes": {
+            "name": "Kraftwerk"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "105864091",
+        "attributes": {
+          "title": "Trans Europe Express",
+          "isrc": "DEXO11946070",
+          "duration": "PT5M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "NN"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3256705053730218,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/105864091",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "105864088"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3546400"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "105864088",
+        "attributes": {
+          "title": "El Baile Alemán",
+          "albumType": "ALBUM",
+          "releaseDate": "2000-01-26",
+          "copyright": {
+            "text": "NN"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3546400"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3546400",
+        "attributes": {
+          "name": "Señor Coconut"
+        }
+      }
+    ]
+  }
+}

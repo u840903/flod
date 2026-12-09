@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "headers": {},
+  "body": {
+    "data": {
+      "type": "playlists",
+      "id": "PLAYLIST-1",
+      "attributes": {
+        "accessType": "UNLISTED",
+        "name": "flod-m0-20261209-0056-7"
+      }
+    }
+  }
+}

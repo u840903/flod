@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "headers": {},
+  "body": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "492301673",
+        "meta": {
+          "itemId": "4de13d63-ee05-401e-99c1-19532702a981"
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "392507799",
+        "meta": {
+          "itemId": "7a6af27f-6d8f-41e1-bec3-9f3eccf1eb4f"
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147754617",
+        "meta": {
+          "itemId": "a64767c0-4874-41a1-be89-b61ea3bfa69b"
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131366",
+        "meta": {
+          "itemId": "91bf9fe3-fb96-4cb5-9aff-7e9fe04dad3a"
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391790",
+        "meta": {
+          "itemId": "f29b01e8-b265-42c9-8322-9c80457b13c5"
+        }
+      }
+    ]
+  }
+}

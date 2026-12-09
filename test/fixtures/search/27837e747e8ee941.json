@@ -1,0 +1,2220 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Cerrone",
+    "title": "Give Me Love"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "B0rcSajEI5NmNemck5EoPxYLZ8OdZR02GsUYOyPo945tEvJIhwZw170Lun",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "147754620"
+              },
+              {
+                "type": "tracks",
+                "id": "43419697"
+              },
+              {
+                "type": "tracks",
+                "id": "396940399"
+              },
+              {
+                "type": "tracks",
+                "id": "393939138"
+              },
+              {
+                "type": "tracks",
+                "id": "79175628"
+              },
+              {
+                "type": "tracks",
+                "id": "226552062"
+              },
+              {
+                "type": "tracks",
+                "id": "442555221"
+              },
+              {
+                "type": "tracks",
+                "id": "226552040"
+              },
+              {
+                "type": "tracks",
+                "id": "82992876"
+              },
+              {
+                "type": "tracks",
+                "id": "251171571"
+              },
+              {
+                "type": "tracks",
+                "id": "226364068"
+              },
+              {
+                "type": "tracks",
+                "id": "135009457"
+              },
+              {
+                "type": "tracks",
+                "id": "198648959"
+              },
+              {
+                "type": "tracks",
+                "id": "156004723"
+              },
+              {
+                "type": "tracks",
+                "id": "226552048"
+              },
+              {
+                "type": "tracks",
+                "id": "226282742"
+              },
+              {
+                "type": "tracks",
+                "id": "226498101"
+              },
+              {
+                "type": "tracks",
+                "id": "7967461"
+              },
+              {
+                "type": "tracks",
+                "id": "226282771"
+              },
+              {
+                "type": "tracks",
+                "id": "528032971"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/B0rcSajEI5NmNemck5EoPxYLZ8OdZR02GsUYOyPo945tEvJIhwZw170Lun/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "135009457",
+        "attributes": {
+          "title": "Come Give Me Love",
+          "isrc": "SEAYD7302040",
+          "duration": "PT3M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1973 Universal Music AB"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7719996317113091,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/135009457",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147754620",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "1977",
+          "isrc": "FRF887700310",
+          "duration": "PT7M42S",
+          "mediaTags": [
+            "DOLBY_ATMOS",
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.554134270888199,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147754620",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "156004723",
+        "attributes": {
+          "title": "Come Give Me Love",
+          "isrc": "USSM12005117",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2020 Columbia Records, a Division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6457109294475006,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/156004723",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "198648959",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "Long Version Instrumental",
+          "isrc": "FR0D02100003",
+          "duration": "PT7M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10095878710095192,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/198648959",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282742",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "2004 Version",
+          "isrc": "FR0D02200111",
+          "duration": "PT6M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282742",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282771",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "Remix by Bob Sinclar",
+          "isrc": "FR0D02200075",
+          "duration": "PT4M28S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13702261684598518,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282771",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226364068",
+        "attributes": {
+          "title": "Give Me love",
+          "isrc": "FR0D02200102",
+          "duration": "PT5M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472107434646057,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226364068",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226498101",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "Live",
+          "isrc": "FR0D02200046",
+          "duration": "PT5M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11208139359951019,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226498101",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226552040",
+        "attributes": {
+          "title": "Give Me Love",
+          "isrc": "FR0D02200151",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06764012719390919,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226552040",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226552048",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "Reprise",
+          "isrc": "FR0D02200159",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472423091485788,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226552048",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226552062",
+        "attributes": {
+          "title": "Give Me Love",
+          "isrc": "FR0D02200197",
+          "duration": "PT5M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09670642509888933,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226552062",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "251171571",
+        "attributes": {
+          "title": "Give Me Love (feat. Brendan Reilly)",
+          "isrc": "FR0D02200242",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21131088993764804,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/251171571",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "393939138",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "Louie Vega Remix Edit",
+          "isrc": "FR0D02400121",
+          "duration": "PT5M55S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13702261684598518,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/393939138",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "396940399",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "Symphonic Version",
+          "isrc": "FR0D02400030",
+          "duration": "PT5M",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.05899860535524349,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/396940399",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "43419697",
+        "attributes": {
+          "title": "Give Me Love",
+          "isrc": "FRF887700050",
+          "duration": "PT4M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2014 Préférence Prod under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3732671003856444,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/43419697",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "442555221",
+        "attributes": {
+          "title": "Give Me Love",
+          "isrc": "ES64E2510160",
+          "duration": "PT5M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Alia Digital"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1583503782749176,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/442555221",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "528032971",
+        "attributes": {
+          "title": "Give Me Love",
+          "isrc": "NLF712602826",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Armada Music B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16183982174735817,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/528032971",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "79175628",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "Funk Hunk Re Edit",
+          "isrc": "NORG31401700",
+          "duration": "PT6M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Walking Disco Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15145192518477504,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/79175628",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "7967461",
+        "attributes": {
+          "title": "Give Me Love",
+          "isrc": "GBAHS1100209",
+          "duration": "PT8M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2011 Warner Music UK Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6340168108326236,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/7967461",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "82992876",
+        "attributes": {
+          "title": "Give Me Love",
+          "version": "Franckie Knuckles Remix",
+          "isrc": "FR0D09500150",
+          "duration": "PT6M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Préférence Prod under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1514096137566013,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/82992876",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "135009457",
+          "attributes": {
+            "title": "Come Give Me Love",
+            "isrc": "SEAYD7302040",
+            "duration": "PT3M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1973 Universal Music AB"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7719996317113091,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/135009457",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "135009452"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "31870"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147754620",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "1977",
+            "isrc": "FRF887700310",
+            "duration": "PT7M42S",
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.554134270888199,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147754620",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147754616"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "156004723",
+          "attributes": {
+            "title": "Come Give Me Love",
+            "isrc": "USSM12005117",
+            "duration": "PT4M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2020 Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6457109294475006,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/156004723",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "156004722"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3575134"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "198648959",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "Long Version Instrumental",
+            "isrc": "FR0D02100003",
+            "duration": "PT7M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10095878710095192,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/198648959",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "198648956"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282742",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "2004 Version",
+            "isrc": "FR0D02200111",
+            "duration": "PT6M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10133492164004973,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282742",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282741"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282771",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "Remix by Bob Sinclar",
+            "isrc": "FR0D02200075",
+            "duration": "PT4M28S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13702261684598518,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282771",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282756"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226364068",
+          "attributes": {
+            "title": "Give Me love",
+            "isrc": "FR0D02200102",
+            "duration": "PT5M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472107434646057,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226364068",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226364055"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226498101",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "Live",
+            "isrc": "FR0D02200046",
+            "duration": "PT5M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11208139359951019,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226498101",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226498085"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226552040",
+          "attributes": {
+            "title": "Give Me Love",
+            "isrc": "FR0D02200151",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06764012719390919,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226552040",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226552035"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226552048",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "Reprise",
+            "isrc": "FR0D02200159",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472423091485788,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226552048",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226552035"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226552062",
+          "attributes": {
+            "title": "Give Me Love",
+            "isrc": "FR0D02200197",
+            "duration": "PT5M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09670642509888933,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226552062",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226552055"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "251171571",
+          "attributes": {
+            "title": "Give Me Love (feat. Brendan Reilly)",
+            "isrc": "FR0D02200242",
+            "duration": "PT5M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21131088993764804,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/251171571",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "251171570"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "3932966"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "393939138",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "Louie Vega Remix Edit",
+            "isrc": "FR0D02400121",
+            "duration": "PT5M55S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13702261684598518,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/393939138",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "393939137"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "396940399",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "Symphonic Version",
+            "isrc": "FR0D02400030",
+            "duration": "PT5M",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.05899860535524349,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/396940399",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "396940369"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "43419697",
+          "attributes": {
+            "title": "Give Me Love",
+            "isrc": "FRF887700050",
+            "duration": "PT4M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2014 Préférence Prod under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3732671003856444,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/43419697",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "43419696"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "442555221",
+          "attributes": {
+            "title": "Give Me Love",
+            "isrc": "ES64E2510160",
+            "duration": "PT5M51S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Alia Digital"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1583503782749176,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/442555221",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "442555214"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "528032971",
+          "attributes": {
+            "title": "Give Me Love",
+            "isrc": "NLF712602826",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16183982174735817,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/528032971",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "528032970"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4544580"
+                },
+                {
+                  "type": "artists",
+                  "id": "85858316"
+                },
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "79175628",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "Funk Hunk Re Edit",
+            "isrc": "NORG31401700",
+            "duration": "PT6M33S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Walking Disco Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15145192518477504,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/79175628",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "79175625"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "7967461",
+          "attributes": {
+            "title": "Give Me Love",
+            "isrc": "GBAHS1100209",
+            "duration": "PT8M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2011 Warner Music UK Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6340168108326236,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/7967461",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "7967449"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3995478"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "82992876",
+          "attributes": {
+            "title": "Give Me Love",
+            "version": "Franckie Knuckles Remix",
+            "isrc": "FR0D09500150",
+            "duration": "PT6M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1514096137566013,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/82992876",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "82992834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "135009452",
+          "attributes": {
+            "title": "Ted",
+            "albumType": "ALBUM",
+            "releaseDate": "1973-01-01",
+            "copyright": {
+              "text": "© 2009 Universal Music AB"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "31870"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147754616",
+          "attributes": {
+            "title": "3 - Supernature",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-11-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "156004722",
+          "attributes": {
+            "title": "Come Give Me Love",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-09-25",
+            "copyright": {
+              "text": "(P) 2020 Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3575134"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "198648956",
+          "attributes": {
+            "title": "The Classics (Best of Instrumentals)",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-10-22",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226282741",
+          "attributes": {
+            "title": "Culture",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226282756",
+          "attributes": {
+            "title": "Addict",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226364055",
+          "attributes": {
+            "title": "Celebrate ! (Live A L'Olympia)",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226498085",
+          "attributes": {
+            "title": "Hysteria Party (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226552035",
+          "attributes": {
+            "title": "En concert",
+            "albumType": "ALBUM",
+            "releaseDate": "1983-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226552055",
+          "attributes": {
+            "title": "IX - Your Love Survived",
+            "albumType": "ALBUM",
+            "releaseDate": "1982-06-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "251171570",
+          "attributes": {
+            "title": "Cerrone by Cerrone",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-10-14",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "393939137",
+          "attributes": {
+            "title": "Give Me Love (Louie Vega Remix Edit)",
+            "albumType": "SINGLE",
+            "releaseDate": "2024-11-13",
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "396940369",
+          "attributes": {
+            "title": "Disco Symphony",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-02-21",
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "43419696",
+          "attributes": {
+            "title": "Brigade Mondaine - Intégrale",
+            "albumType": "ALBUM",
+            "releaseDate": "1980-06-01",
+            "copyright": {
+              "text": "2014 Préférence Prod under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "442555214",
+          "attributes": {
+            "title": "Musica disco 70´s y 80´s, Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-06-23",
+            "copyright": {
+              "text": "Alia Digital"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "528032970",
+          "attributes": {
+            "title": "Give Me Love",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-06-19",
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4544580"
+                },
+                {
+                  "type": "artists",
+                  "id": "85858316"
+                },
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "79175625",
+          "attributes": {
+            "title": "Dancing Fever",
+            "albumType": "EP",
+            "releaseDate": "2017-10-01",
+            "copyright": {
+              "text": "Walking Disco Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7474287"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "7967449",
+          "attributes": {
+            "title": "+",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-09-12",
+            "copyright": {
+              "text": "© 2011 Warner Music UK Limited"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3995478"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "82992834",
+          "attributes": {
+            "title": "The Best of Cerrone Productions",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-12-01",
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "30159",
+          "attributes": {
+            "name": "Cerrone"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "31870",
+          "attributes": {
+            "name": "Ted Gärdestad"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3575134",
+          "attributes": {
+            "name": "First Aid Kit"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3932966",
+          "attributes": {
+            "name": "Brendan Reilly"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3995478",
+          "attributes": {
+            "name": "Ed Sheeran"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4544580",
+          "attributes": {
+            "name": "Nico de Andrea"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7474287",
+          "attributes": {
+            "name": "Funk Hunk"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "85858316",
+          "attributes": {
+            "name": "ARCH"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "135009457",
+        "attributes": {
+          "title": "Come Give Me Love",
+          "isrc": "SEAYD7302040",
+          "duration": "PT3M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1973 Universal Music AB"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7719996317113091,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/135009457",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "135009452"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "31870"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "5786905",
+        "attributes": {
+          "title": "Come Give Me Love",
+          "isrc": "SEAYD7302040",
+          "duration": "PT3M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1973 Universal Music AB"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6797184360091434,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/5786905",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "5786893"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "31870"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "135009452",
+        "attributes": {
+          "title": "Ted",
+          "albumType": "ALBUM",
+          "releaseDate": "1973-01-01",
+          "copyright": {
+            "text": "© 2009 Universal Music AB"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "31870"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "5786893",
+        "attributes": {
+          "title": "Droppar av solregn",
+          "albumType": "ALBUM",
+          "releaseDate": "2001-07-13",
+          "copyright": {
+            "text": "© 2004 Universal Music AB"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "31870"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "31870",
+        "attributes": {
+          "name": "Ted Gärdestad"
+        }
+      }
+    ]
+  }
+}

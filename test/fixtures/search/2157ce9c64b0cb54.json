@@ -1,0 +1,2939 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Gazebo",
+    "title": "I Like Chopin"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "B0rcSajEI5NmNemck5EoPxYMIZjPRXskZy23puOUJnyNUAs0wyFXynqqOU",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "12976089"
+              },
+              {
+                "type": "tracks",
+                "id": "500526"
+              },
+              {
+                "type": "tracks",
+                "id": "12975468"
+              },
+              {
+                "type": "tracks",
+                "id": "26511882"
+              },
+              {
+                "type": "tracks",
+                "id": "12976104"
+              },
+              {
+                "type": "tracks",
+                "id": "142704175"
+              },
+              {
+                "type": "tracks",
+                "id": "25346446"
+              },
+              {
+                "type": "tracks",
+                "id": "25960607"
+              },
+              {
+                "type": "tracks",
+                "id": "493983974"
+              },
+              {
+                "type": "tracks",
+                "id": "475607297"
+              },
+              {
+                "type": "tracks",
+                "id": "114112306"
+              },
+              {
+                "type": "tracks",
+                "id": "143764614"
+              },
+              {
+                "type": "tracks",
+                "id": "475607298"
+              },
+              {
+                "type": "tracks",
+                "id": "475607299"
+              },
+              {
+                "type": "tracks",
+                "id": "223234302"
+              },
+              {
+                "type": "tracks",
+                "id": "475607300"
+              },
+              {
+                "type": "tracks",
+                "id": "221833189"
+              },
+              {
+                "type": "tracks",
+                "id": "487859934"
+              },
+              {
+                "type": "tracks",
+                "id": "361880512"
+              },
+              {
+                "type": "tracks",
+                "id": "112447043"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/B0rcSajEI5NmNemck5EoPxYMIZjPRXskZy23puOUJnyNUAs0wyFXynqqOU/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "112447043",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma La Douce"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22022790340253826,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/112447043",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "114112306",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3907334295435201,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/114112306",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12975468",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITJ569100007",
+          "duration": "PT8M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1991 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26007597956707995,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12975468",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12976089",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITJ569400001",
+          "duration": "PT4M51S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "1994 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6737466280903642,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12976089",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12976104",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITJ569400016",
+          "duration": "PT3M31S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "1994 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15351064705917877,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12976104",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "142704175",
+        "attributes": {
+          "title": "I Like Chopin 2020",
+          "version": "Coronaversion",
+          "isrc": "ITJ562000001",
+          "duration": "PT6M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2020 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19931046073104675,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/142704175",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "143764614",
+        "attributes": {
+          "title": "I Like Chopin 2020",
+          "version": "Radio Edit",
+          "isrc": "ITJ562000002",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2020 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3461024761199951,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/143764614",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "221833189",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ES50A2200218",
+          "duration": "PT2M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Planet Dance Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2585407791083149,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/221833189",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "223234302",
+        "attributes": {
+          "title": "I Like Chopin (Hamaeel's Rework 2022)",
+          "isrc": "GBKQU2223745",
+          "duration": "PT3M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Trans Central Recordings"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/223234302",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "25346446",
+        "attributes": {
+          "title": "Gazebo: I Like Chopin",
+          "version": "Hip Hop Remix Ringtone",
+          "isrc": "FR6V80476766",
+          "duration": "PT30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Beat Boutique"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/25346446",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "25960607",
+        "attributes": {
+          "title": "I Like Chopin (Live)",
+          "isrc": "ITJ561300020",
+          "duration": "PT7M9S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1983 Universal"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08921771961924503,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/25960607",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "26511882",
+        "attributes": {
+          "title": "I Like Chopin",
+          "version": "Extended Dance Version",
+          "isrc": "USBI10000121",
+          "duration": "PT7M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1983 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.47164372717892045,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/26511882",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "361880512",
+        "attributes": {
+          "title": "I Like Chopin",
+          "version": "Bossa Nova Version",
+          "isrc": "ARF412400335",
+          "duration": "PT2M41S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2024 Music Brokers"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1644398724704195,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/361880512",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "475607297",
+        "attributes": {
+          "title": "I Like Chopin 2025",
+          "version": "Cristian Marchi Remix Radio",
+          "isrc": "ITJ562500010",
+          "duration": "PT2M50S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 Softworks Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3838532650362823,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/475607297",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "475607298",
+        "attributes": {
+          "title": "I Like Chopin 2025",
+          "version": "Cristian Marchi Remix Extended",
+          "isrc": "ITJ562500011",
+          "duration": "PT3M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 Softworks Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34649985354091706,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/475607298",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "475607299",
+        "attributes": {
+          "title": "I Like Chopin 2025",
+          "version": "Cristian Marchi Club Remix Extended",
+          "isrc": "ITJ562500012",
+          "duration": "PT3M48S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 Softworks Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28574943872657205,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/475607299",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "475607300",
+        "attributes": {
+          "title": "I Like Chopin 2025",
+          "version": "Cristian Marchi Club Remix Radio",
+          "isrc": "ITJ562500013",
+          "duration": "PT2M52S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 Softworks Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2805622496712174,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/475607300",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "487859934",
+        "attributes": {
+          "title": "I Like Chopin",
+          "version": "Ronan Remix",
+          "isrc": "ARF412600048",
+          "duration": "PT2M48S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2026 Music Brokers"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15119723672883242,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/487859934",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "493983974",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "DEP060000287",
+          "duration": "PT3M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1994 Softworks/Siebenpunkt Verlags Gmbh"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20092280296847584,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/493983974",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "500526",
+        "attributes": {
+          "title": "I Like Chopin (Single Edit)",
+          "isrc": "USBI10000192",
+          "duration": "PT4M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1982 Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4942022828881285,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/500526",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "112447043",
+          "attributes": {
+            "title": "I Like Chopin",
+            "isrc": "ITI021000122",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Irma La Douce"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22022790340253826,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/112447043",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "112447036"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4505716"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "114112306",
+          "attributes": {
+            "title": "I Like Chopin",
+            "isrc": "ITI021000122",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Suonaphone"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3907334295435201,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/114112306",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "114112285"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4505716"
+                },
+                {
+                  "type": "artists",
+                  "id": "3972137"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12975468",
+          "attributes": {
+            "title": "I Like Chopin",
+            "isrc": "ITJ569100007",
+            "duration": "PT8M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1991 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26007597956707995,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12975468",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12975461"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12976089",
+          "attributes": {
+            "title": "I Like Chopin",
+            "isrc": "ITJ569400001",
+            "duration": "PT4M51S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "1994 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6737466280903642,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12976089",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12976088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12976104",
+          "attributes": {
+            "title": "I Like Chopin",
+            "isrc": "ITJ569400016",
+            "duration": "PT3M31S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "1994 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15351064705917877,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12976104",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12976088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "142704175",
+          "attributes": {
+            "title": "I Like Chopin 2020",
+            "version": "Coronaversion",
+            "isrc": "ITJ562000001",
+            "duration": "PT6M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2020 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19931046073104675,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/142704175",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "142704174"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "143764614",
+          "attributes": {
+            "title": "I Like Chopin 2020",
+            "version": "Radio Edit",
+            "isrc": "ITJ562000002",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2020 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3461024761199951,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/143764614",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "143764613"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "221833189",
+          "attributes": {
+            "title": "I Like Chopin",
+            "isrc": "ES50A2200218",
+            "duration": "PT2M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Planet Dance Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2585407791083149,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/221833189",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "221833188"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8429128"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "223234302",
+          "attributes": {
+            "title": "I Like Chopin (Hamaeel's Rework 2022)",
+            "isrc": "GBKQU2223745",
+            "duration": "PT3M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Trans Central Recordings"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/223234302",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "223234301"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "25346446",
+          "attributes": {
+            "title": "Gazebo: I Like Chopin",
+            "version": "Hip Hop Remix Ringtone",
+            "isrc": "FR6V80476766",
+            "duration": "PT30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Beat Boutique"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/25346446",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "25346431"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5353720"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "25960607",
+          "attributes": {
+            "title": "I Like Chopin (Live)",
+            "isrc": "ITJ561300020",
+            "duration": "PT7M9S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1983 Universal"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08921771961924503,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/25960607",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "25960587"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "26511882",
+          "attributes": {
+            "title": "I Like Chopin",
+            "version": "Extended Dance Version",
+            "isrc": "USBI10000121",
+            "duration": "PT7M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1983 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.47164372717892045,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/26511882",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "26511800"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "361880512",
+          "attributes": {
+            "title": "I Like Chopin",
+            "version": "Bossa Nova Version",
+            "isrc": "ARF412400335",
+            "duration": "PT2M41S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2024 Music Brokers"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1644398724704195,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/361880512",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "361880510"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3980556"
+                },
+                {
+                  "type": "artists",
+                  "id": "10872830"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "475607297",
+          "attributes": {
+            "title": "I Like Chopin 2025",
+            "version": "Cristian Marchi Remix Radio",
+            "isrc": "ITJ562500010",
+            "duration": "PT2M50S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 Softworks Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3838532650362823,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/475607297",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "475607296"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "475607298",
+          "attributes": {
+            "title": "I Like Chopin 2025",
+            "version": "Cristian Marchi Remix Extended",
+            "isrc": "ITJ562500011",
+            "duration": "PT3M46S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 Softworks Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34649985354091706,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/475607298",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "475607296"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "475607299",
+          "attributes": {
+            "title": "I Like Chopin 2025",
+            "version": "Cristian Marchi Club Remix Extended",
+            "isrc": "ITJ562500012",
+            "duration": "PT3M48S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 Softworks Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28574943872657205,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/475607299",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "475607296"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "475607300",
+          "attributes": {
+            "title": "I Like Chopin 2025",
+            "version": "Cristian Marchi Club Remix Radio",
+            "isrc": "ITJ562500013",
+            "duration": "PT2M52S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 Softworks Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2805622496712174,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/475607300",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "475607296"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "487859934",
+          "attributes": {
+            "title": "I Like Chopin",
+            "version": "Ronan Remix",
+            "isrc": "ARF412600048",
+            "duration": "PT2M48S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2026 Music Brokers"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15119723672883242,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/487859934",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "487859933"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3980556"
+                },
+                {
+                  "type": "artists",
+                  "id": "10872830"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "493983974",
+          "attributes": {
+            "title": "I Like Chopin",
+            "isrc": "DEP060000287",
+            "duration": "PT3M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1994 Softworks/Siebenpunkt Verlags Gmbh"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.20092280296847584,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/493983974",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "493983958"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "500526",
+          "attributes": {
+            "title": "I Like Chopin (Single Edit)",
+            "isrc": "USBI10000192",
+            "duration": "PT4M8S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1982 Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4942022828881285,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/500526",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "500519"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "112447036",
+          "attributes": {
+            "title": "Remember the time",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-06-07",
+            "copyright": {
+              "text": "Irma La Douce"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4505716"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "114112285",
+          "attributes": {
+            "title": "Work with Bossa Music",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-11-14",
+            "copyright": {
+              "text": "Suonaphone"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "12975461",
+          "attributes": {
+            "title": "Scenes From The News Broadcast",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-01",
+            "copyright": {
+              "text": "1991 Softworks"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "12976088",
+          "attributes": {
+            "title": "Portrait",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-06-01",
+            "copyright": {
+              "text": "1994 Softworks"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "142704174",
+          "attributes": {
+            "title": "I Like Chopin 2020",
+            "albumType": "SINGLE",
+            "releaseDate": "1998-04-15",
+            "copyright": {
+              "text": "(C) 2020 Softworks"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "143764613",
+          "attributes": {
+            "title": "I Like Chopin 2020 (Radio Coronaversion)",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-05-25",
+            "copyright": {
+              "text": "(C) 2020 Softworks"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "221833188",
+          "attributes": {
+            "title": "I Like Chopin",
+            "albumType": "SINGLE",
+            "releaseDate": "2022-03-30",
+            "copyright": {
+              "text": "Planet Dance Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8429128"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "223234301",
+          "attributes": {
+            "title": "I Like Chopin ( Hamaeel's Rework 2022)",
+            "albumType": "SINGLE",
+            "releaseDate": "2022-04-09",
+            "copyright": {
+              "text": "Trans Central Recordings"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "25346431",
+          "attributes": {
+            "title": "Classical Masterpieces Hip Hop and Dance Remixes (Ringtone Versions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-01-13",
+            "copyright": {
+              "text": "Beat Boutique"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Ringtone Versions"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5353720"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "25960587",
+          "attributes": {
+            "title": "I Like... Live!",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-09-01",
+            "copyright": {
+              "text": "2013 Softworks Snc"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "26511800",
+          "attributes": {
+            "title": "80s: 100 Remixes",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-03-07",
+            "copyright": {
+              "text": "This complation (P) 2014 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "361880510",
+          "attributes": {
+            "title": "I Like Chopin (Bossa Nova Version)",
+            "albumType": "SINGLE",
+            "releaseDate": "2024-05-31",
+            "copyright": {
+              "text": "(C) 2024 Music Brokers"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3980556"
+                },
+                {
+                  "type": "artists",
+                  "id": "10872830"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "475607296",
+          "attributes": {
+            "title": "I Like Chopin 2025 (Cristian Marchi Remixes)",
+            "albumType": "EP",
+            "releaseDate": "2025-11-28",
+            "copyright": {
+              "text": "(C) 2025 Softworks"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "487859933",
+          "attributes": {
+            "title": "I Like Chopin (Ronan Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-06-05",
+            "copyright": {
+              "text": "(C) 2026 Music Brokers"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3980556"
+                },
+                {
+                  "type": "artists",
+                  "id": "10872830"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "493983958",
+          "attributes": {
+            "title": "ITALO Club Lounge",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-06-26",
+            "copyright": {
+              "text": "© 2009 Seven Days Music Entertainment GmbH / 313 Music JWP AG"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "500519",
+          "attributes": {
+            "title": "The Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-08-25",
+            "copyright": {
+              "text": "(P) 1998 BMG Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10872830",
+          "attributes": {
+            "name": "Luca Giacco"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "1950",
+          "attributes": {
+            "name": "Gazebo"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3972137",
+          "attributes": {
+            "name": "Papik"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3980556",
+          "attributes": {
+            "name": "Brazil XXI"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4505716",
+          "attributes": {
+            "name": "Ely Bruna"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5353720",
+          "attributes": {
+            "name": "Classical Remixed Tones"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8429128",
+          "attributes": {
+            "name": "MaxRiven"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "114112306",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3907334295435201,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/114112306",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "114112285"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "112447043",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma La Douce"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22022790340253826,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/112447043",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "112447036"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "247365926",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2739548087120056,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/247365926",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "247365912"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "113783772",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma Cafe"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2193838208913803,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/113783772",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "113783736"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "113943773",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma Records s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21533580124378204,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/113943773",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "113943766"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "114237250",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Pyramide"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18576757609844208,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/114237250",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "114237203"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "114160638",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1752927665434052,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/114160638",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "114160622"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "397704326",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16038227081298828,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/397704326",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "397704302"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "113941167",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma Records s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14018617915608952,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/113941167",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "113941153"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "138710832",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13960981369018555,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/138710832",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "138710828"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "114160244",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1353236734867096,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/114160244",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "114160206"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "113939159",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma Records s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11908232420682907,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/113939159",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "113939123"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              },
+              {
+                "type": "artists",
+                "id": "3972137"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "115229550",
+        "attributes": {
+          "title": "I Like Chopin",
+          "isrc": "ITI021000122",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Irma Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09409339725971222,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/115229550",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "115229541"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "112447036",
+        "attributes": {
+          "title": "Remember the time",
+          "albumType": "ALBUM",
+          "releaseDate": "2010-06-07",
+          "copyright": {
+            "text": "Irma La Douce"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4505716"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "113783736",
+        "attributes": {
+          "title": "Jazz, Bossa 'n' Lounge (40 successi degli anni 70' e 80' in una nuova versione... alla moda!)",
+          "albumType": "ALBUM",
+          "releaseDate": "2015-09-22",
+          "copyright": {
+            "text": "Irma Cafe"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "113939123",
+        "attributes": {
+          "title": "Jazz, Bossa 'n' Lounge (40 Hits from the 70s and 80s in a New Fashion Version!)",
+          "albumType": "ALBUM",
+          "releaseDate": "2015-09-28",
+          "copyright": {
+            "text": "Irma Records s.r.l."
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "113941153",
+        "attributes": {
+          "title": "Bossa 80 (The Lounge and Bossa Soundbook of the Eighties!)",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-12-01",
+          "copyright": {
+            "text": "Irma Records s.r.l."
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "113943766",
+        "attributes": {
+          "title": "Pop Lounge, Vol. 3 (The Best Lounge Covers of Popular Songs)",
+          "albumType": "ALBUM",
+          "releaseDate": "2015-01-11",
+          "copyright": {
+            "text": "Irma Records s.r.l."
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "114112285",
+        "attributes": {
+          "title": "Work with Bossa Music",
+          "albumType": "ALBUM",
+          "releaseDate": "2018-11-14",
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "114160206",
+        "attributes": {
+          "title": "Sunday Jazz Lounge (50 Jazzy Tunes)",
+          "albumType": "ALBUM",
+          "releaseDate": "2013-11-26",
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "50 Jazzy Tunes"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "114160622",
+        "attributes": {
+          "title": "New York Gay Night",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-11-20",
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "114237203",
+        "attributes": {
+          "title": "My Every Lounging Moods (50 Nocturnal Chilled and Mellowed Tracks)",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-01-23",
+          "copyright": {
+            "text": "Pyramide"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "115229541",
+        "attributes": {
+          "title": "Smooth Jazz Lounge",
+          "albumType": "ALBUM",
+          "releaseDate": "2013-07-23",
+          "copyright": {
+            "text": "Irma Records"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "138710828",
+        "attributes": {
+          "title": "Music In The Shower",
+          "albumType": "ALBUM",
+          "releaseDate": "2020-04-30",
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "247365912",
+        "attributes": {
+          "title": "Italian Cafe Bar Lounge Music",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-09-28",
+          "copyright": {
+            "text": "Irma Records"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "397704302",
+        "attributes": {
+          "title": "Bossa Nova International Pop Hits (Bossanova Jazz Covers of Popular Songs)",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-11-21",
+          "copyright": {
+            "text": "Suonaphone"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3972137",
+        "attributes": {
+          "name": "Papik"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4505716",
+        "attributes": {
+          "name": "Ely Bruna"
+        }
+      }
+    ]
+  }
+}

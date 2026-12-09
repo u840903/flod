@@ -1,0 +1,2123 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Sabrina",
+    "title": "Boys (Summertime Love)"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "14Z4hKaRoh636zSbWouOW74KW6hJchLXoHwBfam6ECw9bRKdVLU8Nplcj09jNyew1ZyJ0ACf",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "3392971"
+              },
+              {
+                "type": "tracks",
+                "id": "206253797"
+              },
+              {
+                "type": "tracks",
+                "id": "206516409"
+              },
+              {
+                "type": "tracks",
+                "id": "62382914"
+              },
+              {
+                "type": "tracks",
+                "id": "118980954"
+              },
+              {
+                "type": "tracks",
+                "id": "16820945"
+              },
+              {
+                "type": "tracks",
+                "id": "6739235"
+              },
+              {
+                "type": "tracks",
+                "id": "65926367"
+              },
+              {
+                "type": "tracks",
+                "id": "3574837"
+              },
+              {
+                "type": "tracks",
+                "id": "6738958"
+              },
+              {
+                "type": "tracks",
+                "id": "206516410"
+              },
+              {
+                "type": "tracks",
+                "id": "33742051"
+              },
+              {
+                "type": "tracks",
+                "id": "33741983"
+              },
+              {
+                "type": "tracks",
+                "id": "236990420"
+              },
+              {
+                "type": "tracks",
+                "id": "312392055"
+              },
+              {
+                "type": "tracks",
+                "id": "313903237"
+              },
+              {
+                "type": "tracks",
+                "id": "417222511"
+              },
+              {
+                "type": "tracks",
+                "id": "62382904"
+              },
+              {
+                "type": "tracks",
+                "id": "519958851"
+              },
+              {
+                "type": "tracks",
+                "id": "14359513"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/14Z4hKaRoh636zSbWouOW74KW6hJchLXoHwBfam6ECw9bRKdVLU8Nplcj09jNyew1ZyJ0ACf/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "118980954",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "UKDNQ1544082",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Burning Girl Productions"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06764012719390919,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/118980954",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14359513",
+        "attributes": {
+          "title": "Boys Boys Boys",
+          "version": "Special Long Club Mix",
+          "isrc": "FR6V81285537",
+          "duration": "PT8M43S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "Discoplanet / AMS"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36772276058700626,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14359513",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "16820945",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "ITB210400047",
+          "duration": "PT3M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3512894742627768,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/16820945",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "206253797",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "FRR848722401",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Wagram Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35683818725611505,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/206253797",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "206516409",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "ITB210400046",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.41752987022395727,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/206516409",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "206516410",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "version": "Dub Version",
+          "isrc": "ITB210400048",
+          "duration": "PT5M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 Sony Music Entertainment (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17451514366119839,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/206516410",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "236990420",
+        "attributes": {
+          "title": "because i liked a boy",
+          "isrc": "USUM72210695",
+          "duration": "PT3M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 Island Records, a division of UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6049245380224704,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/236990420",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "312392055",
+        "attributes": {
+          "title": "Summertime Love",
+          "isrc": "DEKF22300994",
+          "duration": "PT2M36S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 1998 distributed by Epic Records Germany - a division of Sony Music Entertainment Germany GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3620052933692932,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/312392055",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "313903237",
+        "attributes": {
+          "title": "Summertime Friends",
+          "isrc": "USQX92304752",
+          "duration": "PT2M17S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 Secondhand Happiness, Inc., under exclusive license to Disruptor Records/Columbia Records, a Division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5289287784401703,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/313903237",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "33741983",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "ITB210400046",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12511552148797497,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/33741983",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "33742051",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "ITB210400046",
+          "duration": "PT3M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11860155208430707,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/33742051",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3392971",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "ITB210400046",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7150588010356924,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3392971",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3574837",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "ITB210400046",
+          "duration": "PT3M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19266984328009953,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3574837",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "417222511",
+        "attributes": {
+          "title": "15 Minutes",
+          "isrc": "USUM72413904",
+          "duration": "PT3M12S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2025 Island Records, a division of UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5507125066948358,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/417222511",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "519958851",
+        "attributes": {
+          "title": "Eurosummer",
+          "version": "Girls Trip",
+          "isrc": "USSM12601366",
+          "duration": "PT2M50S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2026 Sommer House, under exclusive license to Epic Records, a division of Sony Music Entertainment."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6502657133013756,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/519958851",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "62382904",
+        "attributes": {
+          "title": "Boys",
+          "version": "Summertime Love",
+          "isrc": "DK5C50003586",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Sherman Records under license to Music Manager ApS"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3875576094290329,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/62382904",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "62382914",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "version": "Extended Version",
+          "isrc": "DK5C50003596",
+          "duration": "PT5M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Sherman Records under license to Music Manager ApS"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31712389779483313,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/62382914",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "65926367",
+        "attributes": {
+          "title": "Boys",
+          "version": "Summertime Love",
+          "isrc": "GBJUT1009950",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Sherman Records under license to Music Manager ApS"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7090780121032609,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/65926367",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6738958",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "ITB210400046",
+          "duration": "PT3M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2641167998149338,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6738958",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6739235",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "ITB210400046",
+          "duration": "PT3M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31382262751852047,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6739235",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "118980954",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "UKDNQ1544082",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2019 Burning Girl Productions"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06764012719390919,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/118980954",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "118980939"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "14359513",
+          "attributes": {
+            "title": "Boys Boys Boys",
+            "version": "Special Long Club Mix",
+            "isrc": "FR6V81285537",
+            "duration": "PT8M43S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "Discoplanet / AMS"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.36772276058700626,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/14359513",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "14359512"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "16820945",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "ITB210400047",
+            "duration": "PT3M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3512894742627768,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/16820945",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "16820935"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "89358968"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "206253797",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "FRR848722401",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Wagram Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.35683818725611505,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/206253797",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "206253759"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "206516409",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "ITB210400046",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.41752987022395727,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/206516409",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "206516408"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "206516410",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "version": "Dub Version",
+            "isrc": "ITB210400048",
+            "duration": "PT5M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17451514366119839,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/206516410",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "206516408"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "236990420",
+          "attributes": {
+            "title": "because i liked a boy",
+            "isrc": "USUM72210695",
+            "duration": "PT3M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 Island Records, a division of UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6049245380224704,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/236990420",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "236990412"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4751756"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "312392055",
+          "attributes": {
+            "title": "Summertime Love",
+            "isrc": "DEKF22300994",
+            "duration": "PT2M36S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 1998 distributed by Epic Records Germany - a division of Sony Music Entertainment Germany GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3620052933692932,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/312392055",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "312392047"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10403643"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "313903237",
+          "attributes": {
+            "title": "Summertime Friends",
+            "isrc": "USQX92304752",
+            "duration": "PT2M17S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 Secondhand Happiness, Inc., under exclusive license to Disruptor Records/Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5289287784401703,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/313903237",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "313903236"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4818468"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "33741983",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "ITB210400046",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12511552148797497,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/33741983",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "33741954"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4505981"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "33742051",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "ITB210400046",
+            "duration": "PT3M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11860155208430707,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/33742051",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "33742033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4505981"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3392971",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "ITB210400046",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7150588010356924,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3392971",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3392792"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30736927"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3574837",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "ITB210400046",
+            "duration": "PT3M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19266984328009953,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3574837",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3574594"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "82224021"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "417222511",
+          "attributes": {
+            "title": "15 Minutes",
+            "isrc": "USUM72413904",
+            "duration": "PT3M12S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2025 Island Records, a division of UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5507125066948358,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/417222511",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "417222496"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4751756"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "519958851",
+          "attributes": {
+            "title": "Eurosummer",
+            "version": "Girls Trip",
+            "isrc": "USSM12601366",
+            "duration": "PT2M50S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2026 Sommer House, under exclusive license to Epic Records, a division of Sony Music Entertainment."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6502657133013756,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/519958851",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "519958842"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4815108"
+                },
+                {
+                  "type": "artists",
+                  "id": "1087"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "62382904",
+          "attributes": {
+            "title": "Boys",
+            "version": "Summertime Love",
+            "isrc": "DK5C50003586",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Sherman Records under license to Music Manager ApS"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3875576094290329,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/62382904",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "62382903"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "62382914",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "version": "Extended Version",
+            "isrc": "DK5C50003596",
+            "duration": "PT5M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Sherman Records under license to Music Manager ApS"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.31712389779483313,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/62382914",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "62382903"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "65926367",
+          "attributes": {
+            "title": "Boys",
+            "version": "Summertime Love",
+            "isrc": "GBJUT1009950",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Sherman Records under license to Music Manager ApS"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7090780121032609,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/65926367",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "65926363"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6738958",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "ITB210400046",
+            "duration": "PT3M51S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2641167998149338,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6738958",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6738853"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "82224021"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6739235",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "isrc": "ITB210400046",
+            "duration": "PT3M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1987 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.31382262751852047,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6739235",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6739222"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "89264251"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "118980939",
+          "attributes": {
+            "title": "Queer Eye - You Don't Own Me",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-08-13",
+            "copyright": {
+              "text": "2019 Burning Girl Productions"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "14359512",
+          "attributes": {
+            "title": "Disco 80's Maxi Club Hits, Vol.2. (Remixes & Rarities)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-03-24",
+            "copyright": {
+              "text": "Discoplanet / AMS"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Remixes & Rarities"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "16820935",
+          "attributes": {
+            "title": "50 sommarklassiker",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-08-10",
+            "copyright": {
+              "text": "(P) 2012 Sony Music Entertainment Sweden AB"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "206253759",
+          "attributes": {
+            "title": "Vinyles 80's : The Best Of",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-11-26",
+            "copyright": {
+              "text": "Wagram Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "206516408",
+          "attributes": {
+            "title": "Boys (Summertime Love)",
+            "albumType": "SINGLE",
+            "releaseDate": "1987-01-01",
+            "copyright": {
+              "text": "(P) 1987 Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "236990412",
+          "attributes": {
+            "title": "emails i can't send",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-07-15",
+            "copyright": {
+              "text": "© 2022 Island Records, a division of UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4751756"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "312392047",
+          "attributes": {
+            "title": "Summertime Love",
+            "albumType": "EP",
+            "releaseDate": "2023-01-01",
+            "copyright": {
+              "text": "(P) 2023 1998 distributed by Epic Records Germany - a division of Sony Music Entertainment Germany GmbH"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10403643"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "313903236",
+          "attributes": {
+            "title": "Summertime Friends",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-09-08",
+            "copyright": {
+              "text": "(P) 2023 Secondhand Happiness, Inc., under exclusive license to Disruptor Records/Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4818468"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "33741954",
+          "attributes": {
+            "title": "Golden Dance Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-09-01",
+            "copyright": {
+              "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "33742033",
+          "attributes": {
+            "title": "Dance Hits Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-01-22",
+            "copyright": {
+              "text": "This Compilation (P) 2007 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3392792",
+          "attributes": {
+            "title": "80s 100 Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-02-26",
+            "copyright": {
+              "text": "(P) 2010 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3574594",
+          "attributes": {
+            "title": "The Best Year Of My Life: 1987",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-11-06",
+            "copyright": {
+              "text": "(P) 2010 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "417222496",
+          "attributes": {
+            "title": "Short n' Sweet (Deluxe)",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-08-23",
+            "copyright": {
+              "text": "© 2025 Island Records, a division of UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Deluxe"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4751756"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "519958842",
+          "attributes": {
+            "title": "Midnight Sun: Girls Trip",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-09-04",
+            "copyright": {
+              "text": "(P) 2025, 2026 Sommer House, under exclusive license to Epic Records, a division of Sony Music Entertainment."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4815108"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "62382903",
+          "attributes": {
+            "title": "Boys, Boys, Boys - The Best of Sabrina",
+            "albumType": "ALBUM",
+            "releaseDate": "1988-01-01",
+            "copyright": {
+              "text": "Sherman Records under license to Music Manager ApS"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "65926363",
+          "attributes": {
+            "title": "Sabrina",
+            "albumType": "ALBUM",
+            "releaseDate": "1987-09-24",
+            "copyright": {
+              "text": "Sherman Records under license to Music Manager ApS"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6964"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "6738853",
+          "attributes": {
+            "title": "Pure... 80's Dance Party",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-06-20",
+            "copyright": {
+              "text": "(P) 2011 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "6739222",
+          "attributes": {
+            "title": "Pure... Summer",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-06-20",
+            "copyright": {
+              "text": "(P) 2011 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10403643",
+          "attributes": {
+            "name": "Mathea"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "1087",
+          "attributes": {
+            "name": "Shakira"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "30736927",
+          "attributes": {
+            "name": "Sabrina"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4505981",
+          "attributes": {
+            "name": "Sabrina Salerno"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4751756",
+          "attributes": {
+            "name": "Sabrina Carpenter"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4815108",
+          "attributes": {
+            "name": "Zara Larsson"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4818468",
+          "attributes": {
+            "name": "The Chainsmokers"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6964",
+          "attributes": {
+            "name": "sabrina"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "82224021",
+          "attributes": {
+            "name": "Sabrina"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "89264251",
+          "attributes": {
+            "name": "Sabrina"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "89358968",
+          "attributes": {
+            "name": "Sabrina"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "118980954",
+        "attributes": {
+          "title": "Boys (Summertime Love)",
+          "isrc": "UKDNQ1544082",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Burning Girl Productions"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06764012719390919,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/118980954",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "118980939"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "6964"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "118980939",
+        "attributes": {
+          "title": "Queer Eye - You Don't Own Me",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-08-13",
+          "copyright": {
+            "text": "2019 Burning Girl Productions"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "6964",
+        "attributes": {
+          "name": "sabrina"
+        }
+      }
+    ]
+  }
+}

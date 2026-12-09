@@ -1,0 +1,2236 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Raf",
+    "title": "Self Control"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "8XhHnFtufcizPK8aAPRGPsaFGNFr2c04LglWLvO86uefb9B1My",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "28980625"
+              },
+              {
+                "type": "tracks",
+                "id": "180919057"
+              },
+              {
+                "type": "tracks",
+                "id": "390553885"
+              },
+              {
+                "type": "tracks",
+                "id": "3120863"
+              },
+              {
+                "type": "tracks",
+                "id": "183423233"
+              },
+              {
+                "type": "tracks",
+                "id": "121711504"
+              },
+              {
+                "type": "tracks",
+                "id": "65484195"
+              },
+              {
+                "type": "tracks",
+                "id": "183411450"
+              },
+              {
+                "type": "tracks",
+                "id": "261399"
+              },
+              {
+                "type": "tracks",
+                "id": "251878177"
+              },
+              {
+                "type": "tracks",
+                "id": "196378089"
+              },
+              {
+                "type": "tracks",
+                "id": "438692599"
+              },
+              {
+                "type": "tracks",
+                "id": "243208026"
+              },
+              {
+                "type": "tracks",
+                "id": "221164705"
+              },
+              {
+                "type": "tracks",
+                "id": "445391643"
+              },
+              {
+                "type": "tracks",
+                "id": "122120046"
+              },
+              {
+                "type": "tracks",
+                "id": "188173857"
+              },
+              {
+                "type": "tracks",
+                "id": "88553833"
+              },
+              {
+                "type": "tracks",
+                "id": "68528313"
+              },
+              {
+                "type": "tracks",
+                "id": "154992380"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/8XhHnFtufcizPK8aAPRGPsaFGNFr2c04LglWLvO86uefb9B1My/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "121711504",
+        "attributes": {
+          "title": "Self control (Live)",
+          "isrc": "ITWFD1900046",
+          "duration": "PT4M3S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 Friends & Partners SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09673389571757067,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/121711504",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "122120046",
+        "attributes": {
+          "title": "No Self Control",
+          "isrc": "GBCPB0900655",
+          "duration": "PT3M56S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Peter Gabriel Ltd"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.49994745668585283,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/122120046",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "154992380",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "TCAEO1952088",
+          "duration": "PT3M31S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Channel 9 Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3723064938336594,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/154992380",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "180919057",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "ITR008400531",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4614420670349712,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/180919057",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "183411450",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "ITR008400531",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13631726139503625,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/183411450",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "183423233",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "ITR008400531",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2737372902627139,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/183423233",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "188173857",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "ARF412100205",
+          "duration": "PT3M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2021 Music Brokers"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.48735398744110897,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/188173857",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "196378089",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "ITR008400531",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472299545137936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/196378089",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "221164705",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "USAT20903047",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2022 Warner Music Group - X5 Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43667052417670116,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/221164705",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "243208026",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "USAT22211456",
+          "duration": "PT4M3S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Atlantic Recording Corporation for the United States and WEA International Inc. for the world outside of the United States."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4418610207555809,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/243208026",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "251878177",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "ITR008400531",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15062749509604592,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/251878177",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "261399",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "USAT28400011",
+          "duration": "PT4M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Atlantic Recording Corporation for the United States and WEA International Inc. for the world outside of the United States."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5886087048463344,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/261399",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "28980625",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "ITR008400531",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Sugar S.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5159929460470272,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/28980625",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3120863",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "USAT20903047",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Atlantic Recording Corp."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8783178621240996,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3120863",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "390553885",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "ITR008400531",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1478026621498829,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/390553885",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "438692599",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "FRX282572708",
+          "duration": "PT2M52S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "THE NIGHT DRIVE"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4637950143637367,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/438692599",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "445391643",
+        "attributes": {
+          "title": "Self Control",
+          "version": "Live",
+          "isrc": "ITR008800501",
+          "duration": "PT4M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1988 Sugar s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03488046603208252,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/445391643",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "65484195",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "QZ5C81600007",
+          "duration": "PT4M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2016 Boys Don't Cry"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7647007940977989,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/65484195",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "68528313",
+        "attributes": {
+          "title": "Self Control",
+          "version": "",
+          "isrc": "DKCC50600901",
+          "duration": "PT3M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2006 Border Breakers"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4209178514685677,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/68528313",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "88553833",
+        "attributes": {
+          "title": "Self Control",
+          "isrc": "QZB4J1803643",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "CALL MORE"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3953767295764661,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/88553833",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "121711504",
+          "attributes": {
+            "title": "Self control (Live)",
+            "isrc": "ITWFD1900046",
+            "duration": "PT4M3S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2019 Friends & Partners SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09673389571757067,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/121711504",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "121711484"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "50784113"
+                },
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "122120046",
+          "attributes": {
+            "title": "No Self Control",
+            "isrc": "GBCPB0900655",
+            "duration": "PT3M56S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Peter Gabriel Ltd"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.49994745668585283,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/122120046",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "122120034"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9606"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "154992380",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "TCAEO1952088",
+            "duration": "PT3M31S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Channel 9 Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3723064938336594,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/154992380",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "154992379"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "85337712"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "180919057",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "ITR008400531",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4614420670349712,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/180919057",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "180919056"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "50784113"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "183411450",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "ITR008400531",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13631726139503625,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/183411450",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "183411448"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "50784113"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "183423233",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "ITR008400531",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2737372902627139,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/183423233",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "183423219"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12245"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "188173857",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "ARF412100205",
+            "duration": "PT3M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2021 Music Brokers"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.48735398744110897,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/188173857",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "188173856"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5921108"
+                },
+                {
+                  "type": "artists",
+                  "id": "5921109"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "196378089",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "ITR008400531",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472299545137936,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/196378089",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "196378034"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12245"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "221164705",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "USAT20903047",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2022 Warner Music Group - X5 Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43667052417670116,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/221164705",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "221164679"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "243208026",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "USAT22211456",
+            "duration": "PT4M3S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Atlantic Recording Corporation for the United States and WEA International Inc. for the world outside of the United States."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4418610207555809,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/243208026",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "243208025"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "251878177",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "ITR008400531",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15062749509604592,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/251878177",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "251878162"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12245"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "261399",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "USAT28400011",
+            "duration": "PT4M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Atlantic Recording Corporation for the United States and WEA International Inc. for the world outside of the United States."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5886087048463344,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/261399",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "261387"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "28980625",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "ITR008400531",
+            "duration": "PT4M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Sugar S.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5159929460470272,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/28980625",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "28980624"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "83823010"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3120863",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "USAT20903047",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Atlantic Recording Corp."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8783178621240996,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3120863",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3120861"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "390553885",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "ITR008400531",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1478026621498829,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/390553885",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "390553881"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12245"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "438692599",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "FRX282572708",
+            "duration": "PT2M52S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "THE NIGHT DRIVE"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4637950143637367,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/438692599",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "438692597"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10805443"
+                },
+                {
+                  "type": "artists",
+                  "id": "16749169"
+                },
+                {
+                  "type": "artists",
+                  "id": "3656507"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "445391643",
+          "attributes": {
+            "title": "Self Control",
+            "version": "Live",
+            "isrc": "ITR008800501",
+            "duration": "PT4M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1988 Sugar s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03488046603208252,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/445391643",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "445391634"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12245"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "65484195",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "QZ5C81600007",
+            "duration": "PT4M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2016 Boys Don't Cry"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7647007940977989,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/65484195",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "65484188"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3997333"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "68528313",
+          "attributes": {
+            "title": "Self Control",
+            "version": "",
+            "isrc": "DKCC50600901",
+            "duration": "PT3M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2006 Border Breakers"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4209178514685677,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/68528313",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "68528310"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9986"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "88553833",
+          "attributes": {
+            "title": "Self Control",
+            "isrc": "QZB4J1803643",
+            "duration": "PT3M40S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "CALL MORE"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3953767295764661,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/88553833",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "88553832"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9823235"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "121711484",
+          "attributes": {
+            "title": "Due, la nostra storia (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-11-29",
+            "copyright": {
+              "text": "© 2019 Friends & Partners SpA distributed by Warner Music Italy a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "50784113"
+                },
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "122120034",
+          "attributes": {
+            "title": "Peter Gabriel 3: Melt (Remastered)",
+            "albumType": "ALBUM",
+            "releaseDate": "1980-05-23",
+            "copyright": {
+              "text": "© 2009 Peter Gabriel Ltd"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9606"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "154992379",
+          "attributes": {
+            "title": "Self Control",
+            "albumType": "SINGLE",
+            "releaseDate": "2019-12-20",
+            "copyright": {
+              "text": "(C) 2019 Channel 9 Records"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "85337712"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "180919056",
+          "attributes": {
+            "title": "Self Control",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-01-01",
+            "copyright": {
+              "text": "© 1984 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "50784113"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "183411448",
+          "attributes": {
+            "title": "Anni ottanta- Canzoni Italiane",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-03-20",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "183423219",
+          "attributes": {
+            "title": "HOT PARTY 80 CLASSICS",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-10-23",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "188173856",
+          "attributes": {
+            "title": "Self Control",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-07-02",
+            "copyright": {
+              "text": "(C) 2021 Music Brokers"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5921108"
+                },
+                {
+                  "type": "artists",
+                  "id": "5921109"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "196378034",
+          "attributes": {
+            "title": "Italian Best Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-09-05",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "221164679",
+          "attributes": {
+            "title": "Hits Again",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-04-01",
+            "copyright": {
+              "text": "2022 Warner Music Group - X5 Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "243208025",
+          "attributes": {
+            "title": "Self Control",
+            "albumType": "SINGLE",
+            "releaseDate": "1970-01-01",
+            "copyright": {
+              "text": "© 1995   Atlantic Record Corporation for the United States and WEA International Inc. for the world outside of the United States"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "251878162",
+          "attributes": {
+            "title": "80's Music Grandi Successi",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-04-28",
+            "copyright": {
+              "text": "© 2022 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "261387",
+          "attributes": {
+            "title": "The Best of Branigan",
+            "albumType": "ALBUM",
+            "releaseDate": "1995-01-01",
+            "copyright": {
+              "text": "© 1995   Atlantic Record Corporation for the United States and WEA International Inc. for the world outside of the United States"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "28980624",
+          "attributes": {
+            "title": "Collection: Tutto Hits Anni '80",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-07-16",
+            "copyright": {
+              "text": "© 2013 Warner Music Italia Srl - Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3120861",
+          "attributes": {
+            "title": "Self Control",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-04-01",
+            "copyright": {
+              "text": "© 1984 Atlantic Recording Corp."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14798"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "390553881",
+          "attributes": {
+            "title": "Self Control - 40th Anniversary Tour",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-01-01",
+            "copyright": {
+              "text": "© 2024 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12245"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "438692597",
+          "attributes": {
+            "title": "Self Control",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-06-27",
+            "copyright": {
+              "text": "THE NIGHT DRIVE"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10805443"
+                },
+                {
+                  "type": "artists",
+                  "id": "16749169"
+                },
+                {
+                  "type": "artists",
+                  "id": "3656507"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "445391634",
+          "attributes": {
+            "title": "Live at Royal Albert Hall",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-09-06",
+            "copyright": {
+              "text": "© 2025 Sugar s.r.l., distributed by Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11926"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "65484188",
+          "attributes": {
+            "title": "Blonde",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-08-20",
+            "copyright": {
+              "text": "2016 Boys Don't Cry"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3997333"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "68528310",
+          "attributes": {
+            "title": "From Paris to Berlin",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-10-18",
+            "copyright": {
+              "text": "(C) 2006 Border Breakers"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9986"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "88553832",
+          "attributes": {
+            "title": "Favorites",
+            "albumType": "EP",
+            "releaseDate": "2018-05-06",
+            "copyright": {
+              "text": "CALL MORE"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9823235"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10805443",
+          "attributes": {
+            "name": "Lynnic"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "11926",
+          "attributes": {
+            "name": "Umberto Tozzi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "12245",
+          "attributes": {
+            "name": "Raf"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "14798",
+          "attributes": {
+            "name": "Laura Branigan"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16749169",
+          "attributes": {
+            "name": "ItsArius"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3656507",
+          "attributes": {
+            "name": "Lilly"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3997333",
+          "attributes": {
+            "name": "Frank Ocean"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "50784113",
+          "attributes": {
+            "name": "Raf"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5921108",
+          "attributes": {
+            "name": "Krister"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5921109",
+          "attributes": {
+            "name": "Dalbani"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "83823010",
+          "attributes": {
+            "name": "Raf"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "85337712",
+          "attributes": {
+            "name": "Computer Magic"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9606",
+          "attributes": {
+            "name": "Peter Gabriel"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9823235",
+          "attributes": {
+            "name": "Justice Der"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9986",
+          "attributes": {
+            "name": "Infernal"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "121711504",
+        "attributes": {
+          "title": "Self control (Live)",
+          "isrc": "ITWFD1900046",
+          "duration": "PT4M3S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2019 Friends & Partners SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09673389571757067,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/121711504",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "121711484"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "50784113"
+              },
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "121711484",
+        "attributes": {
+          "title": "Due, la nostra storia (Live)",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-11-29",
+          "copyright": {
+            "text": "© 2019 Friends & Partners SpA distributed by Warner Music Italy a Warner Music Group Company"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "50784113"
+              },
+              {
+                "type": "artists",
+                "id": "11926"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "11926",
+        "attributes": {
+          "name": "Umberto Tozzi"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "50784113",
+        "attributes": {
+          "name": "Raf"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2006 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Kraftwerk",
+    "title": "The Model"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "9hQMRXNIXtVtTZqP5NdKuD9czXu5agoLrgyTi0Bfh8qXy3QNTdL2Qm",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "3131375"
+              },
+              {
+                "type": "tracks",
+                "id": "145240241"
+              },
+              {
+                "type": "tracks",
+                "id": "147049845"
+              },
+              {
+                "type": "tracks",
+                "id": "443336370"
+              },
+              {
+                "type": "tracks",
+                "id": "145210925"
+              },
+              {
+                "type": "tracks",
+                "id": "1358990"
+              },
+              {
+                "type": "tracks",
+                "id": "11210162"
+              },
+              {
+                "type": "tracks",
+                "id": "3131372"
+              },
+              {
+                "type": "tracks",
+                "id": "3131366"
+              },
+              {
+                "type": "tracks",
+                "id": "3131344"
+              },
+              {
+                "type": "tracks",
+                "id": "3131383"
+              },
+              {
+                "type": "tracks",
+                "id": "3131377"
+              },
+              {
+                "type": "tracks",
+                "id": "84543373"
+              },
+              {
+                "type": "tracks",
+                "id": "3131364"
+              },
+              {
+                "type": "tracks",
+                "id": "120872"
+              },
+              {
+                "type": "tracks",
+                "id": "3131405"
+              },
+              {
+                "type": "tracks",
+                "id": "577979"
+              },
+              {
+                "type": "tracks",
+                "id": "147057350"
+              },
+              {
+                "type": "tracks",
+                "id": "73873059"
+              },
+              {
+                "type": "tracks",
+                "id": "3131369"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/9hQMRXNIXtVtTZqP5NdKuD9czXu5agoLrgyTi0Bfh8qXy3QNTdL2Qm/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "11210162",
+        "attributes": {
+          "title": "Das Model (2009 Remaster)",
+          "isrc": "DEC610900217",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 Original (P) 1978 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5535499782368559,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11210162",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "120872",
+        "attributes": {
+          "title": "Das Model (Live)",
+          "isrc": "GBAYE0402494",
+          "duration": "PT3M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.39236845056938474,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/120872",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1358990",
+        "attributes": {
+          "title": "The Model (Live)",
+          "isrc": "GBAYE0402454",
+          "duration": "PT3M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.42705812205815186,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1358990",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145210925",
+        "attributes": {
+          "title": "Das Model",
+          "isrc": "GBAYE1701580",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5864756579938891,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145210925",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145240241",
+        "attributes": {
+          "title": "The Model",
+          "isrc": "GBAYE1701538",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4742438053763996,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145240241",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147049845",
+        "attributes": {
+          "title": "The Model",
+          "isrc": "GBAYE2000034",
+          "duration": "PT3M41S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2688693535110658,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147049845",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147057350",
+        "attributes": {
+          "title": "Das Model",
+          "isrc": "GBAYE2000474",
+          "duration": "PT3M41S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19323029701770966,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147057350",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131344",
+        "attributes": {
+          "title": "Autobahn (2009 Remaster)",
+          "isrc": "GB01A0900374",
+          "duration": "PT22M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6707957877406515,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131344",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131364",
+        "attributes": {
+          "title": "The Hall of Mirrors (2009 Remaster)",
+          "isrc": "USCA20903029",
+          "duration": "PT7M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 Parlophone Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5299052563274544,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131364",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131366",
+        "attributes": {
+          "title": "Trans-Europe Express (2009 Remaster)",
+          "isrc": "USCA20903075",
+          "duration": "PT6M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 Parlophone Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6621801864946947,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131366",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131369",
+        "attributes": {
+          "title": "Franz Schubert (2009 Remaster)",
+          "isrc": "DEC610900212",
+          "duration": "PT4M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 Parlophone Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5046831875344366,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131369",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131372",
+        "attributes": {
+          "title": "The Robots (2009 Remaster)",
+          "isrc": "USCA20903079",
+          "duration": "PT6M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7966901213545667,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131372",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131375",
+        "attributes": {
+          "title": "The Model (2009 Remaster)",
+          "isrc": "USCA20903078",
+          "duration": "PT3M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8189669813670948,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131375",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131377",
+        "attributes": {
+          "title": "The Man Machine (2009 Remaster)",
+          "isrc": "USCA20903077",
+          "duration": "PT5M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6168700428919769,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131377",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131383",
+        "attributes": {
+          "title": "Computer Love (2009 Remaster)",
+          "isrc": "GB01A0900383",
+          "duration": "PT7M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6464368766810129,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131383",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131405",
+        "attributes": {
+          "title": "Aéro Dynamik (2009 Remaster)",
+          "isrc": "GB01A0900398",
+          "duration": "PT5M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6159963171209896,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131405",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "443336370",
+        "attributes": {
+          "title": "The Model",
+          "isrc": "PL44J2520455",
+          "duration": "PT3M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1998 MLP"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0596754207841349,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/443336370",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "577979",
+        "attributes": {
+          "title": "Tom The Model",
+          "isrc": "GBARA0201044",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2002 Go Beat Ltd."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5856195670161908,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/577979",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "73873059",
+        "attributes": {
+          "title": "The Robots",
+          "isrc": "GBAYE1601930",
+          "duration": "PT7M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4025563176079105,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/73873059",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "84543373",
+        "attributes": {
+          "title": "The Model (Kraftwerk Cover)",
+          "isrc": "USCGH1878231",
+          "duration": "PT3M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Colin James Poulter"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16352780782236245,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/84543373",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "11210162",
+          "attributes": {
+            "title": "Das Model (2009 Remaster)",
+            "isrc": "DEC610900217",
+            "duration": "PT3M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 Original (P) 1978 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5535499782368559,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11210162",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11210158"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "120872",
+          "attributes": {
+            "title": "Das Model (Live)",
+            "isrc": "GBAYE0402494",
+            "duration": "PT3M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.39236845056938474,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/120872",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "120855"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1358990",
+          "attributes": {
+            "title": "The Model (Live)",
+            "isrc": "GBAYE0402454",
+            "duration": "PT3M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.42705812205815186,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1358990",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1358973"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145210925",
+          "attributes": {
+            "title": "Das Model",
+            "isrc": "GBAYE1701580",
+            "duration": "PT3M40S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5864756579938891,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145210925",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145210910"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145240241",
+          "attributes": {
+            "title": "The Model",
+            "isrc": "GBAYE1701538",
+            "duration": "PT3M40S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4742438053763996,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145240241",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145240226"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147049845",
+          "attributes": {
+            "title": "The Model",
+            "isrc": "GBAYE2000034",
+            "duration": "PT3M41S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2688693535110658,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147049845",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147049830"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147057350",
+          "attributes": {
+            "title": "Das Model",
+            "isrc": "GBAYE2000474",
+            "duration": "PT3M41S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19323029701770966,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147057350",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147057335"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131344",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "isrc": "GB01A0900374",
+            "duration": "PT22M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6707957877406515,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131344",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131343"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131364",
+          "attributes": {
+            "title": "The Hall of Mirrors (2009 Remaster)",
+            "isrc": "USCA20903029",
+            "duration": "PT7M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 Parlophone Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5299052563274544,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131364",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131362"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131366",
+          "attributes": {
+            "title": "Trans-Europe Express (2009 Remaster)",
+            "isrc": "USCA20903075",
+            "duration": "PT6M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 Parlophone Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6621801864946947,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131366",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131362"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131369",
+          "attributes": {
+            "title": "Franz Schubert (2009 Remaster)",
+            "isrc": "DEC610900212",
+            "duration": "PT4M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 Parlophone Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5046831875344366,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131369",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131362"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131372",
+          "attributes": {
+            "title": "The Robots (2009 Remaster)",
+            "isrc": "USCA20903079",
+            "duration": "PT6M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7966901213545667,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131372",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131371"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131375",
+          "attributes": {
+            "title": "The Model (2009 Remaster)",
+            "isrc": "USCA20903078",
+            "duration": "PT3M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8189669813670948,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131375",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131371"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131377",
+          "attributes": {
+            "title": "The Man Machine (2009 Remaster)",
+            "isrc": "USCA20903077",
+            "duration": "PT5M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6168700428919769,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131377",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131371"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131383",
+          "attributes": {
+            "title": "Computer Love (2009 Remaster)",
+            "isrc": "GB01A0900383",
+            "duration": "PT7M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6464368766810129,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131383",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131378"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131405",
+          "attributes": {
+            "title": "Aéro Dynamik (2009 Remaster)",
+            "isrc": "GB01A0900398",
+            "duration": "PT5M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6159963171209896,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131405",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131398"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "443336370",
+          "attributes": {
+            "title": "The Model",
+            "isrc": "PL44J2520455",
+            "duration": "PT3M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1998 MLP"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0596754207841349,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/443336370",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "443336356"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "577979",
+          "attributes": {
+            "title": "Tom The Model",
+            "isrc": "GBARA0201044",
+            "duration": "PT3M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2002 Go Beat Ltd."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5856195670161908,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/577979",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "577977"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30466"
+                },
+                {
+                  "type": "artists",
+                  "id": "5935593"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "73873059",
+          "attributes": {
+            "title": "The Robots",
+            "isrc": "GBAYE1601930",
+            "duration": "PT7M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4025563176079105,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/73873059",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "73873050"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "84543373",
+          "attributes": {
+            "title": "The Model (Kraftwerk Cover)",
+            "isrc": "USCGH1878231",
+            "duration": "PT3M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2018 Colin James Poulter"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.16352780782236245,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/84543373",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "84543368"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9096726"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "11210158",
+          "attributes": {
+            "title": "Die Mensch-Maschine (2009 Remaster) [German Version]",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "120855",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1358973",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145210910",
+          "attributes": {
+            "title": "3-D Der Katalog (German Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145240226",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147049830",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147057335",
+          "attributes": {
+            "title": "3-D Der Katalog",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131343",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1974-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131362",
+          "attributes": {
+            "title": "Trans-Europe Express (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131371",
+          "attributes": {
+            "title": "The Man-Machine (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131378",
+          "attributes": {
+            "title": "Computer World (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131398",
+          "attributes": {
+            "title": "Tour de France (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-08-19",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "443336356",
+          "attributes": {
+            "title": "Synthesizer Greats, Vol. 2 (REMASTERED 2023)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-01-01",
+            "copyright": {
+              "text": "1998 MLP"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "REMASTERED 2023"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "82910887"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "577977",
+          "attributes": {
+            "title": "Out Of Season",
+            "albumType": "ALBUM",
+            "releaseDate": "2002-10-28",
+            "copyright": {
+              "text": "© 2002 Go Beat Ltd."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30466"
+                },
+                {
+                  "type": "artists",
+                  "id": "5935593"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "73873050",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "84543368",
+          "attributes": {
+            "title": "Time",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-02-09",
+            "copyright": {
+              "text": "2018 Colin James Poulter"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9096726"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "30466",
+          "attributes": {
+            "name": "Beth Gibbons"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5935593",
+          "attributes": {
+            "name": "Rustin Man"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "82910887",
+          "attributes": {
+            "name": "Vangelis"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8903",
+          "attributes": {
+            "name": "Kraftwerk"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9096726",
+          "attributes": {
+            "name": "Colin James Poulter"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "11210162",
+        "attributes": {
+          "title": "Das Model (2009 Remaster)",
+          "isrc": "DEC610900217",
+          "duration": "PT3M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 Original (P) 1978 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5535499782368559,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11210162",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11210158"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "8903"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "11210158",
+        "attributes": {
+          "title": "Die Mensch-Maschine (2009 Remaster) [German Version]",
+          "albumType": "ALBUM",
+          "releaseDate": "1978-01-01",
+          "copyright": {
+            "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "8903"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "8903",
+        "attributes": {
+          "name": "Kraftwerk"
+        }
+      }
+    ]
+  }
+}

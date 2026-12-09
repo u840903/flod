@@ -1,0 +1,2080 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Pink Floyd",
+    "title": "Time"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "24HkRueBIna5BSbvCCwQjzAiJbf4uFgafncsp9y4CS8pyCn2b",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "55391790"
+              },
+              {
+                "type": "tracks",
+                "id": "55391580"
+              },
+              {
+                "type": "tracks",
+                "id": "200992650"
+              },
+              {
+                "type": "tracks",
+                "id": "55016408"
+              },
+              {
+                "type": "tracks",
+                "id": "282500346"
+              },
+              {
+                "type": "tracks",
+                "id": "55082511"
+              },
+              {
+                "type": "tracks",
+                "id": "55391452"
+              },
+              {
+                "type": "tracks",
+                "id": "55015854"
+              },
+              {
+                "type": "tracks",
+                "id": "282500777"
+              },
+              {
+                "type": "tracks",
+                "id": "528916609"
+              },
+              {
+                "type": "tracks",
+                "id": "281623751"
+              },
+              {
+                "type": "tracks",
+                "id": "55391466"
+              },
+              {
+                "type": "tracks",
+                "id": "159966264"
+              },
+              {
+                "type": "tracks",
+                "id": "55391792"
+              },
+              {
+                "type": "tracks",
+                "id": "55391801"
+              },
+              {
+                "type": "tracks",
+                "id": "479084100"
+              },
+              {
+                "type": "tracks",
+                "id": "55391788"
+              },
+              {
+                "type": "tracks",
+                "id": "124791210"
+              },
+              {
+                "type": "tracks",
+                "id": "55391793"
+              },
+              {
+                "type": "tracks",
+                "id": "55391798"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/24HkRueBIna5BSbvCCwQjzAiJbf4uFgafncsp9y4CS8pyCn2b/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "124791210",
+        "attributes": {
+          "title": "Time",
+          "version": "2019 remix [Live]",
+          "isrc": "GBN9X1900024",
+          "duration": "PT5M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Pink Floyd (1987) Ltd., under exclusive license to Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21310544343285645,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/124791210",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "159966264",
+        "attributes": {
+          "title": "Time",
+          "version": "2019 remix [Live]",
+          "isrc": "GBN9X1900024",
+          "duration": "PT5M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Pink Floyd (1987) Ltd., under exclusive license to Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26282408730897766,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/159966264",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "200992650",
+        "attributes": {
+          "title": "Time",
+          "version": "Live",
+          "isrc": "GBN9X1800016",
+          "duration": "PT6M48S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2018 The copyright in this recording is owned by Pink Floyd (1987) Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.45718926309493274,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/200992650",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "281623751",
+        "attributes": {
+          "title": "Time",
+          "version": "edit - 2023 Master",
+          "isrc": "GBN9Y2200057",
+          "duration": "PT3M33S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Parlophone Records Ltd., a Warner Music Group Company / Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.300020848744335,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/281623751",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "282500346",
+        "attributes": {
+          "title": "Time",
+          "version": "2023 Remaster",
+          "isrc": "GBN9Y2200018",
+          "duration": "PT7M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Parlophone Records Ltd., a Warner Music Group Company / Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6197935625147395,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/282500346",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "282500777",
+        "attributes": {
+          "title": "Time",
+          "version": "Live at Wembley 1974 - 2023 Master",
+          "isrc": "GBN9Y2200004",
+          "duration": "PT6M32S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Parlophone Records Ltd., a Warner Music Group Company / Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3274326363289534,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/282500777",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "479084100",
+        "attributes": {
+          "title": "Time",
+          "version": "Live from the Los Angeles Sports Arena, 1975",
+          "isrc": "USSM12503299",
+          "duration": "PT6M31S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3451528057333177,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/479084100",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "528916609",
+        "attributes": {
+          "title": "Time",
+          "isrc": "GBN9Y1100079",
+          "duration": "PT6M58S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2867625168110913,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/528916609",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55015854",
+        "attributes": {
+          "title": "Time",
+          "version": "Live",
+          "isrc": "GBN9X1600009",
+          "duration": "PT5M17S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this compilation is owned by Pink Floyd (1987) Ltd., marketed and distributed by Sony Music Entertainment."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3892539913492472,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55015854",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55016408",
+        "attributes": {
+          "title": "Biding My Time",
+          "isrc": "GBN9Y1600005",
+          "duration": "PT5M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2734391092825724,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55016408",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55082511",
+        "attributes": {
+          "title": "Time",
+          "isrc": "GBN9Y1600017",
+          "duration": "PT6M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23362283463283334,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55082511",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391452",
+        "attributes": {
+          "title": "Another Brick in the Wall, Pt. 2",
+          "isrc": "GBN9Y1100099",
+          "duration": "PT3M59S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8198756223079597,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391452",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391466",
+        "attributes": {
+          "title": "Comfortably Numb",
+          "isrc": "GBN9Y1100113",
+          "duration": "PT6M22S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8956589348541839,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391466",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391580",
+        "attributes": {
+          "title": "Time",
+          "isrc": "GBN9Y1100141",
+          "duration": "PT6M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.37773928133618534,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391580",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391788",
+        "attributes": {
+          "title": "Breathe (In the Air)",
+          "isrc": "GBN9Y1100077",
+          "duration": "PT2M50S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7832895569261042,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391788",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391790",
+        "attributes": {
+          "title": "Time",
+          "isrc": "GBN9Y1100079",
+          "duration": "PT7M3S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.782912091174866,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391790",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391792",
+        "attributes": {
+          "title": "Money",
+          "isrc": "GBN9Y1100081",
+          "duration": "PT6M20S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8593225086333521,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391792",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391793",
+        "attributes": {
+          "title": "Us and Them",
+          "isrc": "GBN9Y1100082",
+          "duration": "PT7M53S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7336072415693039,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391793",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391798",
+        "attributes": {
+          "title": "Shine On You Crazy Diamond (Pts. 1-5)",
+          "isrc": "GBN9Y1100085",
+          "duration": "PT13M33S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7717460850017472,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391798",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "55391801",
+        "attributes": {
+          "title": "Wish You Were Here",
+          "isrc": "GBN9Y1100088",
+          "duration": "PT5M38S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.905461000221496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/55391801",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "124791210",
+          "attributes": {
+            "title": "Time",
+            "version": "2019 remix [Live]",
+            "isrc": "GBN9X1900024",
+            "duration": "PT5M18S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Pink Floyd (1987) Ltd., under exclusive license to Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21310544343285645,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/124791210",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "124791186"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "159966264",
+          "attributes": {
+            "title": "Time",
+            "version": "2019 remix [Live]",
+            "isrc": "GBN9X1900024",
+            "duration": "PT5M18S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2019 Pink Floyd (1987) Ltd., under exclusive license to Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26282408730897766,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/159966264",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "159966251"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "200992650",
+          "attributes": {
+            "title": "Time",
+            "version": "Live",
+            "isrc": "GBN9X1800016",
+            "duration": "PT6M48S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2018 The copyright in this recording is owned by Pink Floyd (1987) Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.45718926309493274,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/200992650",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "200992634"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "281623751",
+          "attributes": {
+            "title": "Time",
+            "version": "edit - 2023 Master",
+            "isrc": "GBN9Y2200057",
+            "duration": "PT3M33S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Parlophone Records Ltd., a Warner Music Group Company / Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.300020848744335,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/281623751",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "281623750"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "282500346",
+          "attributes": {
+            "title": "Time",
+            "version": "2023 Remaster",
+            "isrc": "GBN9Y2200018",
+            "duration": "PT7M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Parlophone Records Ltd., a Warner Music Group Company / Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6197935625147395,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/282500346",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "282500342"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "282500777",
+          "attributes": {
+            "title": "Time",
+            "version": "Live at Wembley 1974 - 2023 Master",
+            "isrc": "GBN9Y2200004",
+            "duration": "PT6M32S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Parlophone Records Ltd., a Warner Music Group Company / Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3274326363289534,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/282500777",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "282500773"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "479084100",
+          "attributes": {
+            "title": "Time",
+            "version": "Live from the Los Angeles Sports Arena, 1975",
+            "isrc": "USSM12503299",
+            "duration": "PT6M31S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3451528057333177,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/479084100",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "479084077"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "528916609",
+          "attributes": {
+            "title": "Time",
+            "isrc": "GBN9Y1100079",
+            "duration": "PT6M58S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2867625168110913,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/528916609",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "528916603"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55015854",
+          "attributes": {
+            "title": "Time",
+            "version": "Live",
+            "isrc": "GBN9X1600009",
+            "duration": "PT5M17S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this compilation is owned by Pink Floyd (1987) Ltd., marketed and distributed by Sony Music Entertainment."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3892539913492472,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55015854",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55015842"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55016408",
+          "attributes": {
+            "title": "Biding My Time",
+            "isrc": "GBN9Y1600005",
+            "duration": "PT5M18S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2734391092825724,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55016408",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55016398"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55082511",
+          "attributes": {
+            "title": "Time",
+            "isrc": "GBN9Y1600017",
+            "duration": "PT6M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23362283463283334,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55082511",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55082496"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391452",
+          "attributes": {
+            "title": "Another Brick in the Wall, Pt. 2",
+            "isrc": "GBN9Y1100099",
+            "duration": "PT3M59S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8198756223079597,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391452",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391447"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391466",
+          "attributes": {
+            "title": "Comfortably Numb",
+            "isrc": "GBN9Y1100113",
+            "duration": "PT6M22S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8956589348541839,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391466",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391447"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391580",
+          "attributes": {
+            "title": "Time",
+            "isrc": "GBN9Y1100141",
+            "duration": "PT6M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.37773928133618534,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391580",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391573"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391788",
+          "attributes": {
+            "title": "Breathe (In the Air)",
+            "isrc": "GBN9Y1100077",
+            "duration": "PT2M50S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7832895569261042,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391788",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391786"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391790",
+          "attributes": {
+            "title": "Time",
+            "isrc": "GBN9Y1100079",
+            "duration": "PT7M3S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.782912091174866,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391790",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391786"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391792",
+          "attributes": {
+            "title": "Money",
+            "isrc": "GBN9Y1100081",
+            "duration": "PT6M20S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8593225086333521,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391792",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391786"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391793",
+          "attributes": {
+            "title": "Us and Them",
+            "isrc": "GBN9Y1100082",
+            "duration": "PT7M53S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7336072415693039,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391793",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391786"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391798",
+          "attributes": {
+            "title": "Shine On You Crazy Diamond (Pts. 1-5)",
+            "isrc": "GBN9Y1100085",
+            "duration": "PT13M33S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7717460850017472,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391798",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391797"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "55391801",
+          "attributes": {
+            "title": "Wish You Were Here",
+            "isrc": "GBN9Y1100088",
+            "duration": "PT5M38S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.905461000221496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/55391801",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "55391797"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "124791186",
+          "attributes": {
+            "title": "The Later Years",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-11-29",
+            "copyright": {
+              "text": "(P) 2019 Pink Floyd (1987) Ltd., under exclusive license to Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "159966251",
+          "attributes": {
+            "title": "Delicate Sound of Thunder (2019 Remix) (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "1988-11-22",
+            "copyright": {
+              "text": "(P) 2020 Pink Floyd (87) Ltd., under exclusive license to Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "200992634",
+          "attributes": {
+            "title": "Pulse (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "1995-06-13",
+            "copyright": {
+              "text": "(P) 1995 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "281623750",
+          "attributes": {
+            "title": "Time (edit - 2023 Master)",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-03-16",
+            "copyright": {
+              "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "edit - 2023 Master"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "282500342",
+          "attributes": {
+            "title": "The Dark Side Of The Moon (50th Anniversary) [2023 Remaster]",
+            "albumType": "ALBUM",
+            "releaseDate": "1973-03-01",
+            "copyright": {
+              "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "282500773",
+          "attributes": {
+            "title": "The Dark Side Of The Moon (Live at Wembley 1974) [2023 Master]",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-03-24",
+            "copyright": {
+              "text": "(P) 2023 Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "479084077",
+          "attributes": {
+            "title": "Wish You Were Here 50",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-12-12",
+            "copyright": {
+              "text": "(P) 2025 Pink Floyd Music Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "528916603",
+          "attributes": {
+            "title": "8-Tracks",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-09-04",
+            "copyright": {
+              "text": "This compilation (P) 2026 Pink Floyd Music Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "55015842",
+          "attributes": {
+            "title": "Delicate Sound of Thunder (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "1988-11-22",
+            "copyright": {
+              "text": "(P) 2016 The copyright in this compilation is owned by Pink Floyd (1987) Ltd., marketed and distributed by Sony Music Entertainment."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "55016398",
+          "attributes": {
+            "title": "Relics",
+            "albumType": "ALBUM",
+            "releaseDate": "1971-05-01",
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "55082496",
+          "attributes": {
+            "title": "Echoes: The Best of Pink Floyd",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-11-06",
+            "copyright": {
+              "text": "(P) 2016 The copyright in this compilation is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "55391447",
+          "attributes": {
+            "title": "The Wall",
+            "albumType": "ALBUM",
+            "releaseDate": "1979-11-30",
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "55391573",
+          "attributes": {
+            "title": "A Foot in the Door: The Best of Pink Floyd",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-11-07",
+            "copyright": {
+              "text": "(P) 2016 The copyright in this compilation is owned by Pink Floyd Music Ltd. / Pink Floyd (1987) Ltd., marketed and distributed by Sony Music Entertainment."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "55391786",
+          "attributes": {
+            "title": "The Dark Side of the Moon",
+            "albumType": "ALBUM",
+            "releaseDate": "1973-03-01",
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "55391797",
+          "attributes": {
+            "title": "Wish You Were Here",
+            "albumType": "ALBUM",
+            "releaseDate": "1975-09-12",
+            "copyright": {
+              "text": "(P) 2016 The copyright in this sound recording is owned by Pink Floyd Music Ltd., marketed and distributed by Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9706"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9706",
+          "attributes": {
+            "name": "Pink Floyd"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "159966264",
+        "attributes": {
+          "title": "Time",
+          "version": "2019 remix [Live]",
+          "isrc": "GBN9X1900024",
+          "duration": "PT5M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Pink Floyd (1987) Ltd., under exclusive license to Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26282408730897766,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/159966264",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "159966251"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "9706"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "124791210",
+        "attributes": {
+          "title": "Time",
+          "version": "2019 remix [Live]",
+          "isrc": "GBN9X1900024",
+          "duration": "PT5M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2019 Pink Floyd (1987) Ltd., under exclusive license to Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21310544343285645,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/124791210",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "124791186"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "9706"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "124791186",
+        "attributes": {
+          "title": "The Later Years",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-11-29",
+          "copyright": {
+            "text": "(P) 2019 Pink Floyd (1987) Ltd., under exclusive license to Sony Music Entertainment"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "9706"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "159966251",
+        "attributes": {
+          "title": "Delicate Sound of Thunder (2019 Remix) (Live)",
+          "albumType": "ALBUM",
+          "releaseDate": "1988-11-22",
+          "copyright": {
+            "text": "(P) 2020 Pink Floyd (87) Ltd., under exclusive license to Sony Music Entertainment"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "version": "Live"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "9706"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "9706",
+        "attributes": {
+          "name": "Pink Floyd"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2144 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Gazebo",
+    "title": "Lunatic"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "1ozAc9OtllimcGxOQKD2BgeODJRROyWsutKrrQPK80q9b",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "500524"
+              },
+              {
+                "type": "tracks",
+                "id": "12976090"
+              },
+              {
+                "type": "tracks",
+                "id": "84654554"
+              },
+              {
+                "type": "tracks",
+                "id": "506912"
+              },
+              {
+                "type": "tracks",
+                "id": "25960591"
+              },
+              {
+                "type": "tracks",
+                "id": "257197061"
+              },
+              {
+                "type": "tracks",
+                "id": "257197062"
+              },
+              {
+                "type": "tracks",
+                "id": "707142"
+              },
+              {
+                "type": "tracks",
+                "id": "332171507"
+              },
+              {
+                "type": "tracks",
+                "id": "102783489"
+              },
+              {
+                "type": "tracks",
+                "id": "12976093"
+              },
+              {
+                "type": "tracks",
+                "id": "73713087"
+              },
+              {
+                "type": "tracks",
+                "id": "12976092"
+              },
+              {
+                "type": "tracks",
+                "id": "290622482"
+              },
+              {
+                "type": "tracks",
+                "id": "169183599"
+              },
+              {
+                "type": "tracks",
+                "id": "12976097"
+              },
+              {
+                "type": "tracks",
+                "id": "456498736"
+              },
+              {
+                "type": "tracks",
+                "id": "9605079"
+              },
+              {
+                "type": "tracks",
+                "id": "216534121"
+              },
+              {
+                "type": "tracks",
+                "id": "2419939"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/1ozAc9OtllimcGxOQKD2BgeODJRROyWsutKrrQPK80q9b/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "102783489",
+        "attributes": {
+          "title": "Gazebo",
+          "isrc": "FR00Y1900010",
+          "duration": "PT6M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Sapiens"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35535104383280247,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/102783489",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12976090",
+        "attributes": {
+          "title": "Lunatic",
+          "isrc": "ITJ569400002",
+          "duration": "PT4M34S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "1994 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26516808552681165,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12976090",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12976092",
+        "attributes": {
+          "title": "God Bless The Moonshade",
+          "isrc": "ITJ569400004",
+          "duration": "PT4M38S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "1994 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2847800867297132,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12976092",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12976093",
+        "attributes": {
+          "title": "Coincidence",
+          "isrc": "ITJ569400005",
+          "duration": "PT4M45S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "1994 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2964712049448074,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12976093",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12976097",
+        "attributes": {
+          "title": "Dancing With The Moonlit Knight",
+          "isrc": "ITJ569400009",
+          "duration": "PT1M47S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "1994 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26533291805933534,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12976097",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "169183599",
+        "attributes": {
+          "title": "Lunatic",
+          "isrc": "QZFYY2114199",
+          "duration": "PT2M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "alterxyourxego"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26480967028576596,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/169183599",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "216534121",
+        "attributes": {
+          "title": "LUNATIC",
+          "isrc": "KRA382200138",
+          "duration": "PT3M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2022 RBW Inc., under license to Kakao Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.29792787843842716,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/216534121",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2419939",
+        "attributes": {
+          "title": "Lunatic",
+          "isrc": "USRE10801406",
+          "duration": "PT3M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Reprise Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2711955117741802,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2419939",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "257197061",
+        "attributes": {
+          "title": "Lunatic (In the Style of Gazebo) [Instrumental Version]",
+          "isrc": "CAM460802652",
+          "duration": "PT3M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Sugar & Lime Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0827120915055275,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/257197061",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "257197062",
+        "attributes": {
+          "title": "Lunatic (In the Style of Gazebo) [Karaoke Version]",
+          "isrc": "CAM460802492",
+          "duration": "PT3M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Sugar & Lime Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04635532945394516,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/257197062",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "25960591",
+        "attributes": {
+          "title": "Lunatic (Live)",
+          "isrc": "ITJ561300004",
+          "duration": "PT4M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1983 Universal"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03449664527278447,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/25960591",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "290622482",
+        "attributes": {
+          "title": "Lunatic Crazy",
+          "isrc": "TCJPV2373138",
+          "duration": "PT3M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2023 MEGAREX"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3397029708633278,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/290622482",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "332171507",
+        "attributes": {
+          "title": "LUNA",
+          "isrc": "USUM72318216",
+          "duration": "PT3M17S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6050559695123149,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/332171507",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "456498736",
+        "attributes": {
+          "title": "Lunatic",
+          "isrc": "QM24S2505291",
+          "duration": "PT2M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2025 Evil Needle, distributed by Stem"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28399087619096797,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/456498736",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "500524",
+        "attributes": {
+          "title": "Lunatic",
+          "isrc": "USBI10000197",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1983 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4380052083755091,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/500524",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "506912",
+        "attributes": {
+          "title": "Lunatic",
+          "isrc": "USBI10000197",
+          "duration": "PT3M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1983 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11940941210338692,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/506912",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "707142",
+        "attributes": {
+          "title": "Lunatic of God's Creation",
+          "isrc": "NLA329880243",
+          "duration": "PT2M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1998 The All Blacks B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4954495565035228,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/707142",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "73713087",
+        "attributes": {
+          "title": "Domenica Lunatica",
+          "isrc": "ITUM71700242",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.387580683423806,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/73713087",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "84654554",
+        "attributes": {
+          "title": "Lunatic",
+          "version": "Classic",
+          "isrc": "ITJ561800010",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2018 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3532315492630005,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/84654554",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "9605079",
+        "attributes": {
+          "title": "Masterpiece",
+          "isrc": "ITJ569700001",
+          "duration": "PT4M18S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2008 Softworks"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3107714077741123,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/9605079",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "102783489",
+          "attributes": {
+            "title": "Gazebo",
+            "isrc": "FR00Y1900010",
+            "duration": "PT6M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Sapiens"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.35535104383280247,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/102783489",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "102783481"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3575803"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12976090",
+          "attributes": {
+            "title": "Lunatic",
+            "isrc": "ITJ569400002",
+            "duration": "PT4M34S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "1994 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26516808552681165,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12976090",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12976088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12976092",
+          "attributes": {
+            "title": "God Bless The Moonshade",
+            "isrc": "ITJ569400004",
+            "duration": "PT4M38S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "1994 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2847800867297132,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12976092",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12976088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12976093",
+          "attributes": {
+            "title": "Coincidence",
+            "isrc": "ITJ569400005",
+            "duration": "PT4M45S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "1994 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2964712049448074,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12976093",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12976088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "12976097",
+          "attributes": {
+            "title": "Dancing With The Moonlit Knight",
+            "isrc": "ITJ569400009",
+            "duration": "PT1M47S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "1994 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26533291805933534,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/12976097",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "12976088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "169183599",
+          "attributes": {
+            "title": "Lunatic",
+            "isrc": "QZFYY2114199",
+            "duration": "PT2M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "alterxyourxego"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26480967028576596,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/169183599",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "169183598"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10179476"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "216534121",
+          "attributes": {
+            "title": "LUNATIC",
+            "isrc": "KRA382200138",
+            "duration": "PT3M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2022 RBW Inc., under license to Kakao Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.29792787843842716,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/216534121",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "216534117"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13676376"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2419939",
+          "attributes": {
+            "title": "Lunatic",
+            "isrc": "USRE10801406",
+            "duration": "PT3M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Reprise Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2711955117741802,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2419939",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2419938"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14059"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "257197061",
+          "attributes": {
+            "title": "Lunatic (In the Style of Gazebo) [Instrumental Version]",
+            "isrc": "CAM460802652",
+            "duration": "PT3M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Sugar & Lime Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0827120915055275,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/257197061",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "257197043"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4882577"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "257197062",
+          "attributes": {
+            "title": "Lunatic (In the Style of Gazebo) [Karaoke Version]",
+            "isrc": "CAM460802492",
+            "duration": "PT3M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Sugar & Lime Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04635532945394516,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/257197062",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "257197043"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4882577"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "25960591",
+          "attributes": {
+            "title": "Lunatic (Live)",
+            "isrc": "ITJ561300004",
+            "duration": "PT4M33S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1983 Universal"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03449664527278447,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/25960591",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "25960587"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "290622482",
+          "attributes": {
+            "title": "Lunatic Crazy",
+            "isrc": "TCJPV2373138",
+            "duration": "PT3M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2023 MEGAREX"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3397029708633278,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/290622482",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "290622481"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5481740"
+                },
+                {
+                  "type": "artists",
+                  "id": "7428993"
+                },
+                {
+                  "type": "artists",
+                  "id": "18953537"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "332171507",
+          "attributes": {
+            "title": "LUNA",
+            "isrc": "USUM72318216",
+            "duration": "PT3M17S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6050559695123149,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/332171507",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "332171501"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4480814"
+                },
+                {
+                  "type": "artists",
+                  "id": "10937040"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "456498736",
+          "attributes": {
+            "title": "Lunatic",
+            "isrc": "QM24S2505291",
+            "duration": "PT2M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2025 Evil Needle, distributed by Stem"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28399087619096797,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/456498736",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "456498732"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4613138"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "500524",
+          "attributes": {
+            "title": "Lunatic",
+            "isrc": "USBI10000197",
+            "duration": "PT3M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1983 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4380052083755091,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/500524",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "500519"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "506912",
+          "attributes": {
+            "title": "Lunatic",
+            "isrc": "USBI10000197",
+            "duration": "PT3M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1983 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11940941210338692,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/506912",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "505376"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "707142",
+          "attributes": {
+            "title": "Lunatic of God's Creation",
+            "isrc": "NLA329880243",
+            "duration": "PT2M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1998 The All Blacks B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4954495565035228,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/707142",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "707141"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "37247"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "73713087",
+          "attributes": {
+            "title": "Domenica Lunatica",
+            "isrc": "ITUM71700242",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.387580683423806,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/73713087",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "73713086"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "84654554",
+          "attributes": {
+            "title": "Lunatic",
+            "version": "Classic",
+            "isrc": "ITJ561800010",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2018 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3532315492630005,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/84654554",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "84654548"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "9605079",
+          "attributes": {
+            "title": "Masterpiece",
+            "isrc": "ITJ569700001",
+            "duration": "PT4M18S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2008 Softworks"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3107714077741123,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/9605079",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "9605062"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "102783481",
+          "attributes": {
+            "title": "Gazebo Remixes",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-02-26",
+            "copyright": {
+              "text": "Freibank Musikverlage Mark Chung E.k. / Receiver"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3575803"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "12976088",
+          "attributes": {
+            "title": "Portrait",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-06-01",
+            "copyright": {
+              "text": "1994 Softworks"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "169183598",
+          "attributes": {
+            "title": "Lunatic",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-03-08",
+            "copyright": {
+              "text": "alterxyourxego"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10179476"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "216534117",
+          "attributes": {
+            "title": "6equence",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-01-01",
+            "copyright": {
+              "text": "2022 RBW Inc., under license to Kakao Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13676376"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2419938",
+          "attributes": {
+            "title": "Cult of Static",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-03-17",
+            "copyright": {
+              "text": "© 2009 Reprise Records for the U.S. and WEA International Inc. for the world outside the U.S."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14059"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "257197043",
+          "attributes": {
+            "title": "Starlite Karaoke Presents Pop Hits, Vol. 19 (1980s)",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-10-26",
+            "copyright": {
+              "text": "Countdown Media GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4882577"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "25960587",
+          "attributes": {
+            "title": "I Like... Live!",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-09-01",
+            "copyright": {
+              "text": "2013 Softworks Snc"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "290622481",
+          "attributes": {
+            "title": "Lunatic Crazy",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-04-28",
+            "copyright": {
+              "text": "2023 MEGAREX"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5481740"
+                },
+                {
+                  "type": "artists",
+                  "id": "7428993"
+                },
+                {
+                  "type": "artists",
+                  "id": "18953537"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "332171501",
+          "attributes": {
+            "title": "FERXXOCALIPSIS",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-12-01",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4480814"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "456498732",
+          "attributes": {
+            "title": "Moonlit",
+            "albumType": "EP",
+            "releaseDate": "2025-10-02",
+            "copyright": {
+              "text": "2025 Evil Needle, distributed by Stem"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4613138"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "500519",
+          "attributes": {
+            "title": "The Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-08-25",
+            "copyright": {
+              "text": "(P) 1998 BMG Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "505376",
+          "attributes": {
+            "title": "Italian Dance",
+            "albumType": "ALBUM",
+            "releaseDate": "2000-09-11",
+            "copyright": {
+              "text": "This Compilation (P) 2000 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "707141",
+          "attributes": {
+            "title": "Deicide (Reissue)",
+            "albumType": "ALBUM",
+            "releaseDate": "1990-06-25",
+            "copyright": {
+              "text": "© 2003 The All Blacks B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "37247"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "73713086",
+          "attributes": {
+            "title": "Liberi Liberi (Remastered 2017)",
+            "albumType": "ALBUM",
+            "releaseDate": "1989-01-01",
+            "copyright": {
+              "text": "© 2017 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Remastered 2017"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2008"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "84654548",
+          "attributes": {
+            "title": "Italo by Numbers Vinyl #1",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-03-16",
+            "copyright": {
+              "text": "(C) 2018 Softworks"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "9605062",
+          "attributes": {
+            "title": "The Syndrone",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-05-12",
+            "copyright": {
+              "text": "2008 Softworks"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1950"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10179476",
+          "attributes": {
+            "name": "Alter."
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10937040",
+          "attributes": {
+            "name": "ATL Jacob"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "13676376",
+          "attributes": {
+            "name": "Moon Byul"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "14059",
+          "attributes": {
+            "name": "Static-X"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "18953537",
+          "attributes": {
+            "name": "Panxi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "1950",
+          "attributes": {
+            "name": "Gazebo"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2008",
+          "attributes": {
+            "name": "Vasco Rossi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3575803",
+          "attributes": {
+            "name": "Fairmont"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "37247",
+          "attributes": {
+            "name": "Deicide"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4480814",
+          "attributes": {
+            "name": "Feid"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4613138",
+          "attributes": {
+            "name": "Evil Needle"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4882577",
+          "attributes": {
+            "name": "Starlite Karaoke"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5481740",
+          "attributes": {
+            "name": "lapix"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7428993",
+          "attributes": {
+            "name": "Zekk"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "102783489",
+        "attributes": {
+          "title": "Gazebo",
+          "isrc": "FR00Y1900010",
+          "duration": "PT6M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Sapiens"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35535104383280247,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/102783489",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "102783481"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3575803"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "250154261",
+        "attributes": {
+          "title": "Gazebo",
+          "isrc": "FR00Y1900010",
+          "duration": "PT6M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Wagram Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472299545137936,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/250154261",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "250154251"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3575803"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "102783481",
+        "attributes": {
+          "title": "Gazebo Remixes",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-02-26",
+          "copyright": {
+            "text": "Freibank Musikverlage Mark Chung E.k. / Receiver"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3575803"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "250154251",
+        "attributes": {
+          "title": "Tsugi Club",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-10-14",
+          "copyright": {
+            "text": "Wagram Music"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3575803",
+        "attributes": {
+          "name": "Fairmont"
+        }
+      }
+    ]
+  }
+}

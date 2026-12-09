@@ -1,0 +1,2370 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Righeira",
+    "title": "Vamos a la playa"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "wcs9tb3jr0nFnLoxQXuzjAs4HKIjVjOXeFJRl9J7fN0XyAsXre576U7QadCKwIeeHZZ",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "4281505"
+              },
+              {
+                "type": "tracks",
+                "id": "65140537"
+              },
+              {
+                "type": "tracks",
+                "id": "21692120"
+              },
+              {
+                "type": "tracks",
+                "id": "86534853"
+              },
+              {
+                "type": "tracks",
+                "id": "71255038"
+              },
+              {
+                "type": "tracks",
+                "id": "305166577"
+              },
+              {
+                "type": "tracks",
+                "id": "17692385"
+              },
+              {
+                "type": "tracks",
+                "id": "118305912"
+              },
+              {
+                "type": "tracks",
+                "id": "70095955"
+              },
+              {
+                "type": "tracks",
+                "id": "78542320"
+              },
+              {
+                "type": "tracks",
+                "id": "73352451"
+              },
+              {
+                "type": "tracks",
+                "id": "74569662"
+              },
+              {
+                "type": "tracks",
+                "id": "74530356"
+              },
+              {
+                "type": "tracks",
+                "id": "405563291"
+              },
+              {
+                "type": "tracks",
+                "id": "129753964"
+              },
+              {
+                "type": "tracks",
+                "id": "456503632"
+              },
+              {
+                "type": "tracks",
+                "id": "74530392"
+              },
+              {
+                "type": "tracks",
+                "id": "74530358"
+              },
+              {
+                "type": "tracks",
+                "id": "74530357"
+              },
+              {
+                "type": "tracks",
+                "id": "61539482"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/wcs9tb3jr0nFnLoxQXuzjAs4HKIjVjOXeFJRl9J7fN0XyAsXre576U7QadCKwIeeHZZ/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "118305912",
+        "attributes": {
+          "title": "Vamos A La Playa",
+          "version": "Los Amigos Invisibles - Cuyagua's Mix",
+          "isrc": "ITJ040100373",
+          "duration": "PT7M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20096305012702942,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/118305912",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "129753964",
+        "attributes": {
+          "title": "Vamos A La Playa",
+          "isrc": "MXF368528365",
+          "duration": "PT3M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Musart-Balboa, a division of Concord Music Group, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15145689116895003,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/129753964",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "17692385",
+        "attributes": {
+          "title": "Vamos a La Playa",
+          "version": "",
+          "isrc": "NLLD91000007",
+          "duration": "PT3M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 MME / The Dance Division"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.622544472309201,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/17692385",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "21692120",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "isrc": "ITD560200934",
+          "duration": "PT3M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Pull Music Publishing Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36722928439422875,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/21692120",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "305166577",
+        "attributes": {
+          "title": "Ritmo De La Noche (Vamos A La Playa)",
+          "isrc": "NL4VT2100298",
+          "duration": "PT2M52S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2023 Rave Culture Music B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5375289882878201,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/305166577",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "405563291",
+        "attributes": {
+          "title": "Vamos A La Playa",
+          "isrc": "DGA0S2477628",
+          "duration": "PT1M20S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Pampa Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.32587967230279147,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/405563291",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4281505",
+        "attributes": {
+          "title": "Vamos a la playa",
+          "isrc": "ITA610201237",
+          "duration": "PT3M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2002 DV More"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5932770236005925,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4281505",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "456503632",
+        "attributes": {
+          "title": "Vamos A La Playa",
+          "isrc": "QMDA72582556",
+          "duration": "PT2M7S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 Double P Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27137739755690893,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/456503632",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "61539482",
+        "attributes": {
+          "title": "Vamos A La Playa",
+          "version": "1981 Original Demo Version",
+          "isrc": "ITBK71100448",
+          "duration": "PT4M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2016 OPILEC MUSIC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15141208851959362,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/61539482",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "65140537",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "isrc": "IT0728300001",
+          "duration": "PT3M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1983 La Bionda Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5046964907821266,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/65140537",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "70095955",
+        "attributes": {
+          "title": "Vamos a La Playa",
+          "version": "Montefiori Cocktail RMX",
+          "isrc": "ITJ040100374",
+          "duration": "PT4M9S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Dance Essentials"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19863703276800157,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/70095955",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "71255038",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Radio Edit",
+          "isrc": "NLVQ81300101",
+          "duration": "PT2M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2013 Loonalicious"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7593636568709525,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/71255038",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "73352451",
+        "attributes": {
+          "title": "Vamos A La Playa",
+          "isrc": "DETB31757014",
+          "duration": "PT6M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2017 NBMV Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3677463370141396,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/73352451",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "74530356",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Ottomix Version",
+          "isrc": "ITJ040100369",
+          "duration": "PT5M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17683465778827667,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/74530356",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "74530357",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "DJ Gius Remix",
+          "isrc": "ITJ040100370",
+          "duration": "PT6M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14455343782901764,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/74530357",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "74530358",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Le Hammond Inferno - Popskee Remix",
+          "isrc": "ITJ040100371",
+          "duration": "PT6M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15205757319927216,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/74530358",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "74530392",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Fluorescente Mix",
+          "isrc": "ITJ040100375",
+          "duration": "PT5M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08526449053348889,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/74530392",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "74569662",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Factory Team Happy Mix",
+          "isrc": "ITJ040100372",
+          "duration": "PT5M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18091490864753723,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/74569662",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "78542320",
+        "attributes": {
+          "title": "Vamos a La Playa",
+          "version": "Dance Movement Remix",
+          "isrc": "ITJ040100368",
+          "duration": "PT4M34S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23187607081900108,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/78542320",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "86534853",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Maxi Version",
+          "isrc": "IT0728300018",
+          "duration": "PT5M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1983 La Bionda Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3456416196650326,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/86534853",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "118305912",
+          "attributes": {
+            "title": "Vamos A La Playa",
+            "version": "Los Amigos Invisibles - Cuyagua's Mix",
+            "isrc": "ITJ040100373",
+            "duration": "PT7M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.20096305012702942,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/118305912",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "118305889"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "129753964",
+          "attributes": {
+            "title": "Vamos A La Playa",
+            "isrc": "MXF368528365",
+            "duration": "PT3M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 Musart-Balboa, a division of Concord Music Group, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15145689116895003,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/129753964",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "129753955"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "18068452"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "17692385",
+          "attributes": {
+            "title": "Vamos a La Playa",
+            "version": "",
+            "isrc": "NLLD91000007",
+            "duration": "PT3M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 MME / The Dance Division"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.622544472309201,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/17692385",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "17692384"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3555384"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "21692120",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "isrc": "ITD560200934",
+            "duration": "PT3M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Pull Music Publishing Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.36722928439422875,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/21692120",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "21692106"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "305166577",
+          "attributes": {
+            "title": "Ritmo De La Noche (Vamos A La Playa)",
+            "isrc": "NL4VT2100298",
+            "duration": "PT2M52S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2023 Rave Culture Music B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5375289882878201,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/305166577",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "305166576"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569382"
+                },
+                {
+                  "type": "artists",
+                  "id": "15774814"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "405563291",
+          "attributes": {
+            "title": "Vamos A La Playa",
+            "isrc": "DGA0S2477628",
+            "duration": "PT1M20S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Pampa Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.32587967230279147,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/405563291",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "405563279"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3575177"
+                },
+                {
+                  "type": "artists",
+                  "id": "3575870"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4281505",
+          "attributes": {
+            "title": "Vamos a la playa",
+            "isrc": "ITA610201237",
+            "duration": "PT3M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2002 DV More"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5932770236005925,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4281505",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4281504"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "456503632",
+          "attributes": {
+            "title": "Vamos A La Playa",
+            "isrc": "QMDA72582556",
+            "duration": "PT2M7S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 Double P Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27137739755690893,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/456503632",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "456503629"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4679536"
+                },
+                {
+                  "type": "artists",
+                  "id": "5678914"
+                },
+                {
+                  "type": "artists",
+                  "id": "3555384"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "61539482",
+          "attributes": {
+            "title": "Vamos A La Playa",
+            "version": "1981 Original Demo Version",
+            "isrc": "ITBK71100448",
+            "duration": "PT4M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2016 OPILEC MUSIC"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15141208851959362,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/61539482",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "61539481"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7890596"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "65140537",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "isrc": "IT0728300001",
+            "duration": "PT3M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1983 La Bionda Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5046964907821266,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/65140537",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "65140533"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "70095955",
+          "attributes": {
+            "title": "Vamos a La Playa",
+            "version": "Montefiori Cocktail RMX",
+            "isrc": "ITJ040100374",
+            "duration": "PT4M9S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Dance Essentials"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19863703276800157,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/70095955",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "70095933"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "71255038",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "version": "Radio Edit",
+            "isrc": "NLVQ81300101",
+            "duration": "PT2M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2013 Loonalicious"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7593636568709525,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/71255038",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "71255037"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3555384"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "73352451",
+          "attributes": {
+            "title": "Vamos A La Playa",
+            "isrc": "DETB31757014",
+            "duration": "PT6M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2017 NBMV Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3677463370141396,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/73352451",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "73352447"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4046278"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "74530356",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "version": "Ottomix Version",
+            "isrc": "ITJ040100369",
+            "duration": "PT5M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17683465778827667,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/74530356",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "74530354"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "74530357",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "version": "DJ Gius Remix",
+            "isrc": "ITJ040100370",
+            "duration": "PT6M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14455343782901764,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/74530357",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "74530354"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "74530358",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "version": "Le Hammond Inferno - Popskee Remix",
+            "isrc": "ITJ040100371",
+            "duration": "PT6M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15205757319927216,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/74530358",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "74530354"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "74530392",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "version": "Fluorescente Mix",
+            "isrc": "ITJ040100375",
+            "duration": "PT5M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08526449053348889,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/74530392",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "74530388"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "74569662",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "version": "Factory Team Happy Mix",
+            "isrc": "ITJ040100372",
+            "duration": "PT5M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.18091490864753723,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/74569662",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "74569654"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "78542320",
+          "attributes": {
+            "title": "Vamos a La Playa",
+            "version": "Dance Movement Remix",
+            "isrc": "ITJ040100368",
+            "duration": "PT4M34S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23187607081900108,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/78542320",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "78542307"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "86534853",
+          "attributes": {
+            "title": "Vamos a la Playa",
+            "version": "Maxi Version",
+            "isrc": "IT0728300018",
+            "duration": "PT5M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1983 La Bionda Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3456416196650326,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/86534853",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "86534846"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "118305889",
+          "attributes": {
+            "title": "La Boutique De La Musique - Ocean Drive Miami",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-01-01",
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "129753955",
+          "attributes": {
+            "title": "Palo Bonito",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-06-21",
+            "copyright": {
+              "text": "© 2007 Musart-Balboa, a division of Concord Music Group, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "18068452"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "17692384",
+          "attributes": {
+            "title": "Chapter Latino, Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-10-19",
+            "copyright": {
+              "text": "(C) 2012 MME / The Dance Division"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "21692106",
+          "attributes": {
+            "title": "Disco Dance Anni '80, Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-08-03",
+            "copyright": {
+              "text": "Pull Music Publishing Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "305166576",
+          "attributes": {
+            "title": "Ritmo De La Noche (Vamos A La Playa)",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-07-28",
+            "copyright": {
+              "text": "2023 Rave Culture Music B.V."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569382"
+                },
+                {
+                  "type": "artists",
+                  "id": "15774814"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "405563279",
+          "attributes": {
+            "title": "Music Can Hear Us",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-04-04",
+            "copyright": {
+              "text": "Pampa Records"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3575177"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4281504",
+          "attributes": {
+            "title": "The Best Righeira",
+            "albumType": "ALBUM",
+            "releaseDate": "2002-03-24",
+            "copyright": {
+              "text": "2002 DV More"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "456503629",
+          "attributes": {
+            "title": "Vamos A La Playa",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-08-28",
+            "copyright": {
+              "text": "(C) 2025 Double P Records"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4679536"
+                },
+                {
+                  "type": "artists",
+                  "id": "5678914"
+                },
+                {
+                  "type": "artists",
+                  "id": "3555384"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "61539481",
+          "attributes": {
+            "title": "Vamos a La Playa - 35th Anniversary",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-07-25",
+            "copyright": {
+              "text": "(C) 2016 OPILEC MUSIC"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7890596"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "65140533",
+          "attributes": {
+            "title": "La Bionda Anthology, Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-09-19",
+            "copyright": {
+              "text": "La Bionda Music snc"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "70095933",
+          "attributes": {
+            "title": "Top 40 Best Remixes of Ever",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-02-03",
+            "copyright": {
+              "text": "Dance Essentials"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "71255037",
+          "attributes": {
+            "title": "Vamos a la Playa (Pt. 2)",
+            "albumType": "EP",
+            "releaseDate": "2011-04-07",
+            "copyright": {
+              "text": "2017 Loonalicious"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Pt. 2"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3555384"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "73352447",
+          "attributes": {
+            "title": "Faster Than Light",
+            "albumType": "EP",
+            "releaseDate": "2017-06-02",
+            "copyright": {
+              "text": "Quartet Series"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4046278"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "74530354",
+          "attributes": {
+            "title": "Vamos a la Playa 2001 (Techno & Dance)",
+            "albumType": "EP",
+            "releaseDate": "2017-05-30",
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Techno & Dance"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "74530388",
+          "attributes": {
+            "title": "Vamos a la Playa 2001 (House & Alternative)",
+            "albumType": "EP",
+            "releaseDate": "2017-05-30",
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "House & Alternative"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "74569654",
+          "attributes": {
+            "title": "Righeira 2002",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-30",
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "78542307",
+          "attributes": {
+            "title": "Dance Revival - Hits from 70S 80S & 90S",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-09-15",
+            "copyright": {
+              "text": "The Saifam Group Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "86534846",
+          "attributes": {
+            "title": "Righeira The 80's Hit Songs",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-03-23",
+            "copyright": {
+              "text": "La Bionda Music snc"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3569107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "15774814",
+          "attributes": {
+            "name": "AXMO"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "18068452",
+          "attributes": {
+            "name": "Los João"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3555384",
+          "attributes": {
+            "name": "Loona"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3569107",
+          "attributes": {
+            "name": "Righeira"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3569382",
+          "attributes": {
+            "name": "W&W"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3575177",
+          "attributes": {
+            "name": "DJ Koze"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3575870",
+          "attributes": {
+            "name": "Soap&Skin"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4046278",
+          "attributes": {
+            "name": "TELL"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4679536",
+          "attributes": {
+            "name": "Deorro"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5678914",
+          "attributes": {
+            "name": "SAMMY & LESEN"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7890596",
+          "attributes": {
+            "name": "Johnson Righeira"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "118305912",
+        "attributes": {
+          "title": "Vamos A La Playa",
+          "version": "Los Amigos Invisibles - Cuyagua's Mix",
+          "isrc": "ITJ040100373",
+          "duration": "PT7M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20096305012702942,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/118305912",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "118305889"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3569107"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "74569629",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Los Amigos Invisibles Cuyagua'S Mix",
+          "isrc": "ITJ040100373",
+          "duration": "PT7M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19446694397721975,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/74569629",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "74569623"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3569107"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "74530390",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Los Amigos Invisibles - Cuyagua's Mix",
+          "isrc": "ITJ040100373",
+          "duration": "PT7M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12789671123027802,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/74530390",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "74530388"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3569107"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "56920315",
+        "attributes": {
+          "title": "Vamos a la Playa",
+          "version": "Los Amigos Invisibles - Cuyagua's Mix",
+          "isrc": "ITJ040100373",
+          "duration": "PT7M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06763157248497009,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/56920315",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "56920297"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3569107"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "118305889",
+        "attributes": {
+          "title": "La Boutique De La Musique - Ocean Drive Miami",
+          "albumType": "ALBUM",
+          "releaseDate": "2016-01-01",
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "56920297",
+        "attributes": {
+          "title": "Milano Marittima Aperitivissimo",
+          "albumType": "ALBUM",
+          "releaseDate": "2012-06-25",
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "74530388",
+        "attributes": {
+          "title": "Vamos a la Playa 2001 (House & Alternative)",
+          "albumType": "EP",
+          "releaseDate": "2017-05-30",
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "House & Alternative"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3569107"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "74569623",
+        "attributes": {
+          "title": "Vamos a la Playa 2001",
+          "albumType": "ALBUM",
+          "releaseDate": "2017-05-30",
+          "copyright": {
+            "text": "The Saifam Group Srl"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3569107"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3569107",
+        "attributes": {
+          "name": "Righeira"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1990 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Kraftwerk",
+    "title": "The Robots"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "e3IqfhoCZxDh480NaDaQK6Jl07zb5UluHhRifgmCA8WyFy8wV9E9hdT",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "3131372"
+              },
+              {
+                "type": "tracks",
+                "id": "73873059"
+              },
+              {
+                "type": "tracks",
+                "id": "3131387"
+              },
+              {
+                "type": "tracks",
+                "id": "145240243"
+              },
+              {
+                "type": "tracks",
+                "id": "72813506"
+              },
+              {
+                "type": "tracks",
+                "id": "1358991"
+              },
+              {
+                "type": "tracks",
+                "id": "147049847"
+              },
+              {
+                "type": "tracks",
+                "id": "120875"
+              },
+              {
+                "type": "tracks",
+                "id": "3131375"
+              },
+              {
+                "type": "tracks",
+                "id": "11210159"
+              },
+              {
+                "type": "tracks",
+                "id": "145210927"
+              },
+              {
+                "type": "tracks",
+                "id": "3131377"
+              },
+              {
+                "type": "tracks",
+                "id": "325152"
+              },
+              {
+                "type": "tracks",
+                "id": "3131364"
+              },
+              {
+                "type": "tracks",
+                "id": "3131344"
+              },
+              {
+                "type": "tracks",
+                "id": "3131383"
+              },
+              {
+                "type": "tracks",
+                "id": "3773757"
+              },
+              {
+                "type": "tracks",
+                "id": "1358990"
+              },
+              {
+                "type": "tracks",
+                "id": "1358974"
+              },
+              {
+                "type": "tracks",
+                "id": "11209446"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/e3IqfhoCZxDh480NaDaQK6Jl07zb5UluHhRifgmCA8WyFy8wV9E9hdT/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "11209446",
+        "attributes": {
+          "title": "Die Roboter (2009 Remaster)",
+          "isrc": "DEC610900234",
+          "duration": "PT8M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1991 Original (P) 1991 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33680686472125065,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11209446",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11210159",
+        "attributes": {
+          "title": "Die Roboter (2009 Remaster)",
+          "isrc": "DEC610900214",
+          "duration": "PT6M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 Original (P) 1978 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.48947585173318753,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11210159",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "120875",
+        "attributes": {
+          "title": "The Robots (Live)",
+          "isrc": "GBAYE0402464",
+          "duration": "PT7M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10373000862273465,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/120875",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1358974",
+        "attributes": {
+          "title": "The Man Machine (Live)",
+          "isrc": "GBAYE0402446",
+          "duration": "PT7M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5696918160804398,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1358974",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1358990",
+        "attributes": {
+          "title": "The Model (Live)",
+          "isrc": "GBAYE0402454",
+          "duration": "PT3M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.42705812205815186,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1358990",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1358991",
+        "attributes": {
+          "title": "The Robots (Live)",
+          "isrc": "GBAYE0402464",
+          "duration": "PT7M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43983617271980174,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1358991",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145210927",
+        "attributes": {
+          "title": "Die Roboter",
+          "isrc": "GBAYE1701582",
+          "duration": "PT7M43S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34050355097094265,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145210927",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145240243",
+        "attributes": {
+          "title": "The Robots",
+          "isrc": "GBAYE1701540",
+          "duration": "PT7M43S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4053229952651915,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145240243",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147049847",
+        "attributes": {
+          "title": "The Robots",
+          "isrc": "GBAYE2000009",
+          "duration": "PT7M45S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2633448491893007,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147049847",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131344",
+        "attributes": {
+          "title": "Autobahn (2009 Remaster)",
+          "isrc": "GB01A0900374",
+          "duration": "PT22M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6707957877406515,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131344",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131364",
+        "attributes": {
+          "title": "The Hall of Mirrors (2009 Remaster)",
+          "isrc": "USCA20903029",
+          "duration": "PT7M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977, 2009 Parlophone Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5299052563274544,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131364",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131372",
+        "attributes": {
+          "title": "The Robots (2009 Remaster)",
+          "isrc": "USCA20903079",
+          "duration": "PT6M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7966901213545667,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131372",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131375",
+        "attributes": {
+          "title": "The Model (2009 Remaster)",
+          "isrc": "USCA20903078",
+          "duration": "PT3M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8189669813670948,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131375",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131377",
+        "attributes": {
+          "title": "The Man Machine (2009 Remaster)",
+          "isrc": "USCA20903077",
+          "duration": "PT5M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6168700428919769,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131377",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131383",
+        "attributes": {
+          "title": "Computer Love (2009 Remaster)",
+          "isrc": "GB01A0900383",
+          "duration": "PT7M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6464368766810129,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131383",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3131387",
+        "attributes": {
+          "title": "The Robots (2009 Remaster)",
+          "isrc": "GB01A0900404",
+          "duration": "PT8M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5432117736239507,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3131387",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "325152",
+        "attributes": {
+          "title": "Yoshimi Battles the Pink Robots, Pt. 1",
+          "isrc": "USWB10200887",
+          "duration": "PT4M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2002 Warner Records Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6465804223223133,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/325152",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3773757",
+        "attributes": {
+          "title": "We Are The Robots (As Made Famous by Kraftwerk)",
+          "isrc": "USA371058232",
+          "duration": "PT9M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2010 Hypnotic Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0796384880842189,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3773757",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "72813506",
+        "attributes": {
+          "title": "The Robots",
+          "isrc": "GBAYE1601930",
+          "duration": "PT7M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36628450166122656,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/72813506",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "73873059",
+        "attributes": {
+          "title": "The Robots",
+          "isrc": "GBAYE1601930",
+          "duration": "PT7M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4025563176079105,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/73873059",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "11209446",
+          "attributes": {
+            "title": "Die Roboter (2009 Remaster)",
+            "isrc": "DEC610900234",
+            "duration": "PT8M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1991 Original (P) 1991 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.33680686472125065,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11209446",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11209445"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "11210159",
+          "attributes": {
+            "title": "Die Roboter (2009 Remaster)",
+            "isrc": "DEC610900214",
+            "duration": "PT6M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 Original (P) 1978 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.48947585173318753,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11210159",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11210158"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "120875",
+          "attributes": {
+            "title": "The Robots (Live)",
+            "isrc": "GBAYE0402464",
+            "duration": "PT7M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "under exclusive licence to Parlophone Records Limited, ℗ 2005 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10373000862273465,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/120875",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "120855"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1358974",
+          "attributes": {
+            "title": "The Man Machine (Live)",
+            "isrc": "GBAYE0402446",
+            "duration": "PT7M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5696918160804398,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1358974",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1358973"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1358990",
+          "attributes": {
+            "title": "The Model (Live)",
+            "isrc": "GBAYE0402454",
+            "duration": "PT3M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.42705812205815186,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1358990",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1358973"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1358991",
+          "attributes": {
+            "title": "The Robots (Live)",
+            "isrc": "GBAYE0402464",
+            "duration": "PT7M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2005 Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43983617271980174,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1358991",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1358973"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145210927",
+          "attributes": {
+            "title": "Die Roboter",
+            "isrc": "GBAYE1701582",
+            "duration": "PT7M43S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34050355097094265,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145210927",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145210910"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "145240243",
+          "attributes": {
+            "title": "The Robots",
+            "isrc": "GBAYE1701540",
+            "duration": "PT7M43S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4053229952651915,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/145240243",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "145240226"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147049847",
+          "attributes": {
+            "title": "The Robots",
+            "isrc": "GBAYE2000009",
+            "duration": "PT7M45S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2633448491893007,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147049847",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147049830"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131344",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "isrc": "GB01A0900374",
+            "duration": "PT22M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6707957877406515,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131344",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131343"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131364",
+          "attributes": {
+            "title": "The Hall of Mirrors (2009 Remaster)",
+            "isrc": "USCA20903029",
+            "duration": "PT7M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977, 2009 Parlophone Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5299052563274544,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131364",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131362"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131372",
+          "attributes": {
+            "title": "The Robots (2009 Remaster)",
+            "isrc": "USCA20903079",
+            "duration": "PT6M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7966901213545667,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131372",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131371"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131375",
+          "attributes": {
+            "title": "The Model (2009 Remaster)",
+            "isrc": "USCA20903078",
+            "duration": "PT3M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8189669813670948,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131375",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131371"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131377",
+          "attributes": {
+            "title": "The Man Machine (2009 Remaster)",
+            "isrc": "USCA20903077",
+            "duration": "PT5M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978, 2009 Capitol Records, LLC. All rights reserved."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6168700428919769,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131377",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131371"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131383",
+          "attributes": {
+            "title": "Computer Love (2009 Remaster)",
+            "isrc": "GB01A0900383",
+            "duration": "PT7M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Under exclusive licence to Parlophone Records Limited, ℗ 2009 Golden Cloud Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6464368766810129,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131383",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131378"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3131387",
+          "attributes": {
+            "title": "The Robots (2009 Remaster)",
+            "isrc": "GB01A0900404",
+            "duration": "PT8M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2009 Ralf Hütter/Kraftwerk under exclusive licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5432117736239507,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3131387",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3131386"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "325152",
+          "attributes": {
+            "title": "Yoshimi Battles the Pink Robots, Pt. 1",
+            "isrc": "USWB10200887",
+            "duration": "PT4M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2002 Warner Records Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6465804223223133,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/325152",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "325149"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13857"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3773757",
+          "attributes": {
+            "title": "We Are The Robots (As Made Famous by Kraftwerk)",
+            "isrc": "USA371058232",
+            "duration": "PT9M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2010 Hypnotic Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0796384880842189,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3773757",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3773749"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6983062"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "72813506",
+          "attributes": {
+            "title": "The Robots",
+            "isrc": "GBAYE1601930",
+            "duration": "PT7M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.36628450166122656,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/72813506",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "72813505"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "73873059",
+          "attributes": {
+            "title": "The Robots",
+            "isrc": "GBAYE1601930",
+            "duration": "PT7M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4025563176079105,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/73873059",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "73873050"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "11209445",
+          "attributes": {
+            "title": "The Mix (2009 Remaster) [German Version]",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-11",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "11210158",
+          "attributes": {
+            "title": "Die Mensch-Maschine (2009 Remaster) [German Version]",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "120855",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1358973",
+          "attributes": {
+            "title": "Minimum - Maximum",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-06-07",
+            "copyright": {
+              "text": "© 2005 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145210910",
+          "attributes": {
+            "title": "3-D Der Katalog (German Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "145240226",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147049830",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "2020 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131343",
+          "attributes": {
+            "title": "Autobahn (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1974-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131362",
+          "attributes": {
+            "title": "Trans-Europe Express (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131371",
+          "attributes": {
+            "title": "The Man-Machine (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131378",
+          "attributes": {
+            "title": "Computer World (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3131386",
+          "attributes": {
+            "title": "The Mix (2009 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1991-06-11",
+            "copyright": {
+              "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "325149",
+          "attributes": {
+            "title": "Yoshimi Battles the Pink Robots",
+            "albumType": "ALBUM",
+            "releaseDate": "2002-07-16",
+            "copyright": {
+              "text": "© 2002 Warner Records Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13857"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3773749",
+          "attributes": {
+            "title": "Break Dance Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-04-01",
+            "copyright": {
+              "text": "2010 Hypnotic Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "72813505",
+          "attributes": {
+            "title": "The Robots (3-D)",
+            "albumType": "SINGLE",
+            "releaseDate": "2017-04-20",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "73873050",
+          "attributes": {
+            "title": "3-D The Catalogue",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-05-26",
+            "copyright": {
+              "text": "© 2017 Ralf Hütter and Kraftwerk under exclusive license to Parlophone Records Limited, a Warner Music Group company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8903"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "13857",
+          "attributes": {
+            "name": "The Flaming Lips"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6983062",
+          "attributes": {
+            "name": "Robot Mass"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8903",
+          "attributes": {
+            "name": "Kraftwerk"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "11209446",
+        "attributes": {
+          "title": "Die Roboter (2009 Remaster)",
+          "isrc": "DEC610900234",
+          "duration": "PT8M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1991 Original (P) 1991 Digital Remaster (P) 2009 The copyright in this sound recording is owned by Kling Klang Produkt under exclusive licence to Capitol Music, a division of EMI Music Germany GmbH & Co. KG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33680686472125065,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11209446",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11209445"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "8903"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "11209445",
+        "attributes": {
+          "title": "The Mix (2009 Remaster) [German Version]",
+          "albumType": "ALBUM",
+          "releaseDate": "1991-06-11",
+          "copyright": {
+            "text": "© 2009 Ralf Hütter/Kraftwerk under licence to Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "8903"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "8903",
+        "attributes": {
+          "name": "Kraftwerk"
+        }
+      }
+    ]
+  }
+}

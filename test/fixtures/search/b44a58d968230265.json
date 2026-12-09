@@ -1,0 +1,1902 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Jean-Michel Jarre",
+    "title": "Oxygène (Part II)"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "1mcuJT5mlILLc4wDOZbSsrQPPMIR1M9ceVMLeSgL8pFstGY1t0XoGWtuPB1MMDYZ7MSFDC3AEFZhJNvSeUnm2aHh",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "492301673"
+              },
+              {
+                "type": "tracks",
+                "id": "491550818"
+              },
+              {
+                "type": "tracks",
+                "id": "492301664"
+              },
+              {
+                "type": "tracks",
+                "id": "24667635"
+              },
+              {
+                "type": "tracks",
+                "id": "491550817"
+              },
+              {
+                "type": "tracks",
+                "id": "574105294"
+              },
+              {
+                "type": "tracks",
+                "id": "574105228"
+              },
+              {
+                "type": "tracks",
+                "id": "492301675"
+              },
+              {
+                "type": "tracks",
+                "id": "492301667"
+              },
+              {
+                "type": "tracks",
+                "id": "492301669"
+              },
+              {
+                "type": "tracks",
+                "id": "491550819"
+              },
+              {
+                "type": "tracks",
+                "id": "492301677"
+              },
+              {
+                "type": "tracks",
+                "id": "491550821"
+              },
+              {
+                "type": "tracks",
+                "id": "491241804"
+              },
+              {
+                "type": "tracks",
+                "id": "491550816"
+              },
+              {
+                "type": "tracks",
+                "id": "559418696"
+              },
+              {
+                "type": "tracks",
+                "id": "491550820"
+              },
+              {
+                "type": "tracks",
+                "id": "565131905"
+              },
+              {
+                "type": "tracks",
+                "id": "492335038"
+              },
+              {
+                "type": "tracks",
+                "id": "205507120"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/1mcuJT5mlILLc4wDOZbSsrQPPMIR1M9ceVMLeSgL8pFstGY1t0XoGWtuPB1MMDYZ7MSFDC3AEFZhJNvSeUnm2aHh/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "205507120",
+        "attributes": {
+          "title": "Equinoxe part 4",
+          "isrc": "PLJ011302913",
+          "duration": "PT6M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Nevada Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19178585602633041,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/205507120",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "24667635",
+        "attributes": {
+          "title": "Oxygène (Part IV)",
+          "isrc": "QMFMF1326867",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2013 In The Mood"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4702311173193443,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/24667635",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491241804",
+        "attributes": {
+          "title": "Oxygène, Pt. 4",
+          "isrc": "FR45F7600210",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 Francis Dreyfus Music SARL, a BMG Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2929482936553277,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491241804",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491550816",
+        "attributes": {
+          "title": "Oxygène, Pt. 1",
+          "isrc": "FR45F7600100",
+          "duration": "PT7M39S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.32966389853127454,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550816",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491550817",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43650782550593503,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550817",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491550818",
+        "attributes": {
+          "title": "Oxygène, Pt. 3",
+          "isrc": "FR45F1100070",
+          "duration": "PT3M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.37740859845875213,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550818",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491550819",
+        "attributes": {
+          "title": "Oxygène, Pt. 4",
+          "isrc": "FR45F1100080",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3990177349490488,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550819",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491550820",
+        "attributes": {
+          "title": "Oxygène, Pt. 5",
+          "isrc": "FR45F1100090",
+          "duration": "PT10M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2499422091337676,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550820",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491550821",
+        "attributes": {
+          "title": "Oxygène, Pt. 6",
+          "isrc": "FR45F1100100",
+          "duration": "PT6M35S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34417658744207674,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550821",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301664",
+        "attributes": {
+          "title": "Oxygène, Pt. 1",
+          "isrc": "FR45F7600100",
+          "duration": "PT7M39S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.47688961316168216,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301664",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301667",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.41705286469390596,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301667",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301669",
+        "attributes": {
+          "title": "Oxygène, Pt. 3",
+          "isrc": "FR45F1100070",
+          "duration": "PT3M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3021311642498396,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301669",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301673",
+        "attributes": {
+          "title": "Oxygène, Pt. 4",
+          "isrc": "FR45F1100080",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5841832517078245,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301673",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301675",
+        "attributes": {
+          "title": "Oxygène, Pt. 5",
+          "isrc": "FR45F1100090",
+          "duration": "PT10M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36703692816351335,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301675",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301677",
+        "attributes": {
+          "title": "Oxygène, Pt. 6",
+          "isrc": "FR45F1100100",
+          "duration": "PT6M35S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36401628906775946,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301677",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492335038",
+        "attributes": {
+          "title": "Équinoxe, Pt. 5",
+          "isrc": "FR14F7800260",
+          "duration": "PT4M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.38248776214045427,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492335038",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559418696",
+        "attributes": {
+          "title": "Oxygène, Pt. 11",
+          "isrc": "FR14F9600410",
+          "duration": "PT4M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1997 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2898299893168723,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559418696",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "565131905",
+        "attributes": {
+          "title": "Oxygène, Pt. 1",
+          "version": "2026 Remaster",
+          "isrc": "FR8Y72600122",
+          "duration": "PT7M40S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2026 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26037455410643934,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/565131905",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105228",
+        "attributes": {
+          "title": "EPICA TAKE 2",
+          "isrc": "UK9LA2200051",
+          "duration": "PT5M34S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710712630998255,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105228",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105294",
+        "attributes": {
+          "title": "EPICA TAKE 2",
+          "isrc": "UK9LA2200051",
+          "duration": "PT5M34S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5712194386861429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105294",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "205507120",
+          "attributes": {
+            "title": "Equinoxe part 4",
+            "isrc": "PLJ011302913",
+            "duration": "PT6M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Nevada Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19178585602633041,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/205507120",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "205507106"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "24667635",
+          "attributes": {
+            "title": "Oxygène (Part IV)",
+            "isrc": "QMFMF1326867",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2013 In The Mood"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4702311173193443,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/24667635",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "24667628"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4788174"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491241804",
+          "attributes": {
+            "title": "Oxygène, Pt. 4",
+            "isrc": "FR45F7600210",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 Francis Dreyfus Music SARL, a BMG Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2929482936553277,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491241804",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491241707"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491550816",
+          "attributes": {
+            "title": "Oxygène, Pt. 1",
+            "isrc": "FR45F7600100",
+            "duration": "PT7M39S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.32966389853127454,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550816",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491550817",
+          "attributes": {
+            "title": "Oxygène, Pt. 2",
+            "isrc": "FR45F1100060",
+            "duration": "PT7M46S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43650782550593503,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550817",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491550818",
+          "attributes": {
+            "title": "Oxygène, Pt. 3",
+            "isrc": "FR45F1100070",
+            "duration": "PT3M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.37740859845875213,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550818",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491550819",
+          "attributes": {
+            "title": "Oxygène, Pt. 4",
+            "isrc": "FR45F1100080",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3990177349490488,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550819",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491550820",
+          "attributes": {
+            "title": "Oxygène, Pt. 5",
+            "isrc": "FR45F1100090",
+            "duration": "PT10M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2499422091337676,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550820",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491550821",
+          "attributes": {
+            "title": "Oxygène, Pt. 6",
+            "isrc": "FR45F1100100",
+            "duration": "PT6M35S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34417658744207674,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550821",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301664",
+          "attributes": {
+            "title": "Oxygène, Pt. 1",
+            "isrc": "FR45F7600100",
+            "duration": "PT7M39S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.47688961316168216,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301664",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301667",
+          "attributes": {
+            "title": "Oxygène, Pt. 2",
+            "isrc": "FR45F1100060",
+            "duration": "PT7M46S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.41705286469390596,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301667",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301669",
+          "attributes": {
+            "title": "Oxygène, Pt. 3",
+            "isrc": "FR45F1100070",
+            "duration": "PT3M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3021311642498396,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301669",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301673",
+          "attributes": {
+            "title": "Oxygène, Pt. 4",
+            "isrc": "FR45F1100080",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5841832517078245,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301673",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301675",
+          "attributes": {
+            "title": "Oxygène, Pt. 5",
+            "isrc": "FR45F1100090",
+            "duration": "PT10M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.36703692816351335,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301675",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301677",
+          "attributes": {
+            "title": "Oxygène, Pt. 6",
+            "isrc": "FR45F1100100",
+            "duration": "PT6M35S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.36401628906775946,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301677",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492335038",
+          "attributes": {
+            "title": "Équinoxe, Pt. 5",
+            "isrc": "FR14F7800260",
+            "duration": "PT4M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.38248776214045427,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492335038",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492335033"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559418696",
+          "attributes": {
+            "title": "Oxygène, Pt. 11",
+            "isrc": "FR14F9600410",
+            "duration": "PT4M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1997 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2898299893168723,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559418696",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "559418691"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "565131905",
+          "attributes": {
+            "title": "Oxygène, Pt. 1",
+            "version": "2026 Remaster",
+            "isrc": "FR8Y72600122",
+            "duration": "PT7M40S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2026 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26037455410643934,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/565131905",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "565131904"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105228",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "isrc": "UK9LA2200051",
+            "duration": "PT5M34S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710712630998255,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105228",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105227"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105294",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "isrc": "UK9LA2200051",
+            "duration": "PT5M34S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5712194386861429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105294",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105293"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "205507106",
+          "attributes": {
+            "title": "Instrumental vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-01-01",
+            "copyright": {
+              "text": "Nevada Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "24667628",
+          "attributes": {
+            "title": "Music for Fireworks",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-10-01",
+            "copyright": {
+              "text": "2013 In The Mood"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "491241707",
+          "attributes": {
+            "title": "Motors",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-01-01",
+            "copyright": {
+              "text": "© 2010 Francis Dreyfus Music SARL, a BMG Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "491550815",
+          "attributes": {
+            "title": "Oxygène",
+            "albumType": "ALBUM",
+            "releaseDate": "1976-12-05",
+            "copyright": {
+              "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492301658",
+          "attributes": {
+            "title": "Oxygène",
+            "albumType": "ALBUM",
+            "releaseDate": "1976-12-05",
+            "copyright": {
+              "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492335033",
+          "attributes": {
+            "title": "Équinoxe",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 1978 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "559418691",
+          "attributes": {
+            "title": "Oxygene 7-13",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-05-20",
+            "copyright": {
+              "text": "© 1997 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "565131904",
+          "attributes": {
+            "title": "Oxygène, Pt. 1 (2026 Remaster)",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-10-06",
+            "copyright": {
+              "text": "© 1976 , 2026 BMG Rights Management (France) SARL, division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "2026 Remaster"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105227",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105293",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3963778",
+          "attributes": {
+            "name": "Jean-Michel Jarre"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4788174",
+          "attributes": {
+            "name": "Marc Peterson"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6156988",
+          "attributes": {
+            "name": "French 79"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "205507120",
+        "attributes": {
+          "title": "Equinoxe part 4",
+          "isrc": "PLJ011302913",
+          "duration": "PT6M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Nevada Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19178585602633041,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/205507120",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "205507106"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "205507106",
+        "attributes": {
+          "title": "Instrumental vol. 1",
+          "albumType": "ALBUM",
+          "releaseDate": "2010-01-01",
+          "copyright": {
+            "text": "Nevada Music"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3963778",
+        "attributes": {
+          "name": "Jean-Michel Jarre"
+        }
+      }
+    ]
+  }
+}

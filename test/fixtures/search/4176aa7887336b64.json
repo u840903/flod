@@ -1,0 +1,1983 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Pino Daniele",
+    "title": "Je so' pazzo"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "G7WcaTAbwsGFjsscSnV7mD9nbJjFHuT3TALfTO7CMkxXstyzEcBfafqHnQwf25BoBRoR15",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "2883263"
+              },
+              {
+                "type": "tracks",
+                "id": "80894573"
+              },
+              {
+                "type": "tracks",
+                "id": "28713765"
+              },
+              {
+                "type": "tracks",
+                "id": "174110691"
+              },
+              {
+                "type": "tracks",
+                "id": "270942072"
+              },
+              {
+                "type": "tracks",
+                "id": "2883258"
+              },
+              {
+                "type": "tracks",
+                "id": "218448047"
+              },
+              {
+                "type": "tracks",
+                "id": "2883254"
+              },
+              {
+                "type": "tracks",
+                "id": "80948581"
+              },
+              {
+                "type": "tracks",
+                "id": "80948590"
+              },
+              {
+                "type": "tracks",
+                "id": "46281966"
+              },
+              {
+                "type": "tracks",
+                "id": "15612190"
+              },
+              {
+                "type": "tracks",
+                "id": "80894559"
+              },
+              {
+                "type": "tracks",
+                "id": "4158568"
+              },
+              {
+                "type": "tracks",
+                "id": "92066632"
+              },
+              {
+                "type": "tracks",
+                "id": "2883247"
+              },
+              {
+                "type": "tracks",
+                "id": "2926361"
+              },
+              {
+                "type": "tracks",
+                "id": "28980626"
+              },
+              {
+                "type": "tracks",
+                "id": "2883260"
+              },
+              {
+                "type": "tracks",
+                "id": "218456825"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/G7WcaTAbwsGFjsscSnV7mD9nbJjFHuT3TALfTO7CMkxXstyzEcBfafqHnQwf25BoBRoR15/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "15612190",
+        "attributes": {
+          "title": "Je so pazzo (Karaoke Version Originally Performed by Pino Daniele)",
+          "isrc": "USA561153419",
+          "duration": "PT3M6S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2012 Doc"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.112828828394413,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/15612190",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "174110691",
+        "attributes": {
+          "title": "Je so' pazzo (Live) [2021 Remaster]",
+          "isrc": "ITQ002100151",
+          "duration": "PT3M3S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1993, 2021 Warner Music Italy, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04882520767511713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/174110691",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218448047",
+        "attributes": {
+          "title": "Je sò pazzo (Live 26 Marzo 1983)",
+          "isrc": "CH8291200256",
+          "duration": "PT4M9S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2012 Nar International Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03449672882229785,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218448047",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218456825",
+        "attributes": {
+          "title": "Je so pazzo (Originally Performed By Pino Daniele)",
+          "isrc": "ITE019704922",
+          "duration": "PT3M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 Nar International"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06763260811567307,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218456825",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "270942072",
+        "attributes": {
+          "title": "Je So' Pazzo",
+          "isrc": "ITUM72201320",
+          "duration": "PT2M58S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 2008 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2834096134085151,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/270942072",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "28713765",
+        "attributes": {
+          "title": "Pino Daniele: Je so pazzo",
+          "isrc": "FR6V81174309",
+          "duration": "PT3M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Kicco Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06470566342070429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/28713765",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2883247",
+        "attributes": {
+          "title": "I Say I' Sto Ccà",
+          "version": "Remastered 2008",
+          "isrc": "ITD000800070",
+          "duration": "PT4M9S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2008 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21201943088946062,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2883247",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2883254",
+        "attributes": {
+          "title": "E So' Cuntento 'E Sta'",
+          "version": "Remastered 2008",
+          "isrc": "ITD000800077",
+          "duration": "PT4M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2008 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19561376003181322,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2883254",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2883258",
+        "attributes": {
+          "title": "Sotto 'O Sole",
+          "version": "Remastered 2008",
+          "isrc": "ITD000800081",
+          "duration": "PT2M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2008 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2079645202574392,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2883258",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2883260",
+        "attributes": {
+          "title": "Je Sto Vicino A Te",
+          "version": "Remastered 2008",
+          "isrc": "ITD000800058",
+          "duration": "PT3M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2008 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2336142189148421,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2883260",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2883263",
+        "attributes": {
+          "title": "Je So' Pazzo",
+          "version": "Remastered 2008",
+          "isrc": "ITD000800061",
+          "duration": "PT3M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2008 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36486773779074566,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2883263",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "28980626",
+        "attributes": {
+          "title": "Yes I Know My Way",
+          "isrc": "ITR008100011",
+          "duration": "PT3M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981CGD EAST WEST S.P.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.343626708072259,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/28980626",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2926361",
+        "attributes": {
+          "title": "Mareluna",
+          "isrc": "NLA200000222",
+          "duration": "PT4M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2001 Blast Records Ltd"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2483339394908251,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2926361",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4158568",
+        "attributes": {
+          "title": "Je so Pazzo",
+          "isrc": "DEU240808719",
+          "duration": "PT3M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Membran Music Ltd"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04763224526674445,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4158568",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "46281966",
+        "attributes": {
+          "title": "Quando (Live)",
+          "isrc": "ITP191500011",
+          "duration": "PT4M18S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2015 Blue Drag Publishing srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.39395447130721034,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/46281966",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "80894559",
+        "attributes": {
+          "title": "Io per lei (2017 Remaster)",
+          "isrc": "ITR001700143",
+          "duration": "PT3M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 CGD East West S.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1707634249079457,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/80894559",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "80894573",
+        "attributes": {
+          "title": "Je so' pazzo (2017 Remaster)",
+          "isrc": "ITR001700187",
+          "duration": "PT3M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1998, 2017 Warner Music Italy, a Warner Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/80894573",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "80948581",
+        "attributes": {
+          "title": "Yes I Know My Way (Special Remix del 1983) [Remastered]",
+          "isrc": "ITR001700185",
+          "duration": "PT6M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981CGD EAST WEST S.P.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2982815254012492,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/80948581",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "80948590",
+        "attributes": {
+          "title": "E po' che fà (2017 Remaster)",
+          "isrc": "ITR001700021",
+          "duration": "PT4M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1982 CGD East West S.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43953418731689453,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/80948590",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "92066632",
+        "attributes": {
+          "title": "Una notte da impazzire",
+          "isrc": "ITA648100934",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Peer-Southern Productions srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.40226151545696665,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/92066632",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "15612190",
+          "attributes": {
+            "title": "Je so pazzo (Karaoke Version Originally Performed by Pino Daniele)",
+            "isrc": "USA561153419",
+            "duration": "PT3M6S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "2012 Doc"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.112828828394413,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/15612190",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "15612189"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4600418"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "174110691",
+          "attributes": {
+            "title": "Je so' pazzo (Live) [2021 Remaster]",
+            "isrc": "ITQ002100151",
+            "duration": "PT3M3S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1993, 2021 Warner Music Italy, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04882520767511713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/174110691",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "174110685"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218448047",
+          "attributes": {
+            "title": "Je sò pazzo (Live 26 Marzo 1983)",
+            "isrc": "CH8291200256",
+            "duration": "PT4M9S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2012 Nar International Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03449672882229785,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218448047",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218448045"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218456825",
+          "attributes": {
+            "title": "Je so pazzo (Originally Performed By Pino Daniele)",
+            "isrc": "ITE019704922",
+            "duration": "PT3M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 Nar International"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06763260811567307,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218456825",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218456815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "270942072",
+          "attributes": {
+            "title": "Je So' Pazzo",
+            "isrc": "ITUM72201320",
+            "duration": "PT2M58S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 2008 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2834096134085151,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/270942072",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "270942060"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "28713765",
+          "attributes": {
+            "title": "Pino Daniele: Je so pazzo",
+            "isrc": "FR6V81174309",
+            "duration": "PT3M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Kicco Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06470566342070429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/28713765",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "28713748"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5570159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2883247",
+          "attributes": {
+            "title": "I Say I' Sto Ccà",
+            "version": "Remastered 2008",
+            "isrc": "ITD000800070",
+            "duration": "PT4M9S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2008 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21201943088946062,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2883247",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2883246"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2883254",
+          "attributes": {
+            "title": "E So' Cuntento 'E Sta'",
+            "version": "Remastered 2008",
+            "isrc": "ITD000800077",
+            "duration": "PT4M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2008 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19561376003181322,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2883254",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2883246"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2883258",
+          "attributes": {
+            "title": "Sotto 'O Sole",
+            "version": "Remastered 2008",
+            "isrc": "ITD000800081",
+            "duration": "PT2M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2008 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2079645202574392,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2883258",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2883246"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2883260",
+          "attributes": {
+            "title": "Je Sto Vicino A Te",
+            "version": "Remastered 2008",
+            "isrc": "ITD000800058",
+            "duration": "PT3M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2008 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2336142189148421,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2883260",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2883259"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2883263",
+          "attributes": {
+            "title": "Je So' Pazzo",
+            "version": "Remastered 2008",
+            "isrc": "ITD000800061",
+            "duration": "PT3M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2008 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.36486773779074566,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2883263",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2883259"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "28980626",
+          "attributes": {
+            "title": "Yes I Know My Way",
+            "isrc": "ITR008100011",
+            "duration": "PT3M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981CGD EAST WEST S.P.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.343626708072259,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/28980626",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "28980624"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2926361",
+          "attributes": {
+            "title": "Mareluna",
+            "isrc": "NLA200000222",
+            "duration": "PT4M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2001 Blast Records Ltd"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2483339394908251,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2926361",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2926355"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4158568",
+          "attributes": {
+            "title": "Je so Pazzo",
+            "isrc": "DEU240808719",
+            "duration": "PT3M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Membran Music Ltd"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04763224526674445,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4158568",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4158558"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3713978"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "46281966",
+          "attributes": {
+            "title": "Quando (Live)",
+            "isrc": "ITP191500011",
+            "duration": "PT4M18S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2015 Blue Drag Publishing srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.39395447130721034,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/46281966",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "46281955"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "80894559",
+          "attributes": {
+            "title": "Io per lei (2017 Remaster)",
+            "isrc": "ITR001700143",
+            "duration": "PT3M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 CGD East West S.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1707634249079457,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/80894559",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "80894522"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "80894573",
+          "attributes": {
+            "title": "Je so' pazzo (2017 Remaster)",
+            "isrc": "ITR001700187",
+            "duration": "PT3M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1998, 2017 Warner Music Italy, a Warner Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09622494509875713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/80894573",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "80894522"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "80948581",
+          "attributes": {
+            "title": "Yes I Know My Way (Special Remix del 1983) [Remastered]",
+            "isrc": "ITR001700185",
+            "duration": "PT6M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981CGD EAST WEST S.P.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2982815254012492,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/80948581",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "80948580"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "80948590",
+          "attributes": {
+            "title": "E po' che fà (2017 Remaster)",
+            "isrc": "ITR001700021",
+            "duration": "PT4M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1982 CGD East West S.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43953418731689453,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/80948590",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "80948580"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "92066632",
+          "attributes": {
+            "title": "Una notte da impazzire",
+            "isrc": "ITA648100934",
+            "duration": "PT4M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Peer-Southern Productions srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.40226151545696665,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/92066632",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "92066630"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4233885"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "15612189",
+          "attributes": {
+            "title": "Karaoke Italia Tribute To Pino Daniele Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-05-15",
+            "copyright": {
+              "text": "2012 D.O.C Digital Old Collection (f/k/a Duck Records)"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4600418"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "174110685",
+          "attributes": {
+            "title": "E sona mo' (Live) [2021 Remaster]",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-02-07",
+            "copyright": {
+              "text": "© 2021 Warner Music Italy, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218448045",
+          "attributes": {
+            "title": "Concerto (Live at RSI, 26 Marzo 1983)",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-06-12",
+            "copyright": {
+              "text": "© 2012 Nar International"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218456815",
+          "attributes": {
+            "title": "Basi Musicali: Pino Daniele (Backing Tracks)",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-08-14",
+            "copyright": {
+              "text": "© 2010 Nar International"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "270942060",
+          "attributes": {
+            "title": "Pino Daniele",
+            "albumType": "ALBUM",
+            "releaseDate": "1979-01-01",
+            "copyright": {
+              "text": "© 2008 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "28713748",
+          "attributes": {
+            "title": "Giovanna and Her Friends",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-01-01",
+            "copyright": {
+              "text": "Kicco Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2883246",
+          "attributes": {
+            "title": "Nero A Metà",
+            "albumType": "ALBUM",
+            "releaseDate": "1980-01-01",
+            "copyright": {
+              "text": "© 2008 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2883259",
+          "attributes": {
+            "title": "Pino Daniele (2008 - Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1979-01-01",
+            "copyright": {
+              "text": "© 2008 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "28980624",
+          "attributes": {
+            "title": "Collection: Tutto Hits Anni '80",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-07-16",
+            "copyright": {
+              "text": "© 2013 Warner Music Italia Srl - Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2926355",
+          "attributes": {
+            "title": "Medina",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-01-01",
+            "copyright": {
+              "text": "(P) 2001 Blast Records Ltd"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4158558",
+          "attributes": {
+            "title": "Canzone Italiana Vol. 7 (Coverversions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-07-09",
+            "copyright": {
+              "text": "Membran Music Ltd."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3713978"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "46281955",
+          "attributes": {
+            "title": "Nero a metà live - Il Concerto - Milano, 22 dicembre 2014",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-06-09",
+            "copyright": {
+              "text": "(P) 2015 Blue Drag Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "80894522",
+          "attributes": {
+            "title": "Quando (Standard Edition) [Remastered]",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-12-01",
+            "copyright": {
+              "text": "© 2017 Warner Music Italia S.r.l. a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "80948580",
+          "attributes": {
+            "title": "Quando (Deluxe Edition) [Remastered]",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-12-01",
+            "copyright": {
+              "text": "© 2017 Warner Music Italia S.r.l. a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3591"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "92066630",
+          "attributes": {
+            "title": "...Balla!",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-01-14",
+            "copyright": {
+              "text": "Peer-Southern Productions srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4233885"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3591",
+          "attributes": {
+            "name": "Pino Daniele"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3713978",
+          "attributes": {
+            "name": "A Tribute To Pino Daniele"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4233885",
+          "attributes": {
+            "name": "Pino D'Angiò"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4600418",
+          "attributes": {
+            "name": "Doc Maf Ensemble"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4626539",
+          "attributes": {
+            "name": "ALTA MAREA"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5570159",
+          "attributes": {
+            "name": "Giovanna, Mirna Doris, Sasa Trapanese"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "15612190",
+        "attributes": {
+          "title": "Je so pazzo (Karaoke Version Originally Performed by Pino Daniele)",
+          "isrc": "USA561153419",
+          "duration": "PT3M6S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2012 Doc"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.112828828394413,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/15612190",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "15612189"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4600418"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "15612189",
+        "attributes": {
+          "title": "Karaoke Italia Tribute To Pino Daniele Vol. 1",
+          "albumType": "ALBUM",
+          "releaseDate": "2012-05-15",
+          "copyright": {
+            "text": "2012 D.O.C Digital Old Collection (f/k/a Duck Records)"
+          },
+          "mediaTags": []
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4600418"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4600418",
+        "attributes": {
+          "name": "Doc Maf Ensemble"
+        }
+      }
+    ]
+  }
+}

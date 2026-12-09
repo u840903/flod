@@ -1,0 +1,2128 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Toto Cutugno",
+    "title": "L'italiano"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "CVKbT4Dxym7xH6JNieIXFp8IdkOvqhhdjuJIRkOIU2ay91FXkXmPspPQlz2Ro7",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "49143832"
+              },
+              {
+                "type": "tracks",
+                "id": "52223494"
+              },
+              {
+                "type": "tracks",
+                "id": "32711524"
+              },
+              {
+                "type": "tracks",
+                "id": "409066738"
+              },
+              {
+                "type": "tracks",
+                "id": "51959846"
+              },
+              {
+                "type": "tracks",
+                "id": "456304865"
+              },
+              {
+                "type": "tracks",
+                "id": "409066727"
+              },
+              {
+                "type": "tracks",
+                "id": "394832359"
+              },
+              {
+                "type": "tracks",
+                "id": "35857886"
+              },
+              {
+                "type": "tracks",
+                "id": "7090557"
+              },
+              {
+                "type": "tracks",
+                "id": "162671452"
+              },
+              {
+                "type": "tracks",
+                "id": "32063003"
+              },
+              {
+                "type": "tracks",
+                "id": "412366992"
+              },
+              {
+                "type": "tracks",
+                "id": "49143833"
+              },
+              {
+                "type": "tracks",
+                "id": "5754982"
+              },
+              {
+                "type": "tracks",
+                "id": "49143834"
+              },
+              {
+                "type": "tracks",
+                "id": "396643572"
+              },
+              {
+                "type": "tracks",
+                "id": "51959863"
+              },
+              {
+                "type": "tracks",
+                "id": "51960539"
+              },
+              {
+                "type": "tracks",
+                "id": "51960525"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/CVKbT4Dxym7xH6JNieIXFp8IdkOvqhhdjuJIRkOIU2ay91FXkXmPspPQlz2Ro7/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "162671452",
+        "attributes": {
+          "title": "L'Italiano",
+          "version": "TyRo Remix",
+          "isrc": "ITB262000740",
+          "duration": "PT2M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© Number Two Ed. Mus. , Ed. Curci, Star Ed. Mus."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1976944192444687,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/162671452",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "32063003",
+        "attributes": {
+          "title": "L'italiano - Olen suomalainen",
+          "isrc": "FIKFK0200024",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2002 Edel Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09670490770490782,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/32063003",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "32711524",
+        "attributes": {
+          "title": "L'italiano",
+          "isrc": "ESA031422714",
+          "duration": "PT3M52S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2014 Soul Vibes"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3089126557221939,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/32711524",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "35857886",
+        "attributes": {
+          "title": "L'Italiano",
+          "isrc": "ESA031427198",
+          "duration": "PT3M52S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "(P) 2014 Soul Vibes"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06738860513076225,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/35857886",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "394832359",
+        "attributes": {
+          "title": "L'Italiano",
+          "version": "Version 2010",
+          "isrc": "DEUM71016757",
+          "duration": "PT4M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 Koch/Universal Music - a division of Universal Music GmbH / Germany"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3064551722887133,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/394832359",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "396643572",
+        "attributes": {
+          "title": "El Italiano",
+          "isrc": "AUGBT2319520",
+          "duration": "PT3M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2024 MPA Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09235081577351609,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/396643572",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "409066727",
+        "attributes": {
+          "title": "L'Italiano",
+          "isrc": "DEUM72413048",
+          "duration": "PT2M18S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2025 Carosello C.e.m.e.d. Srl / RVRT MUSIC LLC, under exclusive license to Universal Music GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23600076231785458,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/409066727",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "409066738",
+        "attributes": {
+          "title": "L'Italiano",
+          "isrc": "DEUM72413048",
+          "duration": "PT2M18S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2025 Carosello C.e.m.e.d. Srl / RVRT MUSIC LLC, under exclusive license to Universal Music GmbH"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.37955570674591743,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/409066738",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "412366992",
+        "attributes": {
+          "title": "L'Italiano",
+          "isrc": "DEUM72413048",
+          "duration": "PT2M18S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2025 Carosello C.e.m.e.d. Srl / RVRT MUSIC LLC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2939215482526441,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/412366992",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "456304865",
+        "attributes": {
+          "title": "L'italiano",
+          "version": "Remix",
+          "isrc": "QZNJZ2541561",
+          "duration": "PT1M59S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Xixi Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3276539742946625,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/456304865",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "49143832",
+        "attributes": {
+          "title": "L'italiano",
+          "isrc": "ITB268300025",
+          "duration": "PT3M56S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1983 Carosello Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6612007356047523,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/49143832",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "49143833",
+        "attributes": {
+          "title": "Solo noi",
+          "isrc": "ITB268000030",
+          "duration": "PT4M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1980 Carosello Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4738728791086256,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/49143833",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "49143834",
+        "attributes": {
+          "title": "Soli",
+          "isrc": "ITB267905470",
+          "duration": "PT4M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1979 Carosello Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4005464920675899,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/49143834",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "51959846",
+        "attributes": {
+          "title": "L'italiano",
+          "version": "Remastered",
+          "isrc": "ITB261001930",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1983 Carosello Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22380718955334458,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/51959846",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "51959863",
+        "attributes": {
+          "title": "Insieme: 1992",
+          "version": "",
+          "isrc": "ITB261002520",
+          "duration": "PT4M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1990 Number Two"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5356682489543694,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/51959863",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "51960525",
+        "attributes": {
+          "title": "Solo noi",
+          "version": "",
+          "isrc": "ITB261002130",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1980 Carosello Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3704732060432434,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/51960525",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "51960539",
+        "attributes": {
+          "title": "La mia musica",
+          "version": "",
+          "isrc": "ITB261001890",
+          "duration": "PT4M18S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1981 Carosello Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.29518676009353156,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/51960539",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "52223494",
+        "attributes": {
+          "title": "L'italiano",
+          "isrc": "ITB260290130",
+          "duration": "PT4M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2002 Dito S.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.38421380930635873,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/52223494",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "5754982",
+        "attributes": {
+          "title": "L'Italiano (with Toto Cutugno)",
+          "isrc": "ITB001100037",
+          "duration": "PT3M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2011 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.038730945618915325,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/5754982",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "7090557",
+        "attributes": {
+          "title": "L'Italiano",
+          "version": "Version 2010",
+          "isrc": "DEUM71016757",
+          "duration": "PT4M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 Koch/Universal Music - a division of Universal Music GmbH / Germany"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14748612922126836,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/7090557",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "162671452",
+          "attributes": {
+            "title": "L'Italiano",
+            "version": "TyRo Remix",
+            "isrc": "ITB262000740",
+            "duration": "PT2M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "© Number Two Ed. Mus. , Ed. Curci, Star Ed. Mus."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1976944192444687,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/162671452",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "162671451"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                },
+                {
+                  "type": "artists",
+                  "id": "4891203"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "32063003",
+          "attributes": {
+            "title": "L'italiano - Olen suomalainen",
+            "isrc": "FIKFK0200024",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2002 Edel Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09670490770490782,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/32063003",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "32062971"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                },
+                {
+                  "type": "artists",
+                  "id": "12594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "32711524",
+          "attributes": {
+            "title": "L'italiano",
+            "isrc": "ESA031422714",
+            "duration": "PT3M52S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2014 Soul Vibes"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3089126557221939,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/32711524",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "32711523"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "35857886",
+          "attributes": {
+            "title": "L'Italiano",
+            "isrc": "ESA031427198",
+            "duration": "PT3M52S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "(P) 2014 Soul Vibes"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06738860513076225,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/35857886",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "35857865"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                },
+                {
+                  "type": "artists",
+                  "id": "17646"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "394832359",
+          "attributes": {
+            "title": "L'Italiano",
+            "version": "Version 2010",
+            "isrc": "DEUM71016757",
+            "duration": "PT4M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 Koch/Universal Music - a division of Universal Music GmbH / Germany"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3064551722887133,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/394832359",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "394832348"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14306"
+                },
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "396643572",
+          "attributes": {
+            "title": "El Italiano",
+            "isrc": "AUGBT2319520",
+            "duration": "PT3M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2024 MPA Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09235081577351609,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/396643572",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "396643569"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "409066727",
+          "attributes": {
+            "title": "L'Italiano",
+            "isrc": "DEUM72413048",
+            "duration": "PT2M18S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2025 Carosello C.e.m.e.d. Srl / RVRT MUSIC LLC, under exclusive license to Universal Music GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23600076231785458,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/409066727",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "409066720"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8301951"
+                },
+                {
+                  "type": "artists",
+                  "id": "9582942"
+                },
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "409066738",
+          "attributes": {
+            "title": "L'Italiano",
+            "isrc": "DEUM72413048",
+            "duration": "PT2M18S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2025 Carosello C.e.m.e.d. Srl / RVRT MUSIC LLC, under exclusive license to Universal Music GmbH"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.37955570674591743,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/409066738",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "409066737"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8301951"
+                },
+                {
+                  "type": "artists",
+                  "id": "9582942"
+                },
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "412366992",
+          "attributes": {
+            "title": "L'Italiano",
+            "isrc": "DEUM72413048",
+            "duration": "PT2M18S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2025 Carosello C.e.m.e.d. Srl / RVRT MUSIC LLC"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2939215482526441,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/412366992",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "412366969"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8301951"
+                },
+                {
+                  "type": "artists",
+                  "id": "9582942"
+                },
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "456304865",
+          "attributes": {
+            "title": "L'italiano",
+            "version": "Remix",
+            "isrc": "QZNJZ2541561",
+            "duration": "PT1M59S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Xixi Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3276539742946625,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/456304865",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "456304860"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "49143832",
+          "attributes": {
+            "title": "L'italiano",
+            "isrc": "ITB268300025",
+            "duration": "PT3M56S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1983 Carosello Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6612007356047523,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/49143832",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "49143831"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "49143833",
+          "attributes": {
+            "title": "Solo noi",
+            "isrc": "ITB268000030",
+            "duration": "PT4M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1980 Carosello Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4738728791086256,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/49143833",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "49143831"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "49143834",
+          "attributes": {
+            "title": "Soli",
+            "isrc": "ITB267905470",
+            "duration": "PT4M8S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1979 Carosello Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4005464920675899,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/49143834",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "49143831"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "51959846",
+          "attributes": {
+            "title": "L'italiano",
+            "version": "Remastered",
+            "isrc": "ITB261001930",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1983 Carosello Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22380718955334458,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/51959846",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "51959845"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "51959863",
+          "attributes": {
+            "title": "Insieme: 1992",
+            "version": "",
+            "isrc": "ITB261002520",
+            "duration": "PT4M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1990 Number Two"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5356682489543694,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/51959863",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "51959845"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "51960525",
+          "attributes": {
+            "title": "Solo noi",
+            "version": "",
+            "isrc": "ITB261002130",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1980 Carosello Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3704732060432434,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/51960525",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "51960523"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "51960539",
+          "attributes": {
+            "title": "La mia musica",
+            "version": "",
+            "isrc": "ITB261001890",
+            "duration": "PT4M18S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1981 Carosello Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.29518676009353156,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/51960539",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "51960523"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "52223494",
+          "attributes": {
+            "title": "L'italiano",
+            "isrc": "ITB260290130",
+            "duration": "PT4M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2002 Dito S.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.38421380930635873,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/52223494",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "52223481"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "5754982",
+          "attributes": {
+            "title": "L'Italiano (with Toto Cutugno)",
+            "isrc": "ITB001100037",
+            "duration": "PT3M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2011 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.038730945618915325,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/5754982",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "5754603"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3906266"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "7090557",
+          "attributes": {
+            "title": "L'Italiano",
+            "version": "Version 2010",
+            "isrc": "DEUM71016757",
+            "duration": "PT4M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 Koch/Universal Music - a division of Universal Music GmbH / Germany"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14748612922126836,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/7090557",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "7090549"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14306"
+                },
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "162671451",
+          "attributes": {
+            "title": "L'Italiano (TyRo Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2020-12-04",
+            "copyright": {
+              "text": "© Number Two Ed. Mus. , Ed. Curci, Star Ed. Mus."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                },
+                {
+                  "type": "artists",
+                  "id": "4891203"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "32062971",
+          "attributes": {
+            "title": "Viisitoista kesää - 32 suosikkia",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-07-18",
+            "copyright": {
+              "text": "© 2014 Warner Music Finland"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "12594"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "32711523",
+          "attributes": {
+            "title": "Cíao Italia! Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2000-05-07",
+            "copyright": {
+              "text": "(C) 2014 Soul Vibes"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "35857865",
+          "attributes": {
+            "title": "Éxitos del Siglo XX Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2003-09-09",
+            "copyright": {
+              "text": "(C) 2014 Soul Vibes"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                },
+                {
+                  "type": "artists",
+                  "id": "17646"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "394832348",
+          "attributes": {
+            "title": "Ciao Italia Die beste italienische Musik",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-10-25",
+            "copyright": {
+              "text": "© 2024 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "396643569",
+          "attributes": {
+            "title": "Grandes Exitos",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-10-02",
+            "copyright": {
+              "text": "2024 MPA Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "409066720",
+          "attributes": {
+            "title": "L'Italiano",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-01-10",
+            "copyright": {
+              "text": "© 2025 Carosello C.e.m.e.d. Srl / RVRT MUSIC LLC, under exclusive license to Universal Music GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8301951"
+                },
+                {
+                  "type": "artists",
+                  "id": "9582942"
+                },
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "409066737",
+          "attributes": {
+            "title": "L'Italiano",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-01-10",
+            "copyright": {
+              "text": "© 2025 Carosello C.e.m.e.d. Srl / RVRT MUSIC LLC, under exclusive license to Universal Music GmbH"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8301951"
+                },
+                {
+                  "type": "artists",
+                  "id": "9582942"
+                },
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "412366969",
+          "attributes": {
+            "title": "Techno Rave 2025",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-01-24",
+            "copyright": {
+              "text": "© 2025 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "456304860",
+          "attributes": {
+            "title": "L'italiano (Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-09-01",
+            "copyright": {
+              "text": "Xixi Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Remix"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "49143831",
+          "attributes": {
+            "title": "L'Italiano",
+            "albumType": "ALBUM",
+            "releaseDate": "1982-02-01",
+            "copyright": {
+              "text": "1983 Carosello Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "51959845",
+          "attributes": {
+            "title": "Ritratto di Toto Cutugno, Vol. 3",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-01-01",
+            "copyright": {
+              "text": "(C) 2010 Carosello Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "51960523",
+          "attributes": {
+            "title": "Ritratto di Toto Cutugno, Vol. 2",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-01-01",
+            "copyright": {
+              "text": "(C) 2010 Carosello Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "52223481",
+          "attributes": {
+            "title": "Il treno va...",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-08-24",
+            "copyright": {
+              "text": "2002 Carosello Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3503775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "5754603",
+          "attributes": {
+            "title": "L'Imbarazzo",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-02-16",
+            "copyright": {
+              "text": "(P) 2011 Sony Music Entertainment Italy S.p.a."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3906257"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "7090549",
+          "attributes": {
+            "title": "The Great Italian Songbook",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-01-01",
+            "copyright": {
+              "text": "© 2010 Koch/Universal Music - a division of Universal Music GmbH / Germany"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14306"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "12594",
+          "attributes": {
+            "name": "Kari Tapio"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "14306",
+          "attributes": {
+            "name": "Albano Carrisi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "17646",
+          "attributes": {
+            "name": "Spain"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3503775",
+          "attributes": {
+            "name": "Toto Cutugno"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3906257",
+          "attributes": {
+            "name": "Tricarico"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3906266",
+          "attributes": {
+            "name": "Tricarico con Toto Cutugno"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4891203",
+          "attributes": {
+            "name": "Tyro"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8301951",
+          "attributes": {
+            "name": "Agatino Romero"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9582942",
+          "attributes": {
+            "name": "GATTÜSO"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "162671452",
+        "attributes": {
+          "title": "L'Italiano",
+          "version": "TyRo Remix",
+          "isrc": "ITB262000740",
+          "duration": "PT2M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© Number Two Ed. Mus. , Ed. Curci, Star Ed. Mus."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1976944192444687,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/162671452",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "162671451"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3503775"
+              },
+              {
+                "type": "artists",
+                "id": "4891203"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "162671451",
+        "attributes": {
+          "title": "L'Italiano (TyRo Remix)",
+          "albumType": "SINGLE",
+          "releaseDate": "2020-12-04",
+          "copyright": {
+            "text": "© Number Two Ed. Mus. , Ed. Curci, Star Ed. Mus."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3503775"
+              },
+              {
+                "type": "artists",
+                "id": "4891203"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3503775",
+        "attributes": {
+          "name": "Toto Cutugno"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4891203",
+        "attributes": {
+          "name": "Tyro"
+        }
+      }
+    ]
+  }
+}

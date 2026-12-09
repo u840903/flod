@@ -1,0 +1,3020 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Eros Ramazzotti",
+    "title": "Più bella cosa"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "5iKKJDumDaSvHluSXwNULOvbUCgSQsthVOf0e2wCXz1trtISdwRWLK5qYNJbV1nGaSRieI3VsvtNKgHWD",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "23672"
+              },
+              {
+                "type": "tracks",
+                "id": "46062"
+              },
+              {
+                "type": "tracks",
+                "id": "16894555"
+              },
+              {
+                "type": "tracks",
+                "id": "4919455"
+              },
+              {
+                "type": "tracks",
+                "id": "1403757"
+              },
+              {
+                "type": "tracks",
+                "id": "23451341"
+              },
+              {
+                "type": "tracks",
+                "id": "662986"
+              },
+              {
+                "type": "tracks",
+                "id": "157490551"
+              },
+              {
+                "type": "tracks",
+                "id": "597839"
+              },
+              {
+                "type": "tracks",
+                "id": "23352"
+              },
+              {
+                "type": "tracks",
+                "id": "23098"
+              },
+              {
+                "type": "tracks",
+                "id": "548235"
+              },
+              {
+                "type": "tracks",
+                "id": "36118677"
+              },
+              {
+                "type": "tracks",
+                "id": "64205005"
+              },
+              {
+                "type": "tracks",
+                "id": "35196564"
+              },
+              {
+                "type": "tracks",
+                "id": "36118676"
+              },
+              {
+                "type": "tracks",
+                "id": "36118680"
+              },
+              {
+                "type": "tracks",
+                "id": "559908"
+              },
+              {
+                "type": "tracks",
+                "id": "36118683"
+              },
+              {
+                "type": "tracks",
+                "id": "36118671"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/5iKKJDumDaSvHluSXwNULOvbUCgSQsthVOf0e2wCXz1trtISdwRWLK5qYNJbV1nGaSRieI3VsvtNKgHWD/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "1403757",
+        "attributes": {
+          "title": "Cose Della Vita",
+          "isrc": "ITB009700361",
+          "duration": "PT4M51S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "(P) 1997 The copyright in this sound recording is owned by BMG Ricordi SpA, Fonoprint Di (Bologna), Italy"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6954001427293794,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1403757",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "157490551",
+        "attributes": {
+          "title": "Più Bella Cosa",
+          "version": "Live Cinecittà 2012",
+          "isrc": "ITUM71300884",
+          "duration": "PT3M48S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2013 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2955934405326843,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/157490551",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "16894555",
+        "attributes": {
+          "title": "Più Bella Cosa",
+          "isrc": "NLP760700060",
+          "duration": "PT4M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2007 Sony Music Entertainment Netherlands B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21639918489448984,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/16894555",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23098",
+        "attributes": {
+          "title": "Se bastasse una canzone",
+          "isrc": "ITB009700365",
+          "duration": "PT5M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6522731215926932,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23098",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23352",
+        "attributes": {
+          "title": "Musica è",
+          "isrc": "ITB009700357",
+          "duration": "PT9M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5951029222558649,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23352",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23451341",
+        "attributes": {
+          "title": "Più Bella Cosa",
+          "version": "Live Cinecittà 2012",
+          "isrc": "ITUM71300884",
+          "duration": "PT4M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2013 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13631726139503625,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23451341",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23672",
+        "attributes": {
+          "title": "Più bella cosa",
+          "isrc": "ITB009600582",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1996 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7092395317285389,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23672",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "35196564",
+        "attributes": {
+          "title": "Otra Como Tu",
+          "isrc": "ITB009370634",
+          "duration": "PT4M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1993 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5631791905379298,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/35196564",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118671",
+        "attributes": {
+          "title": "Stella gemella",
+          "isrc": "ITB009600561",
+          "duration": "PT4M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1996 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4007359388411392,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118671",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118676",
+        "attributes": {
+          "title": "Fuoco nel fuoco",
+          "isrc": "NLA200000084",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2000 BMG Nederland B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5311957326992773,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118676",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118677",
+        "attributes": {
+          "title": "Più che puoi (feat. Cher)",
+          "isrc": "NLA200000095",
+          "duration": "PT4M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2000 Sony Music Entertainment Netherlands B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43783935321086187,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118677",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118680",
+        "attributes": {
+          "title": "Un'emozione per sempre",
+          "isrc": "NLA200300072",
+          "duration": "PT3M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2003 BMG Nederland B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5228404585563051,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118680",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118683",
+        "attributes": {
+          "title": "I Belong to You (feat. Anastacia)",
+          "isrc": "NLA200500097",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2005 Sony Music Entertainment Netherlands B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4790372894519619,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118683",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "46062",
+        "attributes": {
+          "title": "La Cosa Mas Bella (live)",
+          "isrc": "ITB009800276",
+          "duration": "PT4M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21622088690795135,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/46062",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4919455",
+        "attributes": {
+          "title": "Più Bella Cosa",
+          "version": "live 2010",
+          "isrc": "NLP761000209",
+          "duration": "PT5M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2010 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24681789445117933,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4919455",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "548235",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5903779189177756,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/548235",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "559908",
+        "attributes": {
+          "title": "Cose Della Vita (Can't Stop Thinking Of You) (live)",
+          "isrc": "ITB009800274",
+          "duration": "PT5M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.40362298457477047,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/559908",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "597839",
+        "attributes": {
+          "title": "Cosas De La Vida",
+          "isrc": "ITB009370595",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5546698961385971,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/597839",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "64205005",
+        "attributes": {
+          "title": "La Cosa Más Bella (En Vivo)",
+          "isrc": "QMFMG1554343",
+          "duration": "PT4M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2016 Buenissimo Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03449260664126186,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/64205005",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "662986",
+        "attributes": {
+          "title": "Cose della vita",
+          "isrc": "ITB009370596",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5876300845137261,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/662986",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "1403757",
+          "attributes": {
+            "title": "Cose Della Vita",
+            "isrc": "ITB009700361",
+            "duration": "PT4M51S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "(P) 1997 The copyright in this sound recording is owned by BMG Ricordi SpA, Fonoprint Di (Bologna), Italy"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6954001427293794,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1403757",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1403730"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "9214"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "157490551",
+          "attributes": {
+            "title": "Più Bella Cosa",
+            "version": "Live Cinecittà 2012",
+            "isrc": "ITUM71300884",
+            "duration": "PT3M48S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2013 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2955934405326843,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/157490551",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "157490511"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "16894555",
+          "attributes": {
+            "title": "Più Bella Cosa",
+            "isrc": "NLP760700060",
+            "duration": "PT4M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2007 Sony Music Entertainment Netherlands B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21639918489448984,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/16894555",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "16894529"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23098",
+          "attributes": {
+            "title": "Se bastasse una canzone",
+            "isrc": "ITB009700365",
+            "duration": "PT5M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6522731215926932,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23098",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23352",
+          "attributes": {
+            "title": "Musica è",
+            "isrc": "ITB009700357",
+            "duration": "PT9M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5951029222558649,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23352",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "8104"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23451341",
+          "attributes": {
+            "title": "Più Bella Cosa",
+            "version": "Live Cinecittà 2012",
+            "isrc": "ITUM71300884",
+            "duration": "PT4M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2013 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13631726139503625,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23451341",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23451308"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23672",
+          "attributes": {
+            "title": "Più bella cosa",
+            "isrc": "ITB009600582",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1996 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7092395317285389,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23672",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "35196564",
+          "attributes": {
+            "title": "Otra Como Tu",
+            "isrc": "ITB009370634",
+            "duration": "PT4M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1993 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5631791905379298,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/35196564",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "35196556"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36118671",
+          "attributes": {
+            "title": "Stella gemella",
+            "isrc": "ITB009600561",
+            "duration": "PT4M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1996 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4007359388411392,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36118671",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36118662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36118676",
+          "attributes": {
+            "title": "Fuoco nel fuoco",
+            "isrc": "NLA200000084",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2000 BMG Nederland B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5311957326992773,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36118676",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36118662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36118677",
+          "attributes": {
+            "title": "Più che puoi (feat. Cher)",
+            "isrc": "NLA200000095",
+            "duration": "PT4M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2000 Sony Music Entertainment Netherlands B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43783935321086187,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36118677",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36118662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "9852"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36118680",
+          "attributes": {
+            "title": "Un'emozione per sempre",
+            "isrc": "NLA200300072",
+            "duration": "PT3M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2003 BMG Nederland B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5228404585563051,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36118680",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36118662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36118683",
+          "attributes": {
+            "title": "I Belong to You (feat. Anastacia)",
+            "isrc": "NLA200500097",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2005 Sony Music Entertainment Netherlands B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4790372894519619,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36118683",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36118662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "325"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "46062",
+          "attributes": {
+            "title": "La Cosa Mas Bella (live)",
+            "isrc": "ITB009800276",
+            "duration": "PT4M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21622088690795135,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/46062",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "39983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4919455",
+          "attributes": {
+            "title": "Più Bella Cosa",
+            "version": "live 2010",
+            "isrc": "NLP761000209",
+            "duration": "PT5M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2010 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24681789445117933,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4919455",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4919258"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "548235",
+          "attributes": {
+            "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+            "isrc": "ITB009700361",
+            "duration": "PT4M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5903779189177756,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/548235",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "9214"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "559908",
+          "attributes": {
+            "title": "Cose Della Vita (Can't Stop Thinking Of You) (live)",
+            "isrc": "ITB009800274",
+            "duration": "PT5M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.40362298457477047,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/559908",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "39983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "9214"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "597839",
+          "attributes": {
+            "title": "Cosas De La Vida",
+            "isrc": "ITB009370595",
+            "duration": "PT4M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5546698961385971,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/597839",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "494016"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "64205005",
+          "attributes": {
+            "title": "La Cosa Más Bella (En Vivo)",
+            "isrc": "QMFMG1554343",
+            "duration": "PT4M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2016 Buenissimo Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03449260664126186,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/64205005",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "64205000"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "662986",
+          "attributes": {
+            "title": "Cose della vita",
+            "isrc": "ITB009370596",
+            "duration": "PT4M49S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5876300845137261,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/662986",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "662346"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "1403730",
+          "attributes": {
+            "title": "All The Best",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-12-28",
+            "copyright": {
+              "text": "(C) 2004 EMI Records LtdThis label copy information is the subject of copyright protection. All rights reserved.(C) 2004 EMI Records Ltd"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9214"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "157490511",
+          "attributes": {
+            "title": "Noi Due",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-11-26",
+            "copyright": {
+              "text": "© 2020 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "16894529",
+          "attributes": {
+            "title": "E2",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-11-13",
+            "copyright": {
+              "text": "this product (P) 2007 SONY MUSIC ENTERTAINMENT (Netherlands) B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "23091",
+          "attributes": {
+            "title": "Eros - Best Of",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-10-28",
+            "copyright": {
+              "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "23451308",
+          "attributes": {
+            "title": "Noi Due",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-11-26",
+            "copyright": {
+              "text": "© 2013 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "35196556",
+          "attributes": {
+            "title": "Eros Romántico",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-02-07",
+            "copyright": {
+              "text": "This Product (P) 2012 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "36118662",
+          "attributes": {
+            "title": "Eros 30 (Deluxe Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-10-27",
+            "copyright": {
+              "text": "This product (P) 2014 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Deluxe Version"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "39983",
+          "attributes": {
+            "title": "Eros Live",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-10-27",
+            "copyright": {
+              "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4919258",
+          "attributes": {
+            "title": "21.00: Eros Live World Tour 2009/2010 Special Edition",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-12-07",
+            "copyright": {
+              "text": "(P) 2010 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "494016",
+          "attributes": {
+            "title": "Eros (Spanish Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-10-28",
+            "copyright": {
+              "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Spanish Version"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "64205000",
+          "attributes": {
+            "title": "En Vivo en Viña",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-06-12",
+            "copyright": {
+              "text": "2016 Buenissimo Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "662346",
+          "attributes": {
+            "title": "Tutte storie",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-07-27",
+            "copyright": {
+              "text": "(P) 1993 DDD"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2843",
+          "attributes": {
+            "name": "Eros Ramazzotti"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "325",
+          "attributes": {
+            "name": "Anastacia"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8104",
+          "attributes": {
+            "name": "Andrea Bocelli"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9214",
+          "attributes": {
+            "name": "Tina Turner"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9852",
+          "attributes": {
+            "name": "Cher"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "1403757",
+        "attributes": {
+          "title": "Cose Della Vita",
+          "isrc": "ITB009700361",
+          "duration": "PT4M51S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "(P) 1997 The copyright in this sound recording is owned by BMG Ricordi SpA, Fonoprint Di (Bologna), Italy"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6954001427293794,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1403757",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "1403730"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "548235",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5903779189177756,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/548235",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "23091"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1278617",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.431488030318026,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1278617",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "1232751"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1489931",
+        "attributes": {
+          "title": "Cose Della Vita (with Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.41881085121097544,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1489931",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "1489927"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11767241",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3859530538095216,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11767241",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11767233"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "16894536",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3299984943841841,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/16894536",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "16894529"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118668",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31205328860522025,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118668",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "36118662"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11842993",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24368305344024305,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11842993",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11842984"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "327307556",
+        "attributes": {
+          "title": "Cose Della Vita (with Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19356058070647836,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/327307556",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "327307495"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1876430",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1188037667257426,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1876430",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "1875788"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11843378",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06430784947898513,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11843378",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11843210"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "11200151",
+        "attributes": {
+          "title": "Cose Della Vita (with Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36509305238723755,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11200151",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11200103"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "37008018",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2573800927324179,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/37008018",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "37008012"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "8870377",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22015782619423327,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/8870377",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "8632175"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "145804273",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19342723488807678,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/145804273",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "145804224"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14213926",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16377878170548674,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14213926",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "14213909"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              },
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "11200103",
+        "attributes": {
+          "title": "Tina Turner: The Platinum Collection",
+          "albumType": "ALBUM",
+          "releaseDate": "2009-02-23",
+          "copyright": {
+            "text": "© 2009 Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "11767233",
+        "attributes": {
+          "title": "Eros",
+          "albumType": "ALBUM",
+          "releaseDate": "1997-10-28",
+          "copyright": {
+            "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "11842984",
+        "attributes": {
+          "title": "Eros - Best Of",
+          "albumType": "ALBUM",
+          "releaseDate": "1997-10-28",
+          "copyright": {
+            "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "11843210",
+        "attributes": {
+          "title": "e2 (vol.1)",
+          "albumType": "ALBUM",
+          "releaseDate": "2007-11-13",
+          "copyright": {
+            "text": "this product (P) 2008 SONY BMG MUSIC ENTERTAINMENT (Netherlands) B.V."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "1232751",
+        "attributes": {
+          "title": "Eros",
+          "albumType": "ALBUM",
+          "releaseDate": "1997-10-28",
+          "copyright": {
+            "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "1403730",
+        "attributes": {
+          "title": "All The Best",
+          "albumType": "ALBUM",
+          "releaseDate": "2004-12-28",
+          "copyright": {
+            "text": "(C) 2004 EMI Records LtdThis label copy information is the subject of copyright protection. All rights reserved.(C) 2004 EMI Records Ltd"
+          },
+          "mediaTags": []
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "14213909",
+        "attributes": {
+          "title": "Knuffelrock 2011",
+          "albumType": "ALBUM",
+          "releaseDate": "2011-01-28",
+          "copyright": {
+            "text": "This compilation (P) 2011 Sony Music Entertainment Netherlands BV"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "145804224",
+        "attributes": {
+          "title": "TOP 40 HITDOSSIER - Zomer (Summer Top 100)",
+          "albumType": "ALBUM",
+          "releaseDate": "2020-06-19",
+          "copyright": {
+            "text": "This compilation (P) 2020 Sony Music Entertainment Netherlands B.V."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "1489927",
+        "attributes": {
+          "title": "Open Arms",
+          "albumType": "SINGLE",
+          "releaseDate": "2004-12-14",
+          "copyright": {
+            "text": "© 2004 Parlophone Records Ltd, a Warner Music Group Company"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "16894529",
+        "attributes": {
+          "title": "E2",
+          "albumType": "ALBUM",
+          "releaseDate": "2007-11-13",
+          "copyright": {
+            "text": "this product (P) 2007 SONY MUSIC ENTERTAINMENT (Netherlands) B.V."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "1875788",
+        "attributes": {
+          "title": "Eros/Special Italian Edition",
+          "albumType": "ALBUM",
+          "releaseDate": "1997-10-28",
+          "copyright": {
+            "text": "(P)  1993 -1996 - 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "23091",
+        "attributes": {
+          "title": "Eros - Best Of",
+          "albumType": "ALBUM",
+          "releaseDate": "1997-10-28",
+          "copyright": {
+            "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "327307495",
+        "attributes": {
+          "title": "Queen Of Rock 'n' Roll",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-11-24",
+          "copyright": {
+            "text": "© 2023 Parlophone Records Limited"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "9214"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "36118662",
+        "attributes": {
+          "title": "Eros 30 (Deluxe Version)",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-10-27",
+          "copyright": {
+            "text": "This product (P) 2014 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "Deluxe Version"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "37008012",
+        "attributes": {
+          "title": "Eros 30 (The Dutch Collection)",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-10-27",
+          "copyright": {
+            "text": "This product (P) 2014 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "The Dutch Collection"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2843"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "8632175",
+        "attributes": {
+          "title": "Verdens Bedste Duetter",
+          "albumType": "ALBUM",
+          "releaseDate": "2016-08-12",
+          "copyright": {
+            "text": "(P) 2011 Sony Music Entertainment Denmark A/S"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2843",
+        "attributes": {
+          "name": "Eros Ramazzotti"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "9214",
+        "attributes": {
+          "name": "Tina Turner"
+        }
+      }
+    ]
+  }
+}

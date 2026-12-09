@@ -1,0 +1,2097 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Matia Bazar",
+    "title": "Ti sento"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "B0rcSajEI5NmNemck5EoPxYNP073Wt50KxPBFKkiCsrMaJ9CKMTJnwtmAx",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "14644058"
+              },
+              {
+                "type": "tracks",
+                "id": "319245658"
+              },
+              {
+                "type": "tracks",
+                "id": "102798853"
+              },
+              {
+                "type": "tracks",
+                "id": "196378082"
+              },
+              {
+                "type": "tracks",
+                "id": "99733618"
+              },
+              {
+                "type": "tracks",
+                "id": "6556878"
+              },
+              {
+                "type": "tracks",
+                "id": "228028909"
+              },
+              {
+                "type": "tracks",
+                "id": "102852293"
+              },
+              {
+                "type": "tracks",
+                "id": "99793720"
+              },
+              {
+                "type": "tracks",
+                "id": "2887575"
+              },
+              {
+                "type": "tracks",
+                "id": "6557222"
+              },
+              {
+                "type": "tracks",
+                "id": "14644060"
+              },
+              {
+                "type": "tracks",
+                "id": "362107062"
+              },
+              {
+                "type": "tracks",
+                "id": "24978207"
+              },
+              {
+                "type": "tracks",
+                "id": "293653470"
+              },
+              {
+                "type": "tracks",
+                "id": "218456593"
+              },
+              {
+                "type": "tracks",
+                "id": "564595044"
+              },
+              {
+                "type": "tracks",
+                "id": "157997412"
+              },
+              {
+                "type": "tracks",
+                "id": "6557217"
+              },
+              {
+                "type": "tracks",
+                "id": "6556873"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/B0rcSajEI5NmNemck5EoPxYNP073Wt50KxPBFKkiCsrMaJ9CKMTJnwtmAx/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "102798853",
+        "attributes": {
+          "title": "Ti Sento",
+          "isrc": "ITC220700007",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Bazar Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14383426029494653,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/102798853",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "102852293",
+        "attributes": {
+          "title": "Ti Sento",
+          "version": "Live",
+          "isrc": "ITC221400007",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Bazar Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21003604147928,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/102852293",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14644058",
+        "attributes": {
+          "title": "Ti Sento",
+          "isrc": "ITPOO9800109",
+          "duration": "PT4M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1998 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5241785458322402,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14644058",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14644060",
+        "attributes": {
+          "title": "Solo Tu",
+          "version": "Remaster 1998",
+          "isrc": "ITPOO9800027",
+          "duration": "PT3M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1998 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.38390081938433435,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14644060",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "157997412",
+        "attributes": {
+          "title": "Ti Sento (Originally Performed by Matia Bazar)",
+          "version": "Karaoke",
+          "isrc": "DEAR42052187",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "KaraokeTop"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12289673580023334,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/157997412",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "196378082",
+        "attributes": {
+          "title": "Ti Sento",
+          "isrc": "IT8009504770",
+          "duration": "PT4M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472107434646057,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/196378082",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218456593",
+        "attributes": {
+          "title": "Ti sento (Originally Performed By Matia Bazar)",
+          "isrc": "ITE019904548",
+          "duration": "PT4M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 Nar International"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10399473458528519,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218456593",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "228028909",
+        "attributes": {
+          "title": "Ti sento",
+          "isrc": "ITPT82200010",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 DME srl distributed by ADA Music Italy"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06470470605169346,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/228028909",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "24978207",
+        "attributes": {
+          "title": "Ti Sento (As Made Famous by Matia Bazar)",
+          "isrc": "GRHR11275410",
+          "duration": "PT4M9S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 Karaoke Experts"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09409339725971222,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/24978207",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2887575",
+        "attributes": {
+          "title": "I Feel You (Ti Sento)",
+          "version": "1998 Digital Remaster",
+          "isrc": "ITPOO0100001",
+          "duration": "PT4M18S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1998 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06470470605169346,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2887575",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "293653470",
+        "attributes": {
+          "title": "Ti Sento",
+          "isrc": "TCAHB2392643",
+          "duration": "PT4M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2023 Hydronika"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04635532945394516,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/293653470",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "319245658",
+        "attributes": {
+          "title": "Ti Sento",
+          "isrc": "ITL012300067",
+          "duration": "PT3M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Time S.p.A. / Yellow Productions"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4749912686285205,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/319245658",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "362107062",
+        "attributes": {
+          "title": "Matia Bazar - Ti Sento (Edit Instrumental Mix)",
+          "isrc": "ITQ792410092",
+          "duration": "PT3M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2024 Express Musique"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17807177569049634,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/362107062",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "564595044",
+        "attributes": {
+          "title": "Ti sento from Matia Bazar  (RMX)",
+          "isrc": "QTA2S2627794",
+          "duration": "PT4M48S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "DJTOTO WORLD"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/564595044",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6556873",
+        "attributes": {
+          "title": "Esta Tarde... Que Tarde",
+          "version": "Remastered 2011",
+          "isrc": "ITD001100191",
+          "duration": "PT3M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2011 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17416898635413802,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6556873",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6556878",
+        "attributes": {
+          "title": "I Feel You (Ti Sento)",
+          "version": "Remastered 2011",
+          "isrc": "ITD001100185",
+          "duration": "PT6M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2011 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1212351565584769,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6556878",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6557217",
+        "attributes": {
+          "title": "Per Un'Ora D'Amore",
+          "version": "1991 Remaster",
+          "isrc": "ITD001100213",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1991 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3143815518235151,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6557217",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6557222",
+        "attributes": {
+          "title": "Stasera... Che Sera!",
+          "version": "1991 - Remaster",
+          "isrc": "ITD001100218",
+          "duration": "PT3M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1991 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.37132490184994654,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6557222",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "99733618",
+        "attributes": {
+          "title": "Ti Sento",
+          "isrc": "ITC220000010",
+          "duration": "PT4M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Bazar Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1013902529502551,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/99733618",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "99793720",
+        "attributes": {
+          "title": "Ti Sento",
+          "version": "Live",
+          "isrc": "ITC220200006",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Bazar Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1603705883026123,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/99793720",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "102798853",
+          "attributes": {
+            "title": "Ti Sento",
+            "isrc": "ITC220700007",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Bazar Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14383426029494653,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/102798853",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "102798846"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "102852293",
+          "attributes": {
+            "title": "Ti Sento",
+            "version": "Live",
+            "isrc": "ITC221400007",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Bazar Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21003604147928,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/102852293",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "102852286"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "14644058",
+          "attributes": {
+            "title": "Ti Sento",
+            "isrc": "ITPOO9800109",
+            "duration": "PT4M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1998 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5241785458322402,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/14644058",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "14644057"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "14644060",
+          "attributes": {
+            "title": "Solo Tu",
+            "version": "Remaster 1998",
+            "isrc": "ITPOO9800027",
+            "duration": "PT3M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1998 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.38390081938433435,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/14644060",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "14644057"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "157997412",
+          "attributes": {
+            "title": "Ti Sento (Originally Performed by Matia Bazar)",
+            "version": "Karaoke",
+            "isrc": "DEAR42052187",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "KaraokeTop"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12289673580023334,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/157997412",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "157997406"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8530495"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "196378082",
+          "attributes": {
+            "title": "Ti Sento",
+            "isrc": "IT8009504770",
+            "duration": "PT4M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472107434646057,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/196378082",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "196378034"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218456593",
+          "attributes": {
+            "title": "Ti sento (Originally Performed By Matia Bazar)",
+            "isrc": "ITE019904548",
+            "duration": "PT4M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 Nar International"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10399473458528519,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218456593",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218456585"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "228028909",
+          "attributes": {
+            "title": "Ti sento",
+            "isrc": "ITPT82200010",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 DME srl distributed by ADA Music Italy"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06470470605169346,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/228028909",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "228028899"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "24978207",
+          "attributes": {
+            "title": "Ti Sento (As Made Famous by Matia Bazar)",
+            "isrc": "GRHR11275410",
+            "duration": "PT4M9S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 Karaoke Experts"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09409339725971222,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/24978207",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "24978197"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2887575",
+          "attributes": {
+            "title": "I Feel You (Ti Sento)",
+            "version": "1998 Digital Remaster",
+            "isrc": "ITPOO0100001",
+            "duration": "PT4M18S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1998 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06470470605169346,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2887575",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2887530"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "293653470",
+          "attributes": {
+            "title": "Ti Sento",
+            "isrc": "TCAHB2392643",
+            "duration": "PT4M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2023 Hydronika"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04635532945394516,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/293653470",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "293653464"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8191980"
+                },
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "319245658",
+          "attributes": {
+            "title": "Ti Sento",
+            "isrc": "ITL012300067",
+            "duration": "PT3M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Time S.p.A. / Yellow Productions"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4749912686285205,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/319245658",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "319245657"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16056"
+                },
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                },
+                {
+                  "type": "artists",
+                  "id": "3527722"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "362107062",
+          "attributes": {
+            "title": "Matia Bazar - Ti Sento (Edit Instrumental Mix)",
+            "isrc": "ITQ792410092",
+            "duration": "PT3M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2024 Express Musique"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17807177569049634,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/362107062",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "362107053"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6272775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "564595044",
+          "attributes": {
+            "title": "Ti sento from Matia Bazar  (RMX)",
+            "isrc": "QTA2S2627794",
+            "duration": "PT4M48S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "DJTOTO WORLD"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/564595044",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "564595042"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "40752047"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6556873",
+          "attributes": {
+            "title": "Esta Tarde... Que Tarde",
+            "version": "Remastered 2011",
+            "isrc": "ITD001100191",
+            "duration": "PT3M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2011 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17416898635413802,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6556873",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6556843"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6556878",
+          "attributes": {
+            "title": "I Feel You (Ti Sento)",
+            "version": "Remastered 2011",
+            "isrc": "ITD001100185",
+            "duration": "PT6M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2011 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1212351565584769,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6556878",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6556843"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6557217",
+          "attributes": {
+            "title": "Per Un'Ora D'Amore",
+            "version": "1991 Remaster",
+            "isrc": "ITD001100213",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1991 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3143815518235151,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6557217",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6557216"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6557222",
+          "attributes": {
+            "title": "Stasera... Che Sera!",
+            "version": "1991 - Remaster",
+            "isrc": "ITD001100218",
+            "duration": "PT3M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1991 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.37132490184994654,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6557222",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6557216"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "99733618",
+          "attributes": {
+            "title": "Ti Sento",
+            "isrc": "ITC220000010",
+            "duration": "PT4M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Bazar Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1013902529502551,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/99733618",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "99733606"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "99793720",
+          "attributes": {
+            "title": "Ti Sento",
+            "version": "Live",
+            "isrc": "ITC220200006",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Bazar Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1603705883026123,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/99793720",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "99793714"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "102798846",
+          "attributes": {
+            "title": "One Two Three Four (Vol 1)",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-10-03",
+            "copyright": {
+              "text": "Bazar Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "102852286",
+          "attributes": {
+            "title": "Matia Bazar 40th Anniversary Celebration (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-03-31",
+            "copyright": {
+              "text": "Bazar Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "14644057",
+          "attributes": {
+            "title": "Essential (1998 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-04-30",
+            "copyright": {
+              "text": "© 2012 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "1998 Remaster"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "157997406",
+          "attributes": {
+            "title": "Karaoketop Collection, Vol. 39 (Karaoke Versions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-09-29",
+            "copyright": {
+              "text": "KaraokeTop"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Karaoke Versions"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8530495"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "196378034",
+          "attributes": {
+            "title": "Italian Best Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-09-05",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218456585",
+          "attributes": {
+            "title": "Basi Musicali: Matia Bazar (Backing Tracks)",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-07-31",
+            "copyright": {
+              "text": "© 2010 Nar International"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "228028899",
+          "attributes": {
+            "title": "The Best of",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-05-13",
+            "copyright": {
+              "text": "© 2022 DME srl distributed by ADA Music Italy"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "24978197",
+          "attributes": {
+            "title": "Karaoke Disco Italia – La Febbre del Sabato",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-04-06",
+            "copyright": {
+              "text": "(C) 2012 Karaoke Experts"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4148446"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2887530",
+          "attributes": {
+            "title": "The Platinum Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-01-01",
+            "copyright": {
+              "text": "© 2007 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "293653464",
+          "attributes": {
+            "title": "Alberi Dai Muri",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-10-21",
+            "copyright": {
+              "text": "2023 Hydronika"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8191980"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "319245657",
+          "attributes": {
+            "title": "Ti Sento",
+            "albumType": "SINGLE",
+            "releaseDate": "2023-10-27",
+            "copyright": {
+              "text": "Time S.p.A. / Yellow Productions"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16056"
+                },
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                },
+                {
+                  "type": "artists",
+                  "id": "3527722"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "362107053",
+          "attributes": {
+            "title": "Sing The Top Italian Hits 2024 (Special Instrumental Versions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-05-04",
+            "copyright": {
+              "text": "2024 Express Musique"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6272775"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "564595042",
+          "attributes": {
+            "title": "Ti sento from Matia Bazar  (RMX)",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-09-25",
+            "copyright": {
+              "text": "DJTOTO WORLD"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "40752047"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "6556843",
+          "attributes": {
+            "title": "Fantasia: Best & Rarities",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-05-02",
+            "copyright": {
+              "text": "© 2011 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "6557216",
+          "attributes": {
+            "title": "Matia Bazar 1 (1991 Remaster)",
+            "albumType": "ALBUM",
+            "releaseDate": "1976-01-01",
+            "copyright": {
+              "text": "© 1991 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "99733606",
+          "attributes": {
+            "title": "Brivido Caldo",
+            "albumType": "ALBUM",
+            "releaseDate": "2000-01-01",
+            "copyright": {
+              "text": "Bazar Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "99793714",
+          "attributes": {
+            "title": "Messaggi dal Vivo (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2002-04-23",
+            "copyright": {
+              "text": "Bazar Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3506170"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16056",
+          "attributes": {
+            "name": "Bob Sinclar"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3506170",
+          "attributes": {
+            "name": "Matia Bazar"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3527722",
+          "attributes": {
+            "name": "Antonella Ruggiero"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "40752047",
+          "attributes": {
+            "name": "DJTOTO"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4148446",
+          "attributes": {
+            "name": "Karaoke Experts Band"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4626539",
+          "attributes": {
+            "name": "ALTA MAREA"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6272775",
+          "attributes": {
+            "name": "Kar Vogue"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8191980",
+          "attributes": {
+            "name": "Hydronika"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8530495",
+          "attributes": {
+            "name": "Karaoketop"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "102798853",
+        "attributes": {
+          "title": "Ti Sento",
+          "isrc": "ITC220700007",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Bazar Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14383426029494653,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/102798853",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "102798846"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3506170"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "102798846",
+        "attributes": {
+          "title": "One Two Three Four (Vol 1)",
+          "albumType": "ALBUM",
+          "releaseDate": "2007-10-03",
+          "copyright": {
+            "text": "Bazar Music"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3506170"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3506170",
+        "attributes": {
+          "name": "Matia Bazar"
+        }
+      }
+    ]
+  }
+}

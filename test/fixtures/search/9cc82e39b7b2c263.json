@@ -1,0 +1,2481 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Space",
+    "title": "Just Blue"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "24HkRueBIna5BSbvCCwQjzAiQ5lpg35kiam2ZowXqPvKNLYO5",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "392511253"
+              },
+              {
+                "type": "tracks",
+                "id": "560065992"
+              },
+              {
+                "type": "tracks",
+                "id": "524301536"
+              },
+              {
+                "type": "tracks",
+                "id": "402513252"
+              },
+              {
+                "type": "tracks",
+                "id": "86139020"
+              },
+              {
+                "type": "tracks",
+                "id": "402585749"
+              },
+              {
+                "type": "tracks",
+                "id": "51486279"
+              },
+              {
+                "type": "tracks",
+                "id": "11343643"
+              },
+              {
+                "type": "tracks",
+                "id": "54512670"
+              },
+              {
+                "type": "tracks",
+                "id": "308030664"
+              },
+              {
+                "type": "tracks",
+                "id": "20132491"
+              },
+              {
+                "type": "tracks",
+                "id": "19297569"
+              },
+              {
+                "type": "tracks",
+                "id": "19920269"
+              },
+              {
+                "type": "tracks",
+                "id": "387101777"
+              },
+              {
+                "type": "tracks",
+                "id": "375799347"
+              },
+              {
+                "type": "tracks",
+                "id": "1408803"
+              },
+              {
+                "type": "tracks",
+                "id": "561062277"
+              },
+              {
+                "type": "tracks",
+                "id": "458074754"
+              },
+              {
+                "type": "tracks",
+                "id": "502945963"
+              },
+              {
+                "type": "tracks",
+                "id": "214197359"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/24HkRueBIna5BSbvCCwQjzAiQ5lpg35kiam2ZowXqPvKNLYO5/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "11343643",
+        "attributes": {
+          "title": "Just Like Tom Thumb's Blues",
+          "isrc": "USSM19922502",
+          "duration": "PT5M32S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Originally released 1965. All rights reserved by Columbia Records, a division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6529198413971833,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11343643",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1408803",
+        "attributes": {
+          "title": "Just A Blues",
+          "isrc": "USBN29400396",
+          "duration": "PT3M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 Blue Note Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24384249262534655,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1408803",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "19297569",
+        "attributes": {
+          "title": "Spaceship Coupe",
+          "isrc": "USRC11300064",
+          "duration": "PT7M17S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2013 RCA Records, a division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.49434086767070234,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/19297569",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "19920269",
+        "attributes": {
+          "title": "Just Like Tom Thumb's Blues",
+          "isrc": "USRC11100708",
+          "duration": "PT4M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Originally released 1969. All rights reserved by RCA Records, a division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.49504671746351764,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/19920269",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "20132491",
+        "attributes": {
+          "title": "Space Blue",
+          "isrc": "US29V0426408",
+          "duration": "PT1M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2000 Revega Music Company (ASCAP)"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11848746901755527,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/20132491",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "214197359",
+        "attributes": {
+          "title": "Just Blue",
+          "isrc": "CAN110701914",
+          "duration": "PT4M4S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Nettwerk Productions"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14327904838207517,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/214197359",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "308030664",
+        "attributes": {
+          "title": "Just Space for a Moment",
+          "isrc": "PL71Z2354641",
+          "duration": "PT1M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2023 OCT"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09409339725971222,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/308030664",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "375799347",
+        "attributes": {
+          "title": "Evil Ways (Justice Mix)",
+          "isrc": "TCABI1214296",
+          "duration": "PT3M27S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2012 The Extreme Music Library Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.42013912700799594,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/375799347",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "387101777",
+        "attributes": {
+          "title": "Just Like Tom Thumb's Blues (Live at Madison Square Garden, New York City, NY - January 30, 1974)",
+          "isrc": "USSM12402630",
+          "duration": "PT5M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2024 Columbia Records, a division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3299735752653147,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/387101777",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "392511253",
+        "attributes": {
+          "title": "Just Blue",
+          "isrc": "GBPUP0915220",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2506782959620033,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/392511253",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "402513252",
+        "attributes": {
+          "title": "Just Blue",
+          "isrc": "GBPUP0915243",
+          "duration": "PT4M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/402513252",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "402585749",
+        "attributes": {
+          "title": "Just Blue (Remix)",
+          "isrc": "RUB732067233",
+          "duration": "PT8M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2026 United Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.046362124383449554,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/402585749",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "458074754",
+        "attributes": {
+          "title": "It Just Don't Stop (Live at Blue Note NYC)",
+          "isrc": "USUYG1755780",
+          "duration": "PT3M30S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2025 Passyunk Productions LLC / EMPIRE"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15064228934368756,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/458074754",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "502945963",
+        "attributes": {
+          "title": "Harlem River Blues",
+          "isrc": "USA361017801",
+          "duration": "PT2M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2010 Bloodshot Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.46165250210968767,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/502945963",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "51486279",
+        "attributes": {
+          "title": "Space Song",
+          "isrc": "USSUB1512203",
+          "duration": "PT5M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Bella Union"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8506863641306224,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/51486279",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "524301536",
+        "attributes": {
+          "title": "Just Blue",
+          "version": "Ichisan's Quatro Diversion",
+          "isrc": "GBPUP0915261",
+          "duration": "PT7M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2009 Nang"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11812563616534302,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/524301536",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "54512670",
+        "attributes": {
+          "title": "Spaceship",
+          "isrc": "NLD141500007",
+          "duration": "PT3M23S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2015 Mockingjay Music Limited exclusively licensed to Epic Amsterdam, a division of Sony Music Entertainment Netherlands B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4230840659621947,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/54512670",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "560065992",
+        "attributes": {
+          "title": "Just Blue",
+          "isrc": "GBPUP0915220",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12416595334405708,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/560065992",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "561062277",
+        "attributes": {
+          "title": "Space",
+          "isrc": "GBCAD2501643",
+          "duration": "PT3M8S",
+          "mediaTags": [
+            "DOLBY_ATMOS",
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2026 Ludo Studio"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4950363684087574,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/561062277",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "86139020",
+        "attributes": {
+          "title": "Just Blue Space",
+          "isrc": "QZ5CV1786794",
+          "duration": "PT3M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Rehegoo Music Edition"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12525183920564992,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/86139020",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "11343643",
+          "attributes": {
+            "title": "Just Like Tom Thumb's Blues",
+            "isrc": "USSM19922502",
+            "duration": "PT5M32S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Originally released 1965. All rights reserved by Columbia Records, a division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6529198413971833,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11343643",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11343637"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "80"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1408803",
+          "attributes": {
+            "title": "Just A Blues",
+            "isrc": "USBN29400396",
+            "duration": "PT3M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 Blue Note Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24384249262534655,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1408803",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1408801"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9190"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "19297569",
+          "attributes": {
+            "title": "Spaceship Coupe",
+            "isrc": "USRC11300064",
+            "duration": "PT7M17S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2013 RCA Records, a division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.49434086767070234,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/19297569",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "19297563"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1569"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "19920269",
+          "attributes": {
+            "title": "Just Like Tom Thumb's Blues",
+            "isrc": "USRC11100708",
+            "duration": "PT4M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Originally released 1969. All rights reserved by RCA Records, a division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.49504671746351764,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/19920269",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "19920261"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1684"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "20132491",
+          "attributes": {
+            "title": "Space Blue",
+            "isrc": "US29V0426408",
+            "duration": "PT1M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2000 Revega Music Company (ASCAP)"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11848746901755527,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/20132491",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "20132483"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10258"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "214197359",
+          "attributes": {
+            "title": "Just Blue",
+            "isrc": "CAN110701914",
+            "duration": "PT4M4S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Nettwerk Productions"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14327904838207517,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/214197359",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "214197348"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "62271"
+                },
+                {
+                  "type": "artists",
+                  "id": "6165670"
+                },
+                {
+                  "type": "artists",
+                  "id": "8774486"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "308030664",
+          "attributes": {
+            "title": "Just Space for a Moment",
+            "isrc": "PL71Z2354641",
+            "duration": "PT1M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2023 OCT"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09409339725971222,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/308030664",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "308030648"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "34500837"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "375799347",
+          "attributes": {
+            "title": "Evil Ways (Justice Mix)",
+            "isrc": "TCABI1214296",
+            "duration": "PT3M27S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2012 The Extreme Music Library Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.42013912700799594,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/375799347",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "375799346"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3784235"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "387101777",
+          "attributes": {
+            "title": "Just Like Tom Thumb's Blues (Live at Madison Square Garden, New York City, NY - January 30, 1974)",
+            "isrc": "USSM12402630",
+            "duration": "PT5M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2024 Columbia Records, a division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3299735752653147,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/387101777",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "387101773"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "80"
+                },
+                {
+                  "type": "artists",
+                  "id": "135"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "392511253",
+          "attributes": {
+            "title": "Just Blue",
+            "isrc": "GBPUP0915220",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2506782959620033,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/392511253",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "392511249"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "402513252",
+          "attributes": {
+            "title": "Just Blue",
+            "isrc": "GBPUP0915243",
+            "duration": "PT4M33S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/402513252",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "402513249"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "402585749",
+          "attributes": {
+            "title": "Just Blue (Remix)",
+            "isrc": "RUB732067233",
+            "duration": "PT8M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2026 United Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.046362124383449554,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/402585749",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "402585747"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "458074754",
+          "attributes": {
+            "title": "It Just Don't Stop (Live at Blue Note NYC)",
+            "isrc": "USUYG1755780",
+            "duration": "PT3M30S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2025 Passyunk Productions LLC / EMPIRE"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15064228934368756,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/458074754",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "458074745"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "24996"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "502945963",
+          "attributes": {
+            "title": "Harlem River Blues",
+            "isrc": "USA361017801",
+            "duration": "PT2M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2010 Bloodshot Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.46165250210968767,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/502945963",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "502945961"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3701221"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "51486279",
+          "attributes": {
+            "title": "Space Song",
+            "isrc": "USSUB1512203",
+            "duration": "PT5M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Bella Union"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8506863641306224,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/51486279",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "51486276"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3519311"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "524301536",
+          "attributes": {
+            "title": "Just Blue",
+            "version": "Ichisan's Quatro Diversion",
+            "isrc": "GBPUP0915261",
+            "duration": "PT7M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2009 Nang"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11812563616534302,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/524301536",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "524301534"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "54512670",
+          "attributes": {
+            "title": "Spaceship",
+            "isrc": "NLD141500007",
+            "duration": "PT3M23S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2015 Mockingjay Music Limited exclusively licensed to Epic Amsterdam, a division of Sony Music Entertainment Netherlands B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4230840659621947,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/54512670",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "54512669"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7414107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "560065992",
+          "attributes": {
+            "title": "Just Blue",
+            "isrc": "GBPUP0915220",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12416595334405708,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/560065992",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "560065983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "561062277",
+          "attributes": {
+            "title": "Space",
+            "isrc": "GBCAD2501643",
+            "duration": "PT3M8S",
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2026 Ludo Studio"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4950363684087574,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/561062277",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "561062159"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "36075603"
+                },
+                {
+                  "type": "artists",
+                  "id": "20695437"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "86139020",
+          "attributes": {
+            "title": "Just Blue Space",
+            "isrc": "QZ5CV1786794",
+            "duration": "PT3M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2018 Rehegoo Music Edition"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12525183920564992,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/86139020",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "86139002"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "79540195"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "11343637",
+          "attributes": {
+            "title": "Highway 61 Revisited",
+            "albumType": "ALBUM",
+            "releaseDate": "1965-08-30",
+            "copyright": {
+              "text": "Originally Released 1965 Sony Music Entertainment Inc."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "80"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1408801",
+          "attributes": {
+            "title": "Jacky Terrasson",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-01-01",
+            "copyright": {
+              "text": "© 1995 Blue Note Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9190"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "19297563",
+          "attributes": {
+            "title": "The 20/20 Experience (Deluxe Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-09-30",
+            "copyright": {
+              "text": "(P) 2013 RCA Records, a division of Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1569"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "19920261",
+          "attributes": {
+            "title": "To Love Somebody (Expanded Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "1969-01-01",
+            "copyright": {
+              "text": "(P) 1969 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "1684"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "20132483",
+          "attributes": {
+            "title": "Half Alive",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "2000 ROIR"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "10258"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "214197348",
+          "attributes": {
+            "title": "Hideaway",
+            "albumType": "ALBUM",
+            "releaseDate": "2008-04-22",
+            "copyright": {
+              "text": "Nettwerk Productions"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "62271"
+                },
+                {
+                  "type": "artists",
+                  "id": "6165670"
+                },
+                {
+                  "type": "artists",
+                  "id": "8774486"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "308030648",
+          "attributes": {
+            "title": "Comfortable Reading Music",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-08-04",
+            "copyright": {
+              "text": "2023 OCT"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "34500837"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "375799346",
+          "attributes": {
+            "title": "Dark Country",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-07-24",
+            "copyright": {
+              "text": "(C) 2012 The Extreme Music Library Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "387101773",
+          "attributes": {
+            "title": "The 1974 Live Recordings Sampler",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-09-20",
+            "copyright": {
+              "text": "(P) 2024 Columbia Records, a division of Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "80"
+                },
+                {
+                  "type": "artists",
+                  "id": "135"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "392511249",
+          "attributes": {
+            "title": "Just Blue",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "402513249",
+          "attributes": {
+            "title": "Best of Space",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-09-29",
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "402585747",
+          "attributes": {
+            "title": "Hidroponica",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-11-29",
+            "copyright": {
+              "text": "2026 United Music Group"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5418114"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "458074745",
+          "attributes": {
+            "title": "The Roots Come Alive Too: DYWM30 Live at Blue Note NYC",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-11-28",
+            "copyright": {
+              "text": "2025 Passyunk Productions LLC / EMPIRE"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "24996"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "502945961",
+          "attributes": {
+            "title": "Harlem River Blues",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-09-14",
+            "copyright": {
+              "text": "2010 Bloodshot Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3701221"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "51486276",
+          "attributes": {
+            "title": "Depression Cherry",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-08-28",
+            "copyright": {
+              "text": "Bella Union"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3519311"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "524301534",
+          "attributes": {
+            "title": "The Space Remixes Volume 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-11-08",
+            "copyright": {
+              "text": "2009 Nang"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "54512669",
+          "attributes": {
+            "title": "Spaceship",
+            "albumType": "SINGLE",
+            "releaseDate": "2016-01-08",
+            "copyright": {
+              "text": "(P) 2015 Mockingjay Music Limited exclusively licensed to Epic Amsterdam, a division of Sony Music Entertainment Netherlands B.V."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7414107"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "560065983",
+          "attributes": {
+            "title": "The Art Of Space Disco (1977-1978)",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-10-16",
+            "copyright": {
+              "text": "Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "561062159",
+          "attributes": {
+            "title": "The Bluey Album Collection",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-11-20",
+            "copyright": {
+              "text": "(C) 2026 Ludo Studio"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "36075603"
+                },
+                {
+                  "type": "artists",
+                  "id": "20695437"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "86139002",
+          "attributes": {
+            "title": "Mantra Buzzing",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-03-22",
+            "copyright": {
+              "text": "2018 Rehegoo Music Edition"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "79547906"
+                },
+                {
+                  "type": "artists",
+                  "id": "69133051"
+                },
+                {
+                  "type": "artists",
+                  "id": "74673040"
+                },
+                {
+                  "type": "artists",
+                  "id": "79548798"
+                },
+                {
+                  "type": "artists",
+                  "id": "9036278"
+                },
+                {
+                  "type": "artists",
+                  "id": "79548102"
+                },
+                {
+                  "type": "artists",
+                  "id": "9425175"
+                },
+                {
+                  "type": "artists",
+                  "id": "79547837"
+                },
+                {
+                  "type": "artists",
+                  "id": "9645810"
+                },
+                {
+                  "type": "artists",
+                  "id": "79551535"
+                },
+                {
+                  "type": "artists",
+                  "id": "79551432"
+                },
+                {
+                  "type": "artists",
+                  "id": "79551536"
+                },
+                {
+                  "type": "artists",
+                  "id": "79551490"
+                },
+                {
+                  "type": "artists",
+                  "id": "8763800"
+                },
+                {
+                  "type": "artists",
+                  "id": "79548186"
+                },
+                {
+                  "type": "artists",
+                  "id": "79547965"
+                },
+                {
+                  "type": "artists",
+                  "id": "79540195"
+                },
+                {
+                  "type": "artists",
+                  "id": "79548166"
+                },
+                {
+                  "type": "artists",
+                  "id": "79551367"
+                },
+                {
+                  "type": "artists",
+                  "id": "9326908"
+                }
+              ],
+              "links": {
+                "next": "/albums/86139002/relationships/artists?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+              }
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10258",
+          "attributes": {
+            "name": "suicide"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "135",
+          "attributes": {
+            "name": "The Band"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "1569",
+          "attributes": {
+            "name": "Justin Timberlake"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "1684",
+          "attributes": {
+            "name": "NINA SIMONE"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "20695437",
+          "attributes": {
+            "name": "Joff Bush"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "24996",
+          "attributes": {
+            "name": "The Roots"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "34500837",
+          "attributes": {
+            "name": "Blue Juice Chill"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3519311",
+          "attributes": {
+            "name": "Beach House"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "36075603",
+          "attributes": {
+            "name": "Bluey"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3634238",
+          "attributes": {
+            "name": "Space"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3701221",
+          "attributes": {
+            "name": "Justin Townes Earle"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3784235",
+          "attributes": {
+            "name": "Blues Saraceno"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5418114",
+          "attributes": {
+            "name": "Voron Light"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6165670",
+          "attributes": {
+            "name": "Deb Talan"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "62271",
+          "attributes": {
+            "name": "The Weepies"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "69133051",
+          "attributes": {
+            "name": "Selene Noor"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7414107",
+          "attributes": {
+            "name": "Comet Blue"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "74673040",
+          "attributes": {
+            "name": "Faye Willowen"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79540195",
+          "attributes": {
+            "name": "Reed Northwood"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79547837",
+          "attributes": {
+            "name": "Ezra Northbourne"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79547906",
+          "attributes": {
+            "name": "Elena Lakemont"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79547965",
+          "attributes": {
+            "name": "Micah Northside"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79548102",
+          "attributes": {
+            "name": "Vivian Birchcroft"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79548166",
+          "attributes": {
+            "name": "Ophelia Snowbourne"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79548186",
+          "attributes": {
+            "name": "Eleanor Eastwick"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79548798",
+          "attributes": {
+            "name": "Elise Dawndale"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79551367",
+          "attributes": {
+            "name": "Finn Cliffmere"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79551432",
+          "attributes": {
+            "name": "Georgia Ravenworth"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79551490",
+          "attributes": {
+            "name": "Maya Greenmere"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79551535",
+          "attributes": {
+            "name": "Quinn Cliffford"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "79551536",
+          "attributes": {
+            "name": "Asha Hawthorngrove"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "80",
+          "attributes": {
+            "name": "Bob Dylan"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8763800",
+          "attributes": {
+            "name": "Lynn Samadhi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8774486",
+          "attributes": {
+            "name": "Steve Tannen"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9036278",
+          "attributes": {
+            "name": "James Kenneth"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9190",
+          "attributes": {
+            "name": "Jacky Terrasson"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9326908",
+          "attributes": {
+            "name": "Janis Gandoff"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9425175",
+          "attributes": {
+            "name": "Ali Dhyana"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9645810",
+          "attributes": {
+            "name": "Craig Peruss"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "11343643",
+        "attributes": {
+          "title": "Just Like Tom Thumb's Blues",
+          "isrc": "USSM19922502",
+          "duration": "PT5M32S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Originally released 1965. All rights reserved by Columbia Records, a division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6529198413971833,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11343643",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11343637"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "80"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "11343637",
+        "attributes": {
+          "title": "Highway 61 Revisited",
+          "albumType": "ALBUM",
+          "releaseDate": "1965-08-30",
+          "copyright": {
+            "text": "Originally Released 1965 Sony Music Entertainment Inc."
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "80"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "80",
+        "attributes": {
+          "name": "Bob Dylan"
+        }
+      }
+    ]
+  }
+}

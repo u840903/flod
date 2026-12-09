@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "headers": {},
+  "body": {
+    "data": {
+      "type": "users",
+      "id": "USER",
+      "attributes": {
+        "country": "XX"
+      }
+    }
+  }
+}

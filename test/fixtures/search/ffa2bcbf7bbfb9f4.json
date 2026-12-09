@@ -1,0 +1,1818 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Jean-Jacques Perrey",
+    "title": "E.V.A."
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "pdN4i1Rfewiqkc41wMOXJL88JMRq913XPTYZDWVrcFCSkl7OoN8e3oIvxtEPz38",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "3404363"
+              },
+              {
+                "type": "tracks",
+                "id": "413537744"
+              },
+              {
+                "type": "tracks",
+                "id": "3405832"
+              },
+              {
+                "type": "tracks",
+                "id": "3404368"
+              },
+              {
+                "type": "tracks",
+                "id": "431317237"
+              },
+              {
+                "type": "tracks",
+                "id": "3405187"
+              },
+              {
+                "type": "tracks",
+                "id": "3405180"
+              },
+              {
+                "type": "tracks",
+                "id": "6214599"
+              },
+              {
+                "type": "tracks",
+                "id": "3404370"
+              },
+              {
+                "type": "tracks",
+                "id": "3404365"
+              },
+              {
+                "type": "tracks",
+                "id": "5949092"
+              },
+              {
+                "type": "tracks",
+                "id": "3405182"
+              },
+              {
+                "type": "tracks",
+                "id": "5949099"
+              },
+              {
+                "type": "tracks",
+                "id": "3404362"
+              },
+              {
+                "type": "tracks",
+                "id": "3404364"
+              },
+              {
+                "type": "tracks",
+                "id": "134452546"
+              },
+              {
+                "type": "tracks",
+                "id": "3404367"
+              },
+              {
+                "type": "tracks",
+                "id": "7997914"
+              },
+              {
+                "type": "tracks",
+                "id": "3405186"
+              },
+              {
+                "type": "tracks",
+                "id": "3405188"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/pdN4i1Rfewiqkc41wMOXJL88JMRq913XPTYZDWVrcFCSkl7OoN8e3oIvxtEPz38/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "134452546",
+        "attributes": {
+          "title": "Aérolithe Alpha",
+          "version": "Sky Stone",
+          "isrc": "USCXG2000252",
+          "duration": "PT1M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2020 JJP Archives"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2701564431190491,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/134452546",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3404362",
+        "attributes": {
+          "title": "Soul City",
+          "isrc": "USVG29652833",
+          "duration": "PT2M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30931900673765483,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3404362",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3404363",
+        "attributes": {
+          "title": "E.V.A.",
+          "isrc": "USVG29684467",
+          "duration": "PT3M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1970 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5121365472705776,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3404363",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3404364",
+        "attributes": {
+          "title": "The Rose And The Cross",
+          "isrc": "USVG29652835",
+          "duration": "PT2M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23062043618501787,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3404364",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3404365",
+        "attributes": {
+          "title": "Cat In The Night",
+          "isrc": "USVG29652836",
+          "duration": "PT3M34S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2852455205286079,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3404365",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3404367",
+        "attributes": {
+          "title": "Moog Indigo",
+          "isrc": "USVG29652838",
+          "duration": "PT2M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26149260350853415,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3404367",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3404368",
+        "attributes": {
+          "title": "Gossipo Perpetuo",
+          "isrc": "USVG29652839",
+          "duration": "PT2M9S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4554621075339551,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3404368",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3404370",
+        "attributes": {
+          "title": "The Elephant Never Forgets",
+          "isrc": "USVG29652841",
+          "duration": "PT2M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31589887251952176,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3404370",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3405180",
+        "attributes": {
+          "title": "The Little Ships",
+          "isrc": "USVG29652748",
+          "duration": "PT2M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.39009282671550993,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3405180",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3405182",
+        "attributes": {
+          "title": "The Mexican Cactus",
+          "isrc": "USVG29652750",
+          "duration": "PT2M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.25823766714446506,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3405182",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3405186",
+        "attributes": {
+          "title": "Frere Jean Jacques",
+          "isrc": "USVG29652754",
+          "duration": "PT2M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17417269274457367,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3405186",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3405187",
+        "attributes": {
+          "title": "Brazilian Flower",
+          "isrc": "USVG29652755",
+          "duration": "PT1M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4339495964882872,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3405187",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3405188",
+        "attributes": {
+          "title": "In The Heart Of A Rose",
+          "isrc": "USVG29652756",
+          "duration": "PT2M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2595422107167971,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3405188",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3405832",
+        "attributes": {
+          "title": "E.V.A.",
+          "isrc": "USVG29752834",
+          "duration": "PT3M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2016 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22882265368281715,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3405832",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "413537744",
+        "attributes": {
+          "title": "E.V.A.",
+          "isrc": "USC4R1601518",
+          "duration": "PT3M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1970 Craft Recordings, Distributed by Concord."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2627986669540405,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/413537744",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "431317237",
+        "attributes": {
+          "title": "E.V.A.",
+          "isrc": "USVG29752834",
+          "duration": "PT3M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2016 Vanguard Records, a Welk Music Group Company"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04709029814574942,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/431317237",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "5949092",
+        "attributes": {
+          "title": "Edith Von Aachenburg",
+          "isrc": "USOEG0683804",
+          "duration": "PT3M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "accessType": "PUBLIC",
+          "popularity": 0.1370583999074669,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/5949092",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "5949099",
+        "attributes": {
+          "title": "Chicken on the Rocks",
+          "isrc": "USOEG0683811",
+          "duration": "PT2M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "accessType": "PUBLIC",
+          "popularity": 0.381933286303051,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/5949099",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6214599",
+        "attributes": {
+          "title": "Frere Jacques",
+          "isrc": "GBDRC0706405",
+          "duration": "PT4M12S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2007 Lo Recordings"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22380158311316725,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6214599",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "7997914",
+        "attributes": {
+          "title": "Agent 29's Escape",
+          "isrc": "USOEG0885011",
+          "duration": "PT3M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C) 2008 Oglio Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0640492259794608,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/7997914",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "134452546",
+          "attributes": {
+            "title": "Aérolithe Alpha",
+            "version": "Sky Stone",
+            "isrc": "USCXG2000252",
+            "duration": "PT1M33S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2020 JJP Archives"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2701564431190491,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/134452546",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "134452544"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3404362",
+          "attributes": {
+            "title": "Soul City",
+            "isrc": "USVG29652833",
+            "duration": "PT2M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.30931900673765483,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3404362",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3404361"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3404363",
+          "attributes": {
+            "title": "E.V.A.",
+            "isrc": "USVG29684467",
+            "duration": "PT3M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1970 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5121365472705776,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3404363",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3404361"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3404364",
+          "attributes": {
+            "title": "The Rose And The Cross",
+            "isrc": "USVG29652835",
+            "duration": "PT2M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23062043618501787,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3404364",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3404361"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3404365",
+          "attributes": {
+            "title": "Cat In The Night",
+            "isrc": "USVG29652836",
+            "duration": "PT3M34S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2852455205286079,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3404365",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3404361"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3404367",
+          "attributes": {
+            "title": "Moog Indigo",
+            "isrc": "USVG29652838",
+            "duration": "PT2M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26149260350853415,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3404367",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3404361"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3404368",
+          "attributes": {
+            "title": "Gossipo Perpetuo",
+            "isrc": "USVG29652839",
+            "duration": "PT2M9S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4554621075339551,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3404368",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3404361"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3404370",
+          "attributes": {
+            "title": "The Elephant Never Forgets",
+            "isrc": "USVG29652841",
+            "duration": "PT2M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.31589887251952176,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3404370",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3404361"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3405180",
+          "attributes": {
+            "title": "The Little Ships",
+            "isrc": "USVG29652748",
+            "duration": "PT2M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.39009282671550993,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3405180",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3405178"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3405182",
+          "attributes": {
+            "title": "The Mexican Cactus",
+            "isrc": "USVG29652750",
+            "duration": "PT2M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.25823766714446506,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3405182",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3405178"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3405186",
+          "attributes": {
+            "title": "Frere Jean Jacques",
+            "isrc": "USVG29652754",
+            "duration": "PT2M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17417269274457367,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3405186",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3405178"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3405187",
+          "attributes": {
+            "title": "Brazilian Flower",
+            "isrc": "USVG29652755",
+            "duration": "PT1M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4339495964882872,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3405187",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3405178"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3405188",
+          "attributes": {
+            "title": "In The Heart Of A Rose",
+            "isrc": "USVG29652756",
+            "duration": "PT2M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2595422107167971,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3405188",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3405178"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3405832",
+          "attributes": {
+            "title": "E.V.A.",
+            "isrc": "USVG29752834",
+            "duration": "PT3M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2016 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22882265368281715,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3405832",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3405831"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "413537744",
+          "attributes": {
+            "title": "E.V.A.",
+            "isrc": "USC4R1601518",
+            "duration": "PT3M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1970 Craft Recordings, Distributed by Concord."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2627986669540405,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/413537744",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "413537738"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "431317237",
+          "attributes": {
+            "title": "E.V.A.",
+            "isrc": "USVG29752834",
+            "duration": "PT3M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2016 Vanguard Records, a Welk Music Group Company"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04709029814574942,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/431317237",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "431317214"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "5949092",
+          "attributes": {
+            "title": "Edith Von Aachenburg",
+            "isrc": "USOEG0683804",
+            "duration": "PT3M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "accessType": "PUBLIC",
+            "popularity": 0.1370583999074669,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/5949092",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "5949088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                },
+                {
+                  "type": "artists",
+                  "id": "3872508"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "5949099",
+          "attributes": {
+            "title": "Chicken on the Rocks",
+            "isrc": "USOEG0683811",
+            "duration": "PT2M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "accessType": "PUBLIC",
+            "popularity": 0.381933286303051,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/5949099",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "5949088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                },
+                {
+                  "type": "artists",
+                  "id": "3872508"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6214599",
+          "attributes": {
+            "title": "Frere Jacques",
+            "isrc": "GBDRC0706405",
+            "duration": "PT4M12S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "2007 Lo Recordings"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22380158311316725,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6214599",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6214594"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3944443"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "7997914",
+          "attributes": {
+            "title": "Agent 29's Escape",
+            "isrc": "USOEG0885011",
+            "duration": "PT3M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C) 2008 Oglio Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0640492259794608,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/7997914",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "7997903"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                },
+                {
+                  "type": "artists",
+                  "id": "3872508"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "134452544",
+          "attributes": {
+            "title": "Moog Sensations",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-03-20",
+            "copyright": {
+              "text": "(C) 2020 JJP Archives"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3404361",
+          "attributes": {
+            "title": "Moog Indigo",
+            "albumType": "ALBUM",
+            "releaseDate": "1970-01-01",
+            "copyright": {
+              "text": "© 2006 Vanguard Records, a Welk Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3405178",
+          "attributes": {
+            "title": "Amazing Electronic Pop Sound Of",
+            "albumType": "ALBUM",
+            "releaseDate": "1968-01-01",
+            "copyright": {
+              "text": "© 2006 Vanguard Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3405831",
+          "attributes": {
+            "title": "Loose & Juicy",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-04-29",
+            "copyright": {
+              "text": "© 2007 Vanguard Records, a Welk Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "413537738",
+          "attributes": {
+            "title": "Jazz Dispensary & Fords Gin Present: The Negroni Sessions",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-01-31",
+            "copyright": {
+              "text": "© 2025 Craft Recordings, A Concord Label Group Release."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "431317214",
+          "attributes": {
+            "title": "Jazz Dispensary: Cosmic Stash",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-04-16",
+            "copyright": {
+              "text": "© 2016 Fantasy Records, A Concord Label Group Release."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "56974700"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "5949088",
+          "attributes": {
+            "title": "The Happy Electropop Music Machine",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-09-26",
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                },
+                {
+                  "type": "artists",
+                  "id": "3872508"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "6214594",
+          "attributes": {
+            "title": "Moog Acid",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-09-17",
+            "copyright": {
+              "text": "2007 Lo Recordings"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3944443"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "7997903",
+          "attributes": {
+            "title": "Destination Space",
+            "albumType": "ALBUM",
+            "releaseDate": "2008-09-23",
+            "copyright": {
+              "text": "(C) 2008 Oglio Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3661173"
+                },
+                {
+                  "type": "artists",
+                  "id": "3872508"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3661173",
+          "attributes": {
+            "name": "Jean Jacques Perrey"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3872508",
+          "attributes": {
+            "name": "Dana Countryman"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3944443",
+          "attributes": {
+            "name": "Jean Jaques Perrey & Luke Vibert"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "56974700",
+          "attributes": {
+            "name": "Jazz Dispensary"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "134452546",
+        "attributes": {
+          "title": "Aérolithe Alpha",
+          "version": "Sky Stone",
+          "isrc": "USCXG2000252",
+          "duration": "PT1M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2020 JJP Archives"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2701564431190491,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/134452546",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "134452544"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3661173"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "134452544",
+        "attributes": {
+          "title": "Moog Sensations",
+          "albumType": "ALBUM",
+          "releaseDate": "2020-03-20",
+          "copyright": {
+            "text": "(C) 2020 JJP Archives"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3661173"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3661173",
+        "attributes": {
+          "name": "Jean Jacques Perrey"
+        }
+      }
+    ]
+  }
+}

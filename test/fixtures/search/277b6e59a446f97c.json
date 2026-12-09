@@ -1,0 +1,2219 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Den Harrow",
+    "title": "Future Brain"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "CVKbT4Dxym7xH6JNieIXFp8FI3qLIZhR8zmcFYEgglpoixQjjJl7LrZXuolmkY",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "34980236"
+              },
+              {
+                "type": "tracks",
+                "id": "176576399"
+              },
+              {
+                "type": "tracks",
+                "id": "90083474"
+              },
+              {
+                "type": "tracks",
+                "id": "504184878"
+              },
+              {
+                "type": "tracks",
+                "id": "113548654"
+              },
+              {
+                "type": "tracks",
+                "id": "1410282"
+              },
+              {
+                "type": "tracks",
+                "id": "1410274"
+              },
+              {
+                "type": "tracks",
+                "id": "437059682"
+              },
+              {
+                "type": "tracks",
+                "id": "1410285"
+              },
+              {
+                "type": "tracks",
+                "id": "283137594"
+              },
+              {
+                "type": "tracks",
+                "id": "16023994"
+              },
+              {
+                "type": "tracks",
+                "id": "224006115"
+              },
+              {
+                "type": "tracks",
+                "id": "123174312"
+              },
+              {
+                "type": "tracks",
+                "id": "425658104"
+              },
+              {
+                "type": "tracks",
+                "id": "78361929"
+              },
+              {
+                "type": "tracks",
+                "id": "106694847"
+              },
+              {
+                "type": "tracks",
+                "id": "118475065"
+              },
+              {
+                "type": "tracks",
+                "id": "132088032"
+              },
+              {
+                "type": "tracks",
+                "id": "399171995"
+              },
+              {
+                "type": "tracks",
+                "id": "101543039"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/CVKbT4Dxym7xH6JNieIXFp8FI3qLIZhR8zmcFYEgglpoixQjjJl7LrZXuolmkY/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "101543039",
+        "attributes": {
+          "title": "Sunken Paths",
+          "isrc": "GBJU21900498",
+          "duration": "PT8M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Central Processing Unit"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34743355386935093,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/101543039",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "106694847",
+        "attributes": {
+          "title": "Win In The Flat World",
+          "isrc": "GBBPW1600117",
+          "duration": "PT4M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Warp Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.36332519545624337,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/106694847",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "113548654",
+        "attributes": {
+          "title": "Future Brain",
+          "version": "Fitness Version 128 Bpm",
+          "isrc": "ITC941922735",
+          "duration": "PT3M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Energy 4 Fitness"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11167412251234055,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/113548654",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "118475065",
+        "attributes": {
+          "title": "Mechanical Advantage",
+          "isrc": "UKS9U1900012",
+          "duration": "PT2M2S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Future Massive"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.247906339028798,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/118475065",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "123174312",
+        "attributes": {
+          "title": "Clash (Chinjyu Of Sun)",
+          "isrc": "JPTO08120040",
+          "duration": "PT4M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 EMI Music Japan Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3383366922844969,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/123174312",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "132088032",
+        "attributes": {
+          "title": "What I Feel",
+          "isrc": "DEG931901693",
+          "duration": "PT3M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Timetable Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34840761281810667,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/132088032",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1410274",
+        "attributes": {
+          "title": "Domain",
+          "isrc": "GBAAA9400732",
+          "duration": "PT2M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1994 Virgin Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.40606153401673545,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1410274",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1410282",
+        "attributes": {
+          "title": "Cerebral",
+          "isrc": "GBAAA9400736",
+          "duration": "PT3M31S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1994 Virgin Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4233667370864461,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1410282",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1410285",
+        "attributes": {
+          "title": "Eggshell",
+          "isrc": "GBAAA9400730",
+          "duration": "PT6M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1994 Virgin Records Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.39924545099595066,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1410285",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "16023994",
+        "attributes": {
+          "title": "Symmetry",
+          "isrc": "GBBPW9400084",
+          "duration": "PT6M7S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Warp Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4097349549210511,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/16023994",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "176576399",
+        "attributes": {
+          "title": "Future Brain",
+          "isrc": "DEA818600157",
+          "duration": "PT4M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P)1986 Baby Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22694999602614074,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/176576399",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "224006115",
+        "attributes": {
+          "title": "Zenus Aphalon",
+          "isrc": "DEH742208317",
+          "duration": "PT4M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Analogical Force"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15145689116895003,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/224006115",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "283137594",
+        "attributes": {
+          "title": "After the Ball Is Over / I Am Born to Preach the Gospel / The Solemn Warning / As the Eagle Stirreth in Her Nest / Telephone to Glory / Silk Worms and Boll Weavils / Down on Me / Baptism by Water, and Baptism by the Holy Ghost / Death Is Only a Dream",
+          "isrc": "GBAJX2170704",
+          "duration": "PT14M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Matchbox Bluesmaster"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06763157248497009,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/283137594",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34980236",
+        "attributes": {
+          "title": "Future Brain",
+          "isrc": "ITC949000368",
+          "duration": "PT3M9S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Dance Flavour"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4149000733933225,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34980236",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "399171995",
+        "attributes": {
+          "title": "21TXT1+4 ds8 flngchrods[sketch0.1b] [London 03.06.17]",
+          "isrc": "GBBPW2401388",
+          "duration": "PT3M50S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Warp Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2825654862244488,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/399171995",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "425658104",
+        "attributes": {
+          "title": "Rainbow Brain",
+          "isrc": "USA2P2124038",
+          "duration": "PT4M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2021 GRiZ"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14997673537634107,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/425658104",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "437059682",
+        "attributes": {
+          "title": "Golden Circuit",
+          "isrc": "BK4DA2524147",
+          "duration": "PT2M41S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2025 BeatSync"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4818130539211527,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/437059682",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "504184878",
+        "attributes": {
+          "title": "Future Brain",
+          "version": "US Promo Extended Remix Version",
+          "isrc": "FR2X42690064",
+          "duration": "PT8M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Benton"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/504184878",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "78361929",
+        "attributes": {
+          "title": "Hippie Brain Stop",
+          "isrc": "USQY51771872",
+          "duration": "PT7M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© 2017 Zenon Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23957977571059852,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/78361929",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "90083474",
+        "attributes": {
+          "title": "Future Brain",
+          "isrc": "ITC941809623",
+          "duration": "PT3M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Dance Essentials"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/90083474",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "101543039",
+          "attributes": {
+            "title": "Sunken Paths",
+            "isrc": "GBJU21900498",
+            "duration": "PT8M16S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Central Processing Unit"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34743355386935093,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/101543039",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "101543032"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4668084"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "106694847",
+          "attributes": {
+            "title": "Win In The Flat World",
+            "isrc": "GBBPW1600117",
+            "duration": "PT4M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Warp Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.36332519545624337,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/106694847",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "106694846"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4707461"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "113548654",
+          "attributes": {
+            "title": "Future Brain",
+            "version": "Fitness Version 128 Bpm",
+            "isrc": "ITC941922735",
+            "duration": "PT3M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Energy 4 Fitness"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11167412251234055,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/113548654",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "113548646"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3536519"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "118475065",
+          "attributes": {
+            "title": "Mechanical Advantage",
+            "isrc": "UKS9U1900012",
+            "duration": "PT2M2S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Future Massive"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.247906339028798,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/118475065",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "118475061"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4593755"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "123174312",
+          "attributes": {
+            "title": "Clash (Chinjyu Of Sun)",
+            "isrc": "JPTO08120040",
+            "duration": "PT4M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 EMI Music Japan Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3383366922844969,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/123174312",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "123174305"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4020453"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "132088032",
+          "attributes": {
+            "title": "What I Feel",
+            "isrc": "DEG931901693",
+            "duration": "PT3M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Timetable Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34840761281810667,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/132088032",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "132088024"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6860542"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1410274",
+          "attributes": {
+            "title": "Domain",
+            "isrc": "GBAAA9400732",
+            "duration": "PT2M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1994 Virgin Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.40606153401673545,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1410274",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1410272"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3518818"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1410282",
+          "attributes": {
+            "title": "Cerebral",
+            "isrc": "GBAAA9400736",
+            "duration": "PT3M31S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1994 Virgin Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4233667370864461,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1410282",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1410272"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3518818"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1410285",
+          "attributes": {
+            "title": "Eggshell",
+            "isrc": "GBAAA9400730",
+            "duration": "PT6M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1994 Virgin Records Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.39924545099595066,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1410285",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1410272"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3518818"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "16023994",
+          "attributes": {
+            "title": "Symmetry",
+            "isrc": "GBBPW9400084",
+            "duration": "PT6M7S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Warp Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4097349549210511,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/16023994",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "16023988"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3509648"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "176576399",
+          "attributes": {
+            "title": "Future Brain",
+            "isrc": "DEA818600157",
+            "duration": "PT4M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P)1986 Baby Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22694999602614074,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/176576399",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "176576396"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3536519"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "224006115",
+          "attributes": {
+            "title": "Zenus Aphalon",
+            "isrc": "DEH742208317",
+            "duration": "PT4M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Analogical Force"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15145689116895003,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/224006115",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "224006112"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3954029"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "283137594",
+          "attributes": {
+            "title": "After the Ball Is Over / I Am Born to Preach the Gospel / The Solemn Warning / As the Eagle Stirreth in Her Nest / Telephone to Glory / Silk Worms and Boll Weavils / Down on Me / Baptism by Water, and Baptism by the Holy Ghost / Death Is Only a Dream",
+            "isrc": "GBAJX2170704",
+            "duration": "PT14M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Matchbox Bluesmaster"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06763157248497009,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/283137594",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "283137590"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3987333"
+                },
+                {
+                  "type": "artists",
+                  "id": "34864"
+                },
+                {
+                  "type": "artists",
+                  "id": "31994578"
+                },
+                {
+                  "type": "artists",
+                  "id": "4452095"
+                },
+                {
+                  "type": "artists",
+                  "id": "3814562"
+                },
+                {
+                  "type": "artists",
+                  "id": "31994579"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "34980236",
+          "attributes": {
+            "title": "Future Brain",
+            "isrc": "ITC949000368",
+            "duration": "PT3M9S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Dance Flavour"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4149000733933225,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/34980236",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "34980205"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3536519"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "399171995",
+          "attributes": {
+            "title": "21TXT1+4 ds8 flngchrods[sketch0.1b] [London 03.06.17]",
+            "isrc": "GBBPW2401388",
+            "duration": "PT3M50S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Warp Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2825654862244488,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/399171995",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "399171972"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3531604"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "425658104",
+          "attributes": {
+            "title": "Rainbow Brain",
+            "isrc": "USA2P2124038",
+            "duration": "PT4M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2021 GRiZ"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14997673537634107,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/425658104",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "425658095"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4303486"
+                },
+                {
+                  "type": "artists",
+                  "id": "5026730"
+                },
+                {
+                  "type": "artists",
+                  "id": "8254697"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "437059682",
+          "attributes": {
+            "title": "Golden Circuit",
+            "isrc": "BK4DA2524147",
+            "duration": "PT2M41S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2025 BeatSync"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4818130539211527,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/437059682",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "437059662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "60390149"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "504184878",
+          "attributes": {
+            "title": "Future Brain",
+            "version": "US Promo Extended Remix Version",
+            "isrc": "FR2X42690064",
+            "duration": "PT8M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Benton"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10133492164004973,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/504184878",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "504184872"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3536519"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "78361929",
+          "attributes": {
+            "title": "Hippie Brain Stop",
+            "isrc": "USQY51771872",
+            "duration": "PT7M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "© 2017 Zenon Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23957977571059852,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/78361929",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "78361925"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4032005"
+                },
+                {
+                  "type": "artists",
+                  "id": "3546708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "90083474",
+          "attributes": {
+            "title": "Future Brain",
+            "isrc": "ITC941809623",
+            "duration": "PT3M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Dance Essentials"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/90083474",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "90083473"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3536519"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "101543032",
+          "attributes": {
+            "title": "Severance",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-02-01",
+            "copyright": {
+              "text": "Central Processing Unit"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4668084"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "106694846",
+          "attributes": {
+            "title": "Persona",
+            "albumType": "ALBUM",
+            "releaseDate": "2016-11-11",
+            "copyright": {
+              "text": "Warp Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4707461"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "113548646",
+          "attributes": {
+            "title": "Energy Of Aqua Gym 90s Hits Workout Compilation (15 Tracks Non-Stop Mixed Compilation for Fitness & Workout - 128 Bpm / 32 Count)",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-08-09",
+            "copyright": {
+              "text": "Energy 4 Fitness"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "15 Tracks Non-Stop Mixed Compilation for Fitness & Workout - 128 Bpm / 32 Count"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "118475061",
+          "attributes": {
+            "title": "Existenzmaximum - EP",
+            "albumType": "EP",
+            "releaseDate": "2019-11-29",
+            "copyright": {
+              "text": "Future Massive"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4593755"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "123174305",
+          "attributes": {
+            "title": "Logic",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "© 1981 EMI Music Japan Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4020453"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "132088024",
+          "attributes": {
+            "title": "Timetable Vol. 2",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-05-10",
+            "copyright": {
+              "text": "Timetable Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1410272",
+          "attributes": {
+            "title": "Lifeforms",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-05-27",
+            "copyright": {
+              "text": "© 1994 Virgin Records Limited"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3518818"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "16023988",
+          "attributes": {
+            "title": "Artificial Intelligence II",
+            "albumType": "ALBUM",
+            "releaseDate": "1994-05-30",
+            "copyright": {
+              "text": "Warp Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "176576396",
+          "attributes": {
+            "title": "Overpower",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-03-26",
+            "copyright": {
+              "text": "(P) 1986 Sony Music Entertainment Germany GmbH"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3536519"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "224006112",
+          "attributes": {
+            "title": "Hexavalent",
+            "albumType": "EP",
+            "releaseDate": "2022-04-29",
+            "copyright": {
+              "text": "Analogical Force"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3954029"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "283137590",
+          "attributes": {
+            "title": "Bluesmaster Nuggets, Set 7",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-05-06",
+            "copyright": {
+              "text": "Matchbox Bluesmaster"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "34980205",
+          "attributes": {
+            "title": "Italo Dance Top Charts",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-09-23",
+            "copyright": {
+              "text": "Dance Flavour"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "399171972",
+          "attributes": {
+            "title": "Music From The Merch Desk (2016 - 2023)",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-12-17",
+            "copyright": {
+              "text": "Warp Records"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3531604"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "425658095",
+          "attributes": {
+            "title": "Rainbow Brain",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-07-23",
+            "copyright": {
+              "text": "2021 GRiZ"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4303486"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "437059662",
+          "attributes": {
+            "title": "Fractal Shadows",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-06-03",
+            "copyright": {
+              "text": "2025 BeatSync"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "60390149"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "504184872",
+          "attributes": {
+            "title": "Remixes & Rarities",
+            "albumType": "EP",
+            "releaseDate": "2026-03-13",
+            "copyright": {
+              "text": "Side Entertainment / Benton"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3536519"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "78361925",
+          "attributes": {
+            "title": "Binary Dualism",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-09-11",
+            "copyright": {
+              "text": "© 2017 Zenon Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4032005"
+                },
+                {
+                  "type": "artists",
+                  "id": "3546708"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "90083473",
+          "attributes": {
+            "title": "World of Amsterdam Disco Songs Session",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-06-08",
+            "copyright": {
+              "text": "Dance Essentials"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "31994578",
+          "attributes": {
+            "name": "E.S. Moore"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "31994579",
+          "attributes": {
+            "name": "Brother Uar"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "34864",
+          "attributes": {
+            "name": "Washington Phillips"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3509648",
+          "attributes": {
+            "name": "Speedy J"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3518818",
+          "attributes": {
+            "name": "The Future Sound Of London"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3531604",
+          "attributes": {
+            "name": "Aphex Twin"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3536519",
+          "attributes": {
+            "name": "Den Harrow"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3546708",
+          "attributes": {
+            "name": "Kliment"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3814562",
+          "attributes": {
+            "name": "Blind Roosevelt Graves"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3954029",
+          "attributes": {
+            "name": "Roel Funcken"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3987333",
+          "attributes": {
+            "name": "Rev. A.W. Nix"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4020453",
+          "attributes": {
+            "name": "Logic System"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4032005",
+          "attributes": {
+            "name": "Sourone"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4303486",
+          "attributes": {
+            "name": "Griz"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4452095",
+          "attributes": {
+            "name": "Rev. Isaiah Shelton"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4593755",
+          "attributes": {
+            "name": "Datassette"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4668084",
+          "attributes": {
+            "name": "Mikron"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4707461",
+          "attributes": {
+            "name": "Lorenzo Senni"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5026730",
+          "attributes": {
+            "name": "ProbCause"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "60390149",
+          "attributes": {
+            "name": "Darekko"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6860542",
+          "attributes": {
+            "name": "Daito Manabe"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8254697",
+          "attributes": {
+            "name": "Chrishira Perrier"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "101543039",
+        "attributes": {
+          "title": "Sunken Paths",
+          "isrc": "GBJU21900498",
+          "duration": "PT8M16S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Central Processing Unit"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34743355386935093,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/101543039",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "101543032"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4668084"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "101543032",
+        "attributes": {
+          "title": "Severance",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-02-01",
+          "copyright": {
+            "text": "Central Processing Unit"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4668084"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4668084",
+        "attributes": {
+          "name": "Mikron"
+        }
+      }
+    ]
+  }
+}

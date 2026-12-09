@@ -1,0 +1,3341 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Donna Summer",
+    "title": "I Feel Love"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "ECJtg2g4o8QSWmORxE1h2hnqwKxiHgvvxml4vSeXGcJqKtnMQ70WaNHHnwyVStVAxx",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "567499"
+              },
+              {
+                "type": "tracks",
+                "id": "111718008"
+              },
+              {
+                "type": "tracks",
+                "id": "99181138"
+              },
+              {
+                "type": "tracks",
+                "id": "87356830"
+              },
+              {
+                "type": "tracks",
+                "id": "313863344"
+              },
+              {
+                "type": "tracks",
+                "id": "93427517"
+              },
+              {
+                "type": "tracks",
+                "id": "98184472"
+              },
+              {
+                "type": "tracks",
+                "id": "22964805"
+              },
+              {
+                "type": "tracks",
+                "id": "208135942"
+              },
+              {
+                "type": "tracks",
+                "id": "13482101"
+              },
+              {
+                "type": "tracks",
+                "id": "50266275"
+              },
+              {
+                "type": "tracks",
+                "id": "50266278"
+              },
+              {
+                "type": "tracks",
+                "id": "1270970"
+              },
+              {
+                "type": "tracks",
+                "id": "50266276"
+              },
+              {
+                "type": "tracks",
+                "id": "254066094"
+              },
+              {
+                "type": "tracks",
+                "id": "82529075"
+              },
+              {
+                "type": "tracks",
+                "id": "50266279"
+              },
+              {
+                "type": "tracks",
+                "id": "77817438"
+              },
+              {
+                "type": "tracks",
+                "id": "347021729"
+              },
+              {
+                "type": "tracks",
+                "id": "50266277"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/ECJtg2g4o8QSWmORxE1h2hnqwKxiHgvvxml4vSeXGcJqKtnMQ70WaNHHnwyVStVAxx/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "111718008",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6484191999663211,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/111718008",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1270970",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Live",
+          "isrc": "USSM19901113",
+          "duration": "PT3M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1999 Sony Music Entertainment Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2513183010818259,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1270970",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "13482101",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Mega Edit",
+          "isrc": "USUM70505741",
+          "duration": "PT8M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1982 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.327132892930095,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/13482101",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "208135942",
+        "attributes": {
+          "title": "I Feel Love",
+          "isrc": "USPR37760003",
+          "duration": "PT3M12S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.25434784279191947,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/208135942",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "22964805",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Afrojack Remix",
+          "isrc": "USUM71311741",
+          "duration": "PT6M",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2013 The Verve Music Group, a Division of UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4410146133739069,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/22964805",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "254066094",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Rollo & Sister Bliss Monster Mix",
+          "isrc": "USPR39507138",
+          "duration": "PT6M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14817940744863112,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/254066094",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "313863344",
+        "attributes": {
+          "title": "I Feel Love",
+          "isrc": "USUM72313042",
+          "duration": "PT3M50S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21818721706623298,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/313863344",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "347021729",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Masters At Work 86Th St / Radio Edit",
+          "isrc": "USUM71923549",
+          "duration": "PT4M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1514096137566013,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/347021729",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "50266275",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Masters At Work 12\" Mix",
+          "isrc": "USIR20400840",
+          "duration": "PT11M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.199303814799948,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/50266275",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "50266276",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Masters At Work 86Th St",
+          "isrc": "USPR39507139",
+          "duration": "PT6M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1188037667257426,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/50266276",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "50266277",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Masters At Work Hard Dub",
+          "isrc": "USUM71511563",
+          "duration": "PT8M2S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13600421659938788,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/50266277",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "50266278",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Rollo & Sister Bliss Monster Mix",
+          "isrc": "USPR39507138",
+          "duration": "PT6M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21249203693099436,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/50266278",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "50266279",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Rollo & Sister Bliss Tuff Dub",
+          "isrc": "GBUM71504994",
+          "duration": "PT5M42S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13706572923231208,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/50266279",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "567499",
+        "attributes": {
+          "title": "I Feel Love",
+          "isrc": "USPR39402393",
+          "duration": "PT5M55S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.733972136523733,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/567499",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "77817438",
+        "attributes": {
+          "title": "I Do Believe (I Fell In Love)",
+          "isrc": "USPR38305267",
+          "duration": "PT4M37S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1983 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17263883142247566,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/77817438",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "82529075",
+        "attributes": {
+          "title": "I Feel Love",
+          "isrc": "GBAAP0600099",
+          "duration": "PT6M2S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1984 London Music Stream Ltd. LC77554"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6309313322365714,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/82529075",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "87356830",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "Edit",
+          "isrc": "USIR20300349",
+          "duration": "PT3M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5433139957216773,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/87356830",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "93427517",
+        "attributes": {
+          "title": "I Feel Love",
+          "isrc": "USWWW0125612",
+          "duration": "PT3M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.37922199289703995,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/93427517",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "98184472",
+        "attributes": {
+          "title": "I Feel Love",
+          "isrc": "USPR39402393",
+          "duration": "PT5M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2785382683249477,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/98184472",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "99181138",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6289241370228509,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/99181138",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "111718008",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "12\" Version",
+            "isrc": "USPR37800054",
+            "duration": "PT8M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6484191999663211,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/111718008",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "111717958"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1270970",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Live",
+            "isrc": "USSM19901113",
+            "duration": "PT3M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1999 Sony Music Entertainment Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2513183010818259,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1270970",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1270968"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "13482101",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Mega Edit",
+            "isrc": "USUM70505741",
+            "duration": "PT8M51S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1982 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.327132892930095,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/13482101",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "13482077"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "208135942",
+          "attributes": {
+            "title": "I Feel Love",
+            "isrc": "USPR37760003",
+            "duration": "PT3M12S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.25434784279191947,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/208135942",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "208135927"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "22964805",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Afrojack Remix",
+            "isrc": "USUM71311741",
+            "duration": "PT6M",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2013 The Verve Music Group, a Division of UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4410146133739069,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/22964805",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "22964801"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "254066094",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Rollo & Sister Bliss Monster Mix",
+            "isrc": "USPR39507138",
+            "duration": "PT6M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14817940744863112,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/254066094",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "254066091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "313863344",
+          "attributes": {
+            "title": "I Feel Love",
+            "isrc": "USUM72313042",
+            "duration": "PT3M50S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21818721706623298,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/313863344",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "313863342"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "347021729",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Masters At Work 86Th St / Radio Edit",
+            "isrc": "USUM71923549",
+            "duration": "PT4M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1514096137566013,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/347021729",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "347021726"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "50266275",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Masters At Work 12\" Mix",
+            "isrc": "USIR20400840",
+            "duration": "PT11M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.199303814799948,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/50266275",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "50266274"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "50266276",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Masters At Work 86Th St",
+            "isrc": "USPR39507139",
+            "duration": "PT6M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1188037667257426,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/50266276",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "50266274"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "50266277",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Masters At Work Hard Dub",
+            "isrc": "USUM71511563",
+            "duration": "PT8M2S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13600421659938788,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/50266277",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "50266274"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "50266278",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Rollo & Sister Bliss Monster Mix",
+            "isrc": "USPR39507138",
+            "duration": "PT6M33S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21249203693099436,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/50266278",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "50266274"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "50266279",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Rollo & Sister Bliss Tuff Dub",
+            "isrc": "GBUM71504994",
+            "duration": "PT5M42S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13706572923231208,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/50266279",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "50266274"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "567499",
+          "attributes": {
+            "title": "I Feel Love",
+            "isrc": "USPR39402393",
+            "duration": "PT5M55S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.733972136523733,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/567499",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "567491"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "77817438",
+          "attributes": {
+            "title": "I Do Believe (I Fell In Love)",
+            "isrc": "USPR38305267",
+            "duration": "PT4M37S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1983 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17263883142247566,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/77817438",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "77817429"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "82529075",
+          "attributes": {
+            "title": "I Feel Love",
+            "isrc": "GBAAP0600099",
+            "duration": "PT6M2S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1984 London Music Stream Ltd. LC77554"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6309313322365714,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/82529075",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "82529064"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "19013"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "87356830",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "Edit",
+            "isrc": "USIR20300349",
+            "duration": "PT3M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5433139957216773,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/87356830",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "87356829"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "93427517",
+          "attributes": {
+            "title": "I Feel Love",
+            "isrc": "USWWW0125612",
+            "duration": "PT3M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.37922199289703995,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/93427517",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "93427513"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "98184472",
+          "attributes": {
+            "title": "I Feel Love",
+            "isrc": "USPR39402393",
+            "duration": "PT5M51S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2785382683249477,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/98184472",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "98184471"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "99181138",
+          "attributes": {
+            "title": "I Feel Love",
+            "version": "12\" Version",
+            "isrc": "USPR37800054",
+            "duration": "PT8M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1977 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6289241370228509,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/99181138",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "99181121"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "111717958",
+          "attributes": {
+            "title": "Cinematic Reflections",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-06-21",
+            "copyright": {
+              "text": "© 2019 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1270968",
+          "attributes": {
+            "title": "VH1 Presents Live & More Encore!",
+            "albumType": "ALBUM",
+            "releaseDate": "1999-06-22",
+            "copyright": {
+              "text": "1999 Sony Music Entertainment Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "13482077",
+          "attributes": {
+            "title": "12\" 80s Classics",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-01-01",
+            "copyright": {
+              "text": "© 2010 Universal International Music B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "208135927",
+          "attributes": {
+            "title": "House Of Gucci (Music taken from the Motion Picture)",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-03-25",
+            "copyright": {
+              "text": "© 2021 Universal Music Operations Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Music taken from the Motion Picture"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "22964801",
+          "attributes": {
+            "title": "Love To Love You Donna",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-10-22",
+            "copyright": {
+              "text": "© 2013 The Verve Music Group, a Division of UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "254066091",
+          "attributes": {
+            "title": "I Feel Love (Remixed by Rollo / Sister Bliss and Masters At Work)",
+            "albumType": "EP",
+            "releaseDate": "2022-10-21",
+            "copyright": {
+              "text": "© 2022 UMG Recordings Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Remixed by Rollo / Sister Bliss and Masters At Work"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "313863342",
+          "attributes": {
+            "title": "I Feel Love",
+            "albumType": "SINGLE",
+            "releaseDate": "1977-01-01",
+            "copyright": {
+              "text": "© 1977 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "347021726",
+          "attributes": {
+            "title": "Any Way At All",
+            "albumType": "SINGLE",
+            "releaseDate": "1995-04-04",
+            "copyright": {
+              "text": "© 2024 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "50266274",
+          "attributes": {
+            "title": "I Feel Love (Masters At Work / Faithless Remixes)",
+            "albumType": "SINGLE",
+            "releaseDate": "1995-01-01",
+            "copyright": {
+              "text": "© 1995 The Island Def Jam Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Masters At Work / Faithless Remixes"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "567491",
+          "attributes": {
+            "title": "I Remember Yesterday",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-05-01",
+            "copyright": {
+              "text": "© 1977 The Island Def Jam Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "77817429",
+          "attributes": {
+            "title": "She Works Hard For The Money",
+            "albumType": "ALBUM",
+            "releaseDate": "1983-06-01",
+            "copyright": {
+              "text": "© 2013 The Island Def Jam Music Group"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "82529064",
+          "attributes": {
+            "title": "The Age of Consent",
+            "albumType": "ALBUM",
+            "releaseDate": "1984-01-01",
+            "copyright": {
+              "text": "© 1996 London Records Ltd"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "19013"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "87356829",
+          "attributes": {
+            "title": "Summer: The Original Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-04-20",
+            "copyright": {
+              "text": "© 2018 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "93427513",
+          "attributes": {
+            "title": "On The Radio: Greatest Hits Volumes I & II",
+            "albumType": "ALBUM",
+            "releaseDate": "1979-10-15",
+            "copyright": {
+              "text": "© 1979 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "98184471",
+          "attributes": {
+            "title": "Disco Classics",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-11-09",
+            "copyright": {
+              "text": "© 2018 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "99181121",
+          "attributes": {
+            "title": "Bad Girls (Deluxe Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "1979-04-25",
+            "copyright": {
+              "text": "© 2003 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Deluxe Edition"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "743"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "19013",
+          "attributes": {
+            "name": "Bronski Beat"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "743",
+          "attributes": {
+            "name": "Donna Summer"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "111718008",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6484191999663211,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/111718008",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "111717958"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "99181138",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6289241370228509,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/99181138",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "99181121"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "77651773",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5514364467041835,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/77651773",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "77651772"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "77817482",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.47730511808277726,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/77817482",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "77817481"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "617980",
+        "attributes": {
+          "title": "I Feel Love",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33142768233841663,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/617980",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "617979"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "215906966",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2729764458422937,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/215906966",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "215906955"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "545555496",
+        "attributes": {
+          "title": "I Feel Love (12\" Version)",
+          "isrc": "USPR37800054",
+          "duration": "PT8M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© 2003 Primary Wave Music IV & Driven By The Music, LLC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17187441427242062,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/545555496",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "545555478"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "181544341",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15062682846162848,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/181544341",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "181544322"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "194634541",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14371179969667763,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/194634541",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "194634526"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "297963212",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09578578508134407,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/297963212",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "297963205"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "292862520",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06763970147036968,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/292862520",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "292862468"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "126179176",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06403628020764039,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/126179176",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "126179165"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "315169710",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04710760720315157,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/315169710",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "315169697"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34631290",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3047067730146255,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34631290",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "34631287"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "278238180",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.302925743643031,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/278238180",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "278238150"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "397022204",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21465373463574947,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/397022204",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "397022155"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "194483632",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16784901916980743,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/194483632",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "194483629"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "188127326",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15803585946559906,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/188127326",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "188127307"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "552431892",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1412890222859196,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/552431892",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "552431883"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "518821937",
+        "attributes": {
+          "title": "I Feel Love",
+          "version": "12\" Version",
+          "isrc": "USPR37800054",
+          "duration": "PT8M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1977 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.129239845691137,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/518821937",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "518821914"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "111717958",
+        "attributes": {
+          "title": "Cinematic Reflections",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-06-21",
+          "copyright": {
+            "text": "© 2019 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "126179165",
+        "attributes": {
+          "title": "Funk Music",
+          "albumType": "ALBUM",
+          "releaseDate": "2019-12-20",
+          "copyright": {
+            "text": "© 2019 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "181544322",
+        "attributes": {
+          "title": "12\" 80's Classics",
+          "albumType": "ALBUM",
+          "releaseDate": "2021-04-30",
+          "copyright": {
+            "text": "© 2021 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "188127307",
+        "attributes": {
+          "title": "Music Is Universal: PRIDE by SHAED",
+          "albumType": "ALBUM",
+          "releaseDate": "2021-06-17",
+          "copyright": {
+            "text": "© 2021 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "194483629",
+        "attributes": {
+          "title": "Night Fever",
+          "albumType": "ALBUM",
+          "releaseDate": "2021-07-27",
+          "copyright": {
+            "text": "© 2021 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "194634526",
+        "attributes": {
+          "title": "Dancing Queen",
+          "albumType": "ALBUM",
+          "releaseDate": "2021-08-20",
+          "copyright": {
+            "text": "© 2021 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "215906955",
+        "attributes": {
+          "title": "Black History: Community",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-02-15",
+          "copyright": {
+            "text": "© 2022 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "278238150",
+        "attributes": {
+          "title": "Best of Disco Music- Classics",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-03-01",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "292862468",
+        "attributes": {
+          "title": "Disco Party",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-05-11",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "297963205",
+        "attributes": {
+          "title": "Pride Dance Hits",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-06-09",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "315169697",
+        "attributes": {
+          "title": "Éxitos De Los Años 70",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-09-15",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "34631287",
+        "attributes": {
+          "title": "12\" Club Classics - Disco",
+          "albumType": "ALBUM",
+          "releaseDate": "2011-01-01",
+          "copyright": {
+            "text": "© 2011 Universal Music TV, a division of Universal Music Operations Ltd."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "397022155",
+        "attributes": {
+          "title": "Pride Hits 2024",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-06-12",
+          "copyright": {
+            "text": "© 2024 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "518821914",
+        "attributes": {
+          "title": "DISCO - Revienta La Pista",
+          "albumType": "ALBUM",
+          "releaseDate": "2026-05-01",
+          "copyright": {
+            "text": "© 2026 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "545555478",
+        "attributes": {
+          "title": "Bad Girls (Deluxe Edition)",
+          "albumType": "ALBUM",
+          "releaseDate": "1979-04-25",
+          "copyright": {
+            "text": "© 2003 Primary Wave Music IV & Driven By The Music, LLC"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "552431883",
+        "attributes": {
+          "title": "80s Dark Wave",
+          "albumType": "ALBUM",
+          "releaseDate": "2026-08-15",
+          "copyright": {
+            "text": "© 2026 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "617979",
+        "attributes": {
+          "title": "The Dance Collection",
+          "albumType": "ALBUM",
+          "releaseDate": "1987-07-06",
+          "copyright": {
+            "text": "© 1987 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "77651772",
+        "attributes": {
+          "title": "The Dance Collection",
+          "albumType": "ALBUM",
+          "releaseDate": "1987-07-06",
+          "copyright": {
+            "text": "© 2013 The Island Def Jam Music Group"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "77817481",
+        "attributes": {
+          "title": "The Dance Collection",
+          "albumType": "ALBUM",
+          "releaseDate": "1987-07-06",
+          "copyright": {
+            "text": "© 2013 The Island Def Jam Music Group"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "99181121",
+        "attributes": {
+          "title": "Bad Girls (Deluxe Edition)",
+          "albumType": "ALBUM",
+          "releaseDate": "1979-04-25",
+          "copyright": {
+            "text": "© 2003 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "Deluxe Edition"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "743"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "743",
+        "attributes": {
+          "name": "Donna Summer"
+        }
+      }
+    ],
+    "links": {
+      "next": "/tracks?filter%5Bisrc%5D=USPR37800054&include=albums.artists%2Cartists&countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+    }
+  }
+}

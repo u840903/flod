@@ -1,0 +1,2124 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Zucchero",
+    "title": "Senza una donna"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "pdN4i1Rfewiqkc41wMOXJL8MA9e02ilhZg0lVvh65uwASDjQ1U6rPTP8o2tIaNV",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "80453344"
+              },
+              {
+                "type": "tracks",
+                "id": "37668277"
+              },
+              {
+                "type": "tracks",
+                "id": "3682002"
+              },
+              {
+                "type": "tracks",
+                "id": "362363741"
+              },
+              {
+                "type": "tracks",
+                "id": "217319284"
+              },
+              {
+                "type": "tracks",
+                "id": "409077832"
+              },
+              {
+                "type": "tracks",
+                "id": "150801352"
+              },
+              {
+                "type": "tracks",
+                "id": "23783112"
+              },
+              {
+                "type": "tracks",
+                "id": "290029823"
+              },
+              {
+                "type": "tracks",
+                "id": "351124341"
+              },
+              {
+                "type": "tracks",
+                "id": "410637088"
+              },
+              {
+                "type": "tracks",
+                "id": "637276"
+              },
+              {
+                "type": "tracks",
+                "id": "182380220"
+              },
+              {
+                "type": "tracks",
+                "id": "4158585"
+              },
+              {
+                "type": "tracks",
+                "id": "218457222"
+              },
+              {
+                "type": "tracks",
+                "id": "314895294"
+              },
+              {
+                "type": "tracks",
+                "id": "314895337"
+              },
+              {
+                "type": "tracks",
+                "id": "200555920"
+              },
+              {
+                "type": "tracks",
+                "id": "11560423"
+              },
+              {
+                "type": "tracks",
+                "id": "80453336"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/pdN4i1Rfewiqkc41wMOXJL8MA9e02ilhZg0lVvh65uwASDjQ1U6rPTP8o2tIaNV/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "11560423",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "isrc": "USA560649094",
+          "duration": "PT4M11S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "(P) 2002 Butterfly Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2783771645034325,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11560423",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "150801352",
+        "attributes": {
+          "title": "Senza Una Donna (Estoy Bien Asi)",
+          "version": "Remastered",
+          "isrc": "ITUM72000689",
+          "duration": "PT4M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2020 Universal Music Italia Srl, Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1663546833560057,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/150801352",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "182380220",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "isrc": "DEH840400295",
+          "duration": "PT4M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Edel Germany GmbH. earMUSIC is a project of Edel."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14631473321180585,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/182380220",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "200555920",
+        "attributes": {
+          "title": "Senza una Donna",
+          "isrc": "ARF102100322",
+          "duration": "PT3M39S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2021 Sony Music Entertainment Argentina S.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2453971880873848,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/200555920",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "217319284",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "isrc": "ITUM72200146",
+          "duration": "PT4M27S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10135125463816705,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/217319284",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "218457222",
+        "attributes": {
+          "title": "Senza una donna (Originally Performed By Zucchero)",
+          "isrc": "ITE019705503",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 Nar International"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14491018809922007,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/218457222",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23783112",
+        "attributes": {
+          "title": "Senza Una Donna (Without A Woman)",
+          "version": "Live In Havana, Cuba / 2012",
+          "isrc": "ITUM71301089",
+          "duration": "PT4M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2013 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.357270210981369,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23783112",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "290029823",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "isrc": "ITUM72200146",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 1987 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12233691807025669,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/290029823",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "314895294",
+        "attributes": {
+          "title": "Senza Una Donna (made popular by Paul Young & Zucchero) [backing version]",
+          "isrc": "USSYS1086448",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Sybersound Records, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06416419537326806,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/314895294",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "314895337",
+        "attributes": {
+          "title": "Senza Una Donna (made popular by Zucchero) [backing version]",
+          "isrc": "USSYS1086461",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Sybersound Records, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06472107434646057,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/314895337",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "351124341",
+        "attributes": {
+          "title": "Senza Una Donna (Without A Woman)",
+          "version": "Acoustic Version",
+          "isrc": "ITUM72400464",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2024 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26848167181015015,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/351124341",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "362363741",
+        "attributes": {
+          "title": "Senza Una Donna (Without A Woman)",
+          "isrc": "ITUM72400255",
+          "duration": "PT4M3S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2024 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22489082476512237,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/362363741",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3682002",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "version": "Remastered 2007",
+          "isrc": "ITUM70701096",
+          "duration": "PT4M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2007 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3183803990585426,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3682002",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "37668277",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "version": "Remastered 2007",
+          "isrc": "ITUM70701096",
+          "duration": "PT4M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2007 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.633261997385091,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/37668277",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "409077832",
+        "attributes": {
+          "title": "Senza Una Donna (Without A Woman)",
+          "isrc": "ITUM72401135",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2024 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/409077832",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "410637088",
+        "attributes": {
+          "title": "Senza Una Donna (Without A Woman)",
+          "isrc": "ITUM72401466",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 2024 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.252959612492336,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/410637088",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4158585",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "isrc": "DEU240808736",
+          "duration": "PT4M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Membran Music Ltd"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08243411034345627,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4158585",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "637276",
+        "attributes": {
+          "title": "Senza Rimorso",
+          "isrc": "IT9009502320",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1995 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4219040870666504,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/637276",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "80453336",
+        "attributes": {
+          "title": "Donne",
+          "version": "Remastered 2017",
+          "isrc": "ITUM71700922",
+          "duration": "PT3M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26958555928852607,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/80453336",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "80453344",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "version": "Remastered 2017",
+          "isrc": "ITUM71701124",
+          "duration": "PT4M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2017 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4614880003146777,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/80453344",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "11560423",
+          "attributes": {
+            "title": "Senza Una Donna",
+            "isrc": "USA560649094",
+            "duration": "PT4M11S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "(P) 2002 Butterfly Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2783771645034325,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/11560423",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "11560413"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3560348"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "150801352",
+          "attributes": {
+            "title": "Senza Una Donna (Estoy Bien Asi)",
+            "version": "Remastered",
+            "isrc": "ITUM72000689",
+            "duration": "PT4M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2020 Universal Music Italia Srl, Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1663546833560057,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/150801352",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "150801316"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "182380220",
+          "attributes": {
+            "title": "Senza Una Donna",
+            "isrc": "DEH840400295",
+            "duration": "PT4M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Edel Germany GmbH. earMUSIC is a project of Edel."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14631473321180585,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/182380220",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "182380209"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "200555920",
+          "attributes": {
+            "title": "Senza una Donna",
+            "isrc": "ARF102100322",
+            "duration": "PT3M39S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2021 Sony Music Entertainment Argentina S.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2453971880873848,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/200555920",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "200555919"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3803329"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "217319284",
+          "attributes": {
+            "title": "Senza Una Donna",
+            "isrc": "ITUM72200146",
+            "duration": "PT4M27S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10135125463816705,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/217319284",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "217319276"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "218457222",
+          "attributes": {
+            "title": "Senza una donna (Originally Performed By Zucchero)",
+            "isrc": "ITE019705503",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 Nar International"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14491018809922007,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/218457222",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "218457209"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23783112",
+          "attributes": {
+            "title": "Senza Una Donna (Without A Woman)",
+            "version": "Live In Havana, Cuba / 2012",
+            "isrc": "ITUM71301089",
+            "duration": "PT4M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2013 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.357270210981369,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23783112",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23783088"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "290029823",
+          "attributes": {
+            "title": "Senza Una Donna",
+            "isrc": "ITUM72200146",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 1987 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12233691807025669,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/290029823",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "290029813"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "314895294",
+          "attributes": {
+            "title": "Senza Una Donna (made popular by Paul Young & Zucchero) [backing version]",
+            "isrc": "USSYS1086448",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Sybersound Records, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06416419537326806,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/314895294",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "314895185"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "41664947"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "314895337",
+          "attributes": {
+            "title": "Senza Una Donna (made popular by Zucchero) [backing version]",
+            "isrc": "USSYS1086461",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Sybersound Records, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06472107434646057,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/314895337",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "314895185"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "41664947"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "351124341",
+          "attributes": {
+            "title": "Senza Una Donna (Without A Woman)",
+            "version": "Acoustic Version",
+            "isrc": "ITUM72400464",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2024 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26848167181015015,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/351124341",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "351124339"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                },
+                {
+                  "type": "artists",
+                  "id": "3640921"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "362363741",
+          "attributes": {
+            "title": "Senza Una Donna (Without A Woman)",
+            "isrc": "ITUM72400255",
+            "duration": "PT4M3S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2024 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22489082476512237,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/362363741",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "362363705"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                },
+                {
+                  "type": "artists",
+                  "id": "3640921"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3682002",
+          "attributes": {
+            "title": "Senza Una Donna",
+            "version": "Remastered 2007",
+            "isrc": "ITUM70701096",
+            "duration": "PT4M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2007 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3183803990585426,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3682002",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3681999"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                },
+                {
+                  "type": "artists",
+                  "id": "845"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "37668277",
+          "attributes": {
+            "title": "Senza Una Donna",
+            "version": "Remastered 2007",
+            "isrc": "ITUM70701096",
+            "duration": "PT4M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2007 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.633261997385091,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/37668277",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "37668274"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                },
+                {
+                  "type": "artists",
+                  "id": "845"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "409077832",
+          "attributes": {
+            "title": "Senza Una Donna (Without A Woman)",
+            "isrc": "ITUM72401135",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2024 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0644018833628713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/409077832",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "409077818"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                },
+                {
+                  "type": "artists",
+                  "id": "3640921"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "410637088",
+          "attributes": {
+            "title": "Senza Una Donna (Without A Woman)",
+            "isrc": "ITUM72401466",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 2024 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.252959612492336,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/410637088",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "410637060"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                },
+                {
+                  "type": "artists",
+                  "id": "3640921"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4158585",
+          "attributes": {
+            "title": "Senza Una Donna",
+            "isrc": "DEU240808736",
+            "duration": "PT4M8S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Membran Music Ltd"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08243411034345627,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4158585",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4158574"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3713979"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "637276",
+          "attributes": {
+            "title": "Senza Rimorso",
+            "isrc": "IT9009502320",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1995 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4219040870666504,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/637276",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "637269"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "80453336",
+          "attributes": {
+            "title": "Donne",
+            "version": "Remastered 2017",
+            "isrc": "ITUM71700922",
+            "duration": "PT3M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26958555928852607,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/80453336",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "80453331"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "80453344",
+          "attributes": {
+            "title": "Senza Una Donna",
+            "version": "Remastered 2017",
+            "isrc": "ITUM71701124",
+            "duration": "PT4M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2017 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4614880003146777,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/80453344",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "80453331"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "11560413",
+          "attributes": {
+            "title": "Omaggio A Zucchero",
+            "albumType": "ALBUM",
+            "releaseDate": "2002-01-01",
+            "copyright": {
+              "text": "(C) 2002 Butterfly Music"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3560348"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "150801316",
+          "attributes": {
+            "title": "Wanted (Spanish Greatest Hits) (Remastered)",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-08-07",
+            "copyright": {
+              "text": "© 2020 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Remastered"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "182380209",
+          "attributes": {
+            "title": "La Mia Italia",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-09-21",
+            "copyright": {
+              "text": "Edel Germany GmbH. earMUSIC is a project of Edel."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8071"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "200555919",
+          "attributes": {
+            "title": "Senza una Donna",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-10-21",
+            "copyright": {
+              "text": "(P) 2021 Sony Music Entertainment Argentina S.A."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3803329"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "217319276",
+          "attributes": {
+            "title": "Blue's",
+            "albumType": "ALBUM",
+            "releaseDate": "1992-04-27",
+            "copyright": {
+              "text": "© 1987 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "218457209",
+          "attributes": {
+            "title": "Basi Musicali: Zucchero, Vol. 2 (Backing Tracks)",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-07-22",
+            "copyright": {
+              "text": "© 2010 Nar International"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4626539"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "23783088",
+          "attributes": {
+            "title": "Una Rosa Blanca",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-12-03",
+            "copyright": {
+              "text": "© 2013 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "290029813",
+          "attributes": {
+            "title": "Tempi Bui",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-01-01",
+            "copyright": {
+              "text": "© 2008 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3679005"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "314895185",
+          "attributes": {
+            "title": "Italian Hits 1 - Party Tyme (Italian Backing Versions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-09-08",
+            "copyright": {
+              "text": "© 2023 Sybersound Records, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Italian Backing Versions"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "41664947"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "351124339",
+          "attributes": {
+            "title": "Senza Una Donna (Without A Woman)",
+            "albumType": "SINGLE",
+            "releaseDate": "1991-05-06",
+            "copyright": {
+              "text": "© 2024 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                },
+                {
+                  "type": "artists",
+                  "id": "3640921"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "362363705",
+          "attributes": {
+            "title": "Miss Italia",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-05-31",
+            "copyright": {
+              "text": "© 2024 Lanza Music Limited, under exclusive license to Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3640921"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3681999",
+          "attributes": {
+            "title": "All The Best",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-07-12",
+            "copyright": {
+              "text": "© 2007 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "37668274",
+          "attributes": {
+            "title": "All The Best - Zu & Co (Night Of The Proms 2014 /  Limited Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-07-12",
+            "copyright": {
+              "text": "© 2014 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Night Of The Proms 2014 /  Limited Edition"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "409077818",
+          "attributes": {
+            "title": "DISCOVER II",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-11-15",
+            "copyright": {
+              "text": "© 2025 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "410637060",
+          "attributes": {
+            "title": "DISCOVER II",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-11-15",
+            "copyright": {
+              "text": "© 2025 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4158574",
+          "attributes": {
+            "title": "Canzone Italiana Vol. 8 (Coverversions)",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-01-01",
+            "copyright": {
+              "text": "Membran Music Ltd."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3713979"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "637269",
+          "attributes": {
+            "title": "Spirito DiVino",
+            "albumType": "ALBUM",
+            "releaseDate": "1995-01-01",
+            "copyright": {
+              "text": "© 1995 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "80453331",
+          "attributes": {
+            "title": "Wanted (The Best Collection)",
+            "albumType": "ALBUM",
+            "releaseDate": "2017-11-17",
+            "copyright": {
+              "text": "© 2017 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "The Best Collection"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7699"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3560348",
+          "attributes": {
+            "name": "Roy"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3640921",
+          "attributes": {
+            "name": "Jack Savoretti"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3679005",
+          "attributes": {
+            "name": "Ministri"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3713979",
+          "attributes": {
+            "name": "A Tribute To Zucchero"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3803329",
+          "attributes": {
+            "name": "Ruggero"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "41664947",
+          "attributes": {
+            "name": "Party Tyme"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4626539",
+          "attributes": {
+            "name": "ALTA MAREA"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7699",
+          "attributes": {
+            "name": "Zucchero"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8071",
+          "attributes": {
+            "name": "Al Bano"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "845",
+          "attributes": {
+            "name": "Paul Young"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "11560423",
+        "attributes": {
+          "title": "Senza Una Donna",
+          "isrc": "USA560649094",
+          "duration": "PT4M11S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "(P) 2002 Butterfly Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2783771645034325,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/11560423",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "11560413"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3560348"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "11560413",
+        "attributes": {
+          "title": "Omaggio A Zucchero",
+          "albumType": "ALBUM",
+          "releaseDate": "2002-01-01",
+          "copyright": {
+            "text": "(C) 2002 Butterfly Music"
+          },
+          "mediaTags": []
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3560348"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3560348",
+        "attributes": {
+          "name": "Roy"
+        }
+      }
+    ]
+  }
+}

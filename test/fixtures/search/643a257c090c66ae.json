@@ -1,0 +1,2157 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Hot Butter",
+    "title": "Popcorn"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "2Lem3lJgkxSYGMj8yse2dlkPJCixehNShBDXXk92vCs3wrKvPxeuc",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "13859745"
+              },
+              {
+                "type": "tracks",
+                "id": "352091434"
+              },
+              {
+                "type": "tracks",
+                "id": "31493420"
+              },
+              {
+                "type": "tracks",
+                "id": "18872162"
+              },
+              {
+                "type": "tracks",
+                "id": "30790053"
+              },
+              {
+                "type": "tracks",
+                "id": "36682356"
+              },
+              {
+                "type": "tracks",
+                "id": "346132503"
+              },
+              {
+                "type": "tracks",
+                "id": "207713495"
+              },
+              {
+                "type": "tracks",
+                "id": "2795828"
+              },
+              {
+                "type": "tracks",
+                "id": "363280330"
+              },
+              {
+                "type": "tracks",
+                "id": "538718653"
+              },
+              {
+                "type": "tracks",
+                "id": "2899602"
+              },
+              {
+                "type": "tracks",
+                "id": "346132511"
+              },
+              {
+                "type": "tracks",
+                "id": "374010299"
+              },
+              {
+                "type": "tracks",
+                "id": "207713418"
+              },
+              {
+                "type": "tracks",
+                "id": "171468502"
+              },
+              {
+                "type": "tracks",
+                "id": "207713416"
+              },
+              {
+                "type": "tracks",
+                "id": "487905290"
+              },
+              {
+                "type": "tracks",
+                "id": "13496453"
+              },
+              {
+                "type": "tracks",
+                "id": "7220729"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/2Lem3lJgkxSYGMj8yse2dlkPJCixehNShBDXXk92vCs3wrKvPxeuc/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "13496453",
+        "attributes": {
+          "title": "Buttered Popcorn",
+          "version": "Mono Version",
+          "isrc": "USUM71003265",
+          "duration": "PT2M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1962 Motown Records, a Division of UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18244989019751431,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/13496453",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "13859745",
+        "attributes": {
+          "title": "Popcorn (Instrumental)",
+          "isrc": "USA371643648",
+          "duration": "PT2M32S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "2012 Carinco Neue Medien AG"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5702031816684042,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/13859745",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "171468502",
+        "attributes": {
+          "title": "Hot Buttered Popcorn",
+          "isrc": "USCGH2165118",
+          "duration": "PT3M2S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2021 Poor Man's Whiskey"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06470566342070429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/171468502",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "18872162",
+        "attributes": {
+          "title": "Popcorn Hot Butter",
+          "isrc": "NLG620492054",
+          "duration": "PT3M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2012 Smith & Co"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2563103772964611,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/18872162",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "207713416",
+        "attributes": {
+          "title": "Butter",
+          "isrc": "QM6MZ2156864",
+          "duration": "PT2M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© 2021 BIGHIT MUSIC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5250064028177799,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/207713416",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "207713418",
+        "attributes": {
+          "title": "Butter (Hotter Remix)",
+          "isrc": "QM6P42115677",
+          "duration": "PT2M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© 2021 BIGHIT MUSIC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2244910893562108,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/207713418",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "207713495",
+        "attributes": {
+          "title": "Butter",
+          "isrc": "QM6MZ2156864",
+          "duration": "PT2M44S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© 2021 BIGHIT MUSIC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6067921482052518,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/207713495",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2795828",
+        "attributes": {
+          "title": "Papillon (aka Hot Butterfly)",
+          "isrc": "USWB17900020",
+          "duration": "PT4M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1979 Warner Records Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4503396011933632,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2795828",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2899602",
+        "attributes": {
+          "title": "Butter (For Yo' Popcorn)",
+          "isrc": "USBN29701067",
+          "duration": "PT4M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1969 Blue Note Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34027782837852444,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2899602",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "30790053",
+        "attributes": {
+          "title": "Popcorn",
+          "version": "",
+          "isrc": "USESK1326014",
+          "duration": "PT2M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2013 Classic Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15145689116895003,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/30790053",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "31493420",
+        "attributes": {
+          "title": "Popcorn",
+          "version": "",
+          "isrc": "USESK1305750",
+          "duration": "PT2M33S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2013 Classic Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24283919702606124,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/31493420",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "346132503",
+        "attributes": {
+          "title": "Hot Butter Popcorn, Pt. 1 (feat. Cartoon Bondurant & Mike Tek) (Remastered)",
+          "isrc": "QZFZ62461724",
+          "duration": "PT1M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Tek Nickel Music & Acid Kult Muzick"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.07143085449934006,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/346132503",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "346132511",
+        "attributes": {
+          "title": "Hot Butter Popcorn, Pt. 2 (feat. Cartoon Bondurant, Mike Tek, Remi4all, Brandon Swanger, Thicc Criss, Cody Nash, D-NiAL, Official Hearseboi, Enokh Xmortiz, Ren Thomas, Megstar, Insane E, FUBAR! & H8trid)",
+          "isrc": "QZFZ62464241",
+          "duration": "PT6M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Tek Nickel Music & Acid Kult Muzick"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04610504737785139,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/346132511",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "352091434",
+        "attributes": {
+          "title": "Popcorn",
+          "isrc": "DEKB72096466",
+          "duration": "PT2M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Acewonder Ltd."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.35988077287181597,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/352091434",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "363280330",
+        "attributes": {
+          "title": "Terabit hot butter popcorn",
+          "isrc": "QZMEN2428608",
+          "duration": "PT1M21S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Partyapa Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11865115910768509,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/363280330",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36682356",
+        "attributes": {
+          "title": "Popcorn",
+          "isrc": "USKYW1449563",
+          "duration": "PT2M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "© 2014 K-tel"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15146008479571307,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36682356",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "374010299",
+        "attributes": {
+          "title": "Hot Butter Summertime",
+          "isrc": "USAT22405557",
+          "duration": "PT2M24S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2024 Atlantic Recording Corporation and Vinculum Music LLC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21628926282479172,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/374010299",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "487905290",
+        "attributes": {
+          "title": "Hot Butter",
+          "isrc": "ES6041812102",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Everlasting Records S.L"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11695724625551095,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/487905290",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "538718653",
+        "attributes": {
+          "title": "Hot Peas & Butter (feat. AZ)",
+          "isrc": "QM6P42684085",
+          "duration": "PT2M58S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2026 FTD/ SRFSCHL, LLC"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5818524684939359,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/538718653",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "7220729",
+        "attributes": {
+          "title": "Popcorn",
+          "isrc": "USA371359287",
+          "duration": "PT2M35S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2011 Goldenlane Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2061729995312356,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/7220729",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "13496453",
+          "attributes": {
+            "title": "Buttered Popcorn",
+            "version": "Mono Version",
+            "isrc": "USUM71003265",
+            "duration": "PT2M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1962 Motown Records, a Division of UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.18244989019751431,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/13496453",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "13496449"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11108"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "13859745",
+          "attributes": {
+            "title": "Popcorn (Instrumental)",
+            "isrc": "USA371643648",
+            "duration": "PT2M32S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "2012 Carinco Neue Medien AG"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5702031816684042,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/13859745",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "13859732"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4114220"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "171468502",
+          "attributes": {
+            "title": "Hot Buttered Popcorn",
+            "isrc": "USCGH2165118",
+            "duration": "PT3M2S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2021 Poor Man's Whiskey"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06470566342070429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/171468502",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "171468501"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6551364"
+                },
+                {
+                  "type": "artists",
+                  "id": "22950596"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "18872162",
+          "attributes": {
+            "title": "Popcorn Hot Butter",
+            "isrc": "NLG620492054",
+            "duration": "PT3M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2012 Smith & Co"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2563103772964611,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/18872162",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "18872151"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3844100"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "207713416",
+          "attributes": {
+            "title": "Butter",
+            "isrc": "QM6MZ2156864",
+            "duration": "PT2M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "© 2021 BIGHIT MUSIC"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5250064028177799,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/207713416",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "207713411"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6201832"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "207713418",
+          "attributes": {
+            "title": "Butter (Hotter Remix)",
+            "isrc": "QM6P42115677",
+            "duration": "PT2M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "© 2021 BIGHIT MUSIC"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2244910893562108,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/207713418",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "207713411"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6201832"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "207713495",
+          "attributes": {
+            "title": "Butter",
+            "isrc": "QM6MZ2156864",
+            "duration": "PT2M44S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "© 2021 BIGHIT MUSIC"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6067921482052518,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/207713495",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "207713491"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6201832"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2795828",
+          "attributes": {
+            "title": "Papillon (aka Hot Butterfly)",
+            "isrc": "USWB17900020",
+            "duration": "PT4M8S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1979 Warner Records Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4503396011933632,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2795828",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2795826"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14023"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2899602",
+          "attributes": {
+            "title": "Butter (For Yo' Popcorn)",
+            "isrc": "USBN29701067",
+            "duration": "PT4M8S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1969 Blue Note Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34027782837852444,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2899602",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2899596"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13427"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "30790053",
+          "attributes": {
+            "title": "Popcorn",
+            "version": "",
+            "isrc": "USESK1326014",
+            "duration": "PT2M33S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2013 Classic Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15145689116895003,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/30790053",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "30790048"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4114220"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "31493420",
+          "attributes": {
+            "title": "Popcorn",
+            "version": "",
+            "isrc": "USESK1305750",
+            "duration": "PT2M33S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2013 Classic Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24283919702606124,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/31493420",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "31493408"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4114220"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "346132503",
+          "attributes": {
+            "title": "Hot Butter Popcorn, Pt. 1 (feat. Cartoon Bondurant & Mike Tek) (Remastered)",
+            "isrc": "QZFZ62461724",
+            "duration": "PT1M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Tek Nickel Music & Acid Kult Muzick"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.07143085449934006,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/346132503",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "346132498"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "45812744"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "346132511",
+          "attributes": {
+            "title": "Hot Butter Popcorn, Pt. 2 (feat. Cartoon Bondurant, Mike Tek, Remi4all, Brandon Swanger, Thicc Criss, Cody Nash, D-NiAL, Official Hearseboi, Enokh Xmortiz, Ren Thomas, Megstar, Insane E, FUBAR! & H8trid)",
+            "isrc": "QZFZ62464241",
+            "duration": "PT6M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Tek Nickel Music & Acid Kult Muzick"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04610504737785139,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/346132511",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "346132498"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "45812744"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "352091434",
+          "attributes": {
+            "title": "Popcorn",
+            "isrc": "DEKB72096466",
+            "duration": "PT2M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Acewonder Ltd."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.35988077287181597,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/352091434",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "352091419"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4114220"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "363280330",
+          "attributes": {
+            "title": "Terabit hot butter popcorn",
+            "isrc": "QZMEN2428608",
+            "duration": "PT1M21S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Partyapa Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11865115910768509,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/363280330",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "363280329"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "47792974"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36682356",
+          "attributes": {
+            "title": "Popcorn",
+            "isrc": "USKYW1449563",
+            "duration": "PT2M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "© 2014 K-tel"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15146008479571307,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36682356",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36682350"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4114220"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "374010299",
+          "attributes": {
+            "title": "Hot Butter Summertime",
+            "isrc": "USAT22405557",
+            "duration": "PT2M24S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2024 Atlantic Recording Corporation and Vinculum Music LLC"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21628926282479172,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/374010299",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "374010293"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16793897"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "487905290",
+          "attributes": {
+            "title": "Hot Butter",
+            "isrc": "ES6041812102",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2018 Everlasting Records S.L"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11695724625551095,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/487905290",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "487905288"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9149809"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "538718653",
+          "attributes": {
+            "title": "Hot Peas & Butter (feat. AZ)",
+            "isrc": "QM6P42684085",
+            "duration": "PT2M58S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2026 FTD/ SRFSCHL, LLC"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5818524684939359,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/538718653",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "538718650"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5432743"
+                },
+                {
+                  "type": "artists",
+                  "id": "4919652"
+                },
+                {
+                  "type": "artists",
+                  "id": "3603183"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "7220729",
+          "attributes": {
+            "title": "Popcorn",
+            "isrc": "USA371359287",
+            "duration": "PT2M35S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2011 Goldenlane Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2061729995312356,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/7220729",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "7220691"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4811451"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "13496449",
+          "attributes": {
+            "title": "Meet The Supremes - Expanded Edition",
+            "albumType": "ALBUM",
+            "releaseDate": "1962-01-01",
+            "copyright": {
+              "text": "© 2010 Motown Records, a Division of UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "11108"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "13859732",
+          "attributes": {
+            "title": "One-Hit Wonders! (Original – Recordings)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-02-21",
+            "copyright": {
+              "text": "2012 Carinco Neue Medien AG"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "171468501",
+          "attributes": {
+            "title": "Hot Buttered Popcorn",
+            "albumType": "SINGLE",
+            "releaseDate": "2021-02-26",
+            "copyright": {
+              "text": "2021 Poor Man's Whiskey"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6551364"
+                },
+                {
+                  "type": "artists",
+                  "id": "22950596"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "18872151",
+          "attributes": {
+            "title": "House Masters At Work, Vol. 12 (Digital Only)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-04-19",
+            "copyright": {
+              "text": "2012 Nuova Fresca ed. Mus. Srl."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Digital Only"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "207713411",
+          "attributes": {
+            "title": "Butter (Hotter, Sweeter, Cooler)",
+            "albumType": "EP",
+            "releaseDate": "2021-05-21",
+            "copyright": {
+              "text": "© 2021 BIGHIT MUSIC"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6201832"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "207713491",
+          "attributes": {
+            "title": "Butter / Permission to Dance",
+            "albumType": "EP",
+            "releaseDate": "2021-07-09",
+            "copyright": {
+              "text": "© 2021 BIGHIT MUSIC"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "6201832"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2795826",
+          "attributes": {
+            "title": "Epiphany: The Best of Chaka Khan, Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "1996-11-12",
+            "copyright": {
+              "text": "© 1996 Reprise Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "14023"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2899596",
+          "attributes": {
+            "title": "Down Home Style",
+            "albumType": "ALBUM",
+            "releaseDate": "1969-01-01",
+            "copyright": {
+              "text": "© 1997 Blue Note Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "13427"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "30790048",
+          "attributes": {
+            "title": "The Best in Instrumentals, Vol. 2",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-01-06",
+            "copyright": {
+              "text": "(C) 2013 Classic Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "31493408",
+          "attributes": {
+            "title": "The Premier Instrumental Hits, Vol. 2",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-01-25",
+            "copyright": {
+              "text": "(C) 2013 Classic Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "346132498",
+          "attributes": {
+            "title": "The Never Ending Story Part One",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-02-29",
+            "copyright": {
+              "text": "Tek Nickel Music & Acid Kult Muzick"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "45812744"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "352091419",
+          "attributes": {
+            "title": "Leap into Spring",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-03-29",
+            "copyright": {
+              "text": "Acewonder Ltd."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "363280329",
+          "attributes": {
+            "title": "Terabit hot butter popcorn",
+            "albumType": "SINGLE",
+            "releaseDate": "2024-05-14",
+            "copyright": {
+              "text": "Partyapa Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "47792974"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "36682350",
+          "attributes": {
+            "title": "Wipeout - 24 Instrumental Greats",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-08-11",
+            "copyright": {
+              "text": "© 2014 K-tel"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "374010293",
+          "attributes": {
+            "title": "Hot Butter Summertime",
+            "albumType": "SINGLE",
+            "releaseDate": "2024-07-18",
+            "copyright": {
+              "text": "vnclm_ / Atlantic, © 2024 Vinculum Music LLC and Atlantic Recording Corporation"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "16793897"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "487905288",
+          "attributes": {
+            "title": "La Sandunguera",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-04-06",
+            "copyright": {
+              "text": "2018 Everlasting Records S.L"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9149809"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "538718650",
+          "attributes": {
+            "title": "Price of Pain",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-07-29",
+            "copyright": {
+              "text": "(C) 2026 FTD/ SRFSCHL, LLC"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5432743"
+                },
+                {
+                  "type": "artists",
+                  "id": "4919652"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "7220691",
+          "attributes": {
+            "title": "100 Disco Club Hits of the '70s, '80s & '90s",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-05-25",
+            "copyright": {
+              "text": "(C) 2011 Goldenlane Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "11108",
+          "attributes": {
+            "name": "The Supremes"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "13427",
+          "attributes": {
+            "name": "Brother Jack McDuff"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "14023",
+          "attributes": {
+            "name": "Chaka Khan"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16793897",
+          "attributes": {
+            "name": "Flyana Boss"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "22950596",
+          "attributes": {
+            "name": "Whiskey Family Band"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3603183",
+          "attributes": {
+            "name": "AZ"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3844100",
+          "attributes": {
+            "name": "Matteo Strocchi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4114220",
+          "attributes": {
+            "name": "Hot Butter"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "45812744",
+          "attributes": {
+            "name": "Brostradamus"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "47792974",
+          "attributes": {
+            "name": "Terabit Lan"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4811451",
+          "attributes": {
+            "name": "Hot Popcorn"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4919652",
+          "attributes": {
+            "name": "Harry Fraud"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5432743",
+          "attributes": {
+            "name": "Dave East"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6201832",
+          "attributes": {
+            "name": "BTS"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6551364",
+          "attributes": {
+            "name": "Poor Man's Whiskey"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9149809",
+          "attributes": {
+            "name": "Nathy Peluso"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "13496453",
+        "attributes": {
+          "title": "Buttered Popcorn",
+          "version": "Mono Version",
+          "isrc": "USUM71003265",
+          "duration": "PT2M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1962 Motown Records, a Division of UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18244989019751431,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/13496453",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "13496449"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11108"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "13496449",
+        "attributes": {
+          "title": "Meet The Supremes - Expanded Edition",
+          "albumType": "ALBUM",
+          "releaseDate": "1962-01-01",
+          "copyright": {
+            "text": "© 2010 Motown Records, a Division of UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "11108"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "11108",
+        "attributes": {
+          "name": "The Supremes"
+        }
+      }
+    ]
+  }
+}

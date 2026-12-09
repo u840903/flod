@@ -1,0 +1,2367 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Giorgio Moroder",
+    "title": "Chase"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "2fNdpUCtHwSWXp33ZNY6Oh05OvZMvExl5vpqAku4uMNpf8pZuWuLpAmpB",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "573224"
+              },
+              {
+                "type": "tracks",
+                "id": "20115559"
+              },
+              {
+                "type": "tracks",
+                "id": "19020561"
+              },
+              {
+                "type": "tracks",
+                "id": "241291743"
+              },
+              {
+                "type": "tracks",
+                "id": "278238200"
+              },
+              {
+                "type": "tracks",
+                "id": "211822893"
+              },
+              {
+                "type": "tracks",
+                "id": "293301137"
+              },
+              {
+                "type": "tracks",
+                "id": "513802776"
+              },
+              {
+                "type": "tracks",
+                "id": "324358757"
+              },
+              {
+                "type": "tracks",
+                "id": "3291301"
+              },
+              {
+                "type": "tracks",
+                "id": "17045847"
+              },
+              {
+                "type": "tracks",
+                "id": "94947819"
+              },
+              {
+                "type": "tracks",
+                "id": "17870544"
+              },
+              {
+                "type": "tracks",
+                "id": "137556243"
+              },
+              {
+                "type": "tracks",
+                "id": "87579725"
+              },
+              {
+                "type": "tracks",
+                "id": "20024393"
+              },
+              {
+                "type": "tracks",
+                "id": "165651188"
+              },
+              {
+                "type": "tracks",
+                "id": "191943225"
+              },
+              {
+                "type": "tracks",
+                "id": "452496603"
+              },
+              {
+                "type": "tracks",
+                "id": "250106445"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/2fNdpUCtHwSWXp33ZNY6Oh05OvZMvExl5vpqAku4uMNpf8pZuWuLpAmpB/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "137556243",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Enne Remix",
+          "isrc": "DEDD72020003",
+          "duration": "PT7M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18244989019751431,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/137556243",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "165651188",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Enne Remix",
+          "isrc": "DEDD72020003",
+          "duration": "PT7M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2772125005722046,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/165651188",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "17045847",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Jam & Spoon Radio Mix",
+          "isrc": "FR6V80033042",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Armada Music B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2790971385144137,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/17045847",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "17870544",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Jam & Spoon Radio Mix",
+          "isrc": "FR6V80048066",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Raboisen Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21131088993764804,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/17870544",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "19020561",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Jam & Spoon Radio Mix",
+          "isrc": "FR6V80033042",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Armada Music B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.46120747125727296,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/19020561",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "191943225",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Instrumental",
+          "isrc": "DEDD72020017",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27135133743286133,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/191943225",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "20024393",
+        "attributes": {
+          "title": "Chase",
+          "version": "1985 Remix by Brian Reeves - Remastered",
+          "isrc": "DED461300369",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2013 Repertoire Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.30300697036502644,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/20024393",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "20115559",
+        "attributes": {
+          "title": "Giorgio by Moroder",
+          "isrc": "USQX91300103",
+          "duration": "PT9M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2013 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.8038261916047288,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/20115559",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "211822893",
+        "attributes": {
+          "title": "Giorgio by Moroder",
+          "isrc": "USQX91300103",
+          "duration": "PT9M5S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2013 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.552670438032296,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/211822893",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "241291743",
+        "attributes": {
+          "title": "The Chase",
+          "isrc": "USQ4E2101015",
+          "duration": "PT4M5S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1983 Universal Studios"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2632826239233583,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/241291743",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "250106445",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Jam & Spoon Radio MIx",
+          "isrc": "DEDD72020012",
+          "duration": "PT3M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09670642509888933,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/250106445",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "278238200",
+        "attributes": {
+          "title": "Chase",
+          "version": "From \"Midnight Express\" Soundtrack",
+          "isrc": "USPR37900070",
+          "duration": "PT8M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22324124169269885,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/278238200",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "293301137",
+        "attributes": {
+          "title": "Giorgio by Moroder",
+          "isrc": "USQX91300103",
+          "duration": "PT9M5S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2013 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5320903110493942,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/293301137",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "324358757",
+        "attributes": {
+          "title": "Chase",
+          "version": "Single Version",
+          "isrc": "USPR37902463",
+          "duration": "PT3M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20106093921999943,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/324358757",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3291301",
+        "attributes": {
+          "title": "Paul's Theme (Jogging Chase)",
+          "isrc": "USMC18212800",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1982 UMG Recordings, Inc."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.31910448857919177,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3291301",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "452496603",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Martin Brodin 2025 Revised Radio Mix",
+          "isrc": "SEVMN2500501",
+          "duration": "PT3M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2025 MB Disco under exclusive license from Caus-N'-ff-ct"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22022240041250002,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/452496603",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "513802776",
+        "attributes": {
+          "title": "Chase",
+          "version": "Martin Brodin Remix",
+          "isrc": "SEVMN2600801",
+          "duration": "PT4M2S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "MB Disco under exclusive license from Caus-N'-ff-ct"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28825704698219456,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/513802776",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "573224",
+        "attributes": {
+          "title": "Chase",
+          "isrc": "USPR37900070",
+          "duration": "PT8M26S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1978 The Island Def Jam Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6664330373500341,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/573224",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "87579725",
+        "attributes": {
+          "title": "The Chase 2011",
+          "version": "Martin Brodin Remix",
+          "isrc": "SEVMN1100101",
+          "duration": "PT6M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2011 MB DISCO"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2223021837995582,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/87579725",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "94947819",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Jam & Spoon Radio Mix",
+          "isrc": "FR6V80033042",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Armada Music B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27040061354637146,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/94947819",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "137556243",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Enne Remix",
+            "isrc": "DEDD72020003",
+            "duration": "PT7M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Solaris Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.18244989019751431,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/137556243",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "137556242"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "165651188",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Enne Remix",
+            "isrc": "DEDD72020003",
+            "duration": "PT7M16S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Solaris Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2772125005722046,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/165651188",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "165651174"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "17045847",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Jam & Spoon Radio Mix",
+            "isrc": "FR6V80033042",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2790971385144137,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/17045847",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "17045838"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "17870544",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Jam & Spoon Radio Mix",
+            "isrc": "FR6V80048066",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Raboisen Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21131088993764804,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/17870544",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "17870542"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "19020561",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Jam & Spoon Radio Mix",
+            "isrc": "FR6V80033042",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.46120747125727296,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/19020561",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "19020542"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "191943225",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Instrumental",
+            "isrc": "DEDD72020017",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Solaris Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27135133743286133,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/191943225",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "191943207"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "20024393",
+          "attributes": {
+            "title": "Chase",
+            "version": "1985 Remix by Brian Reeves - Remastered",
+            "isrc": "DED461300369",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2013 Repertoire Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.30300697036502644,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/20024393",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "20024386"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                },
+                {
+                  "type": "artists",
+                  "id": "5947039"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "20115559",
+          "attributes": {
+            "title": "Giorgio by Moroder",
+            "isrc": "USQX91300103",
+            "duration": "PT9M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2013 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.8038261916047288,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/20115559",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "20115556"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8847"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "211822893",
+          "attributes": {
+            "title": "Giorgio by Moroder",
+            "isrc": "USQX91300103",
+            "duration": "PT9M5S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2013 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.552670438032296,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/211822893",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "211822890"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8847"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "241291743",
+          "attributes": {
+            "title": "The Chase",
+            "isrc": "USQ4E2101015",
+            "duration": "PT4M5S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1983 Universal Studios"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2632826239233583,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/241291743",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "241291723"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "250106445",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Jam & Spoon Radio MIx",
+            "isrc": "DEDD72020012",
+            "duration": "PT3M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Solaris Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09670642509888933,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/250106445",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "250106434"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "278238200",
+          "attributes": {
+            "title": "Chase",
+            "version": "From \"Midnight Express\" Soundtrack",
+            "isrc": "USPR37900070",
+            "duration": "PT8M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22324124169269885,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/278238200",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "278238150"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "293301137",
+          "attributes": {
+            "title": "Giorgio by Moroder",
+            "isrc": "USQX91300103",
+            "duration": "PT9M5S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2013 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5320903110493942,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/293301137",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "293301129"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8847"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "324358757",
+          "attributes": {
+            "title": "Chase",
+            "version": "Single Version",
+            "isrc": "USPR37902463",
+            "duration": "PT3M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.20106093921999943,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/324358757",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "324358752"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3291301",
+          "attributes": {
+            "title": "Paul's Theme (Jogging Chase)",
+            "isrc": "USMC18212800",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1982 UMG Recordings, Inc."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.31910448857919177,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3291301",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3291295"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "452496603",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Martin Brodin 2025 Revised Radio Mix",
+            "isrc": "SEVMN2500501",
+            "duration": "PT3M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2025 MB Disco under exclusive license from Caus-N'-ff-ct"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22022240041250002,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/452496603",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "452496602"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "513802776",
+          "attributes": {
+            "title": "Chase",
+            "version": "Martin Brodin Remix",
+            "isrc": "SEVMN2600801",
+            "duration": "PT4M2S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "MB Disco under exclusive license from Caus-N'-ff-ct"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28825704698219456,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/513802776",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "513802774"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                },
+                {
+                  "type": "artists",
+                  "id": "3524024"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "573224",
+          "attributes": {
+            "title": "Chase",
+            "isrc": "USPR37900070",
+            "duration": "PT8M26S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1978 The Island Def Jam Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6664330373500341,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/573224",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "573223"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "87579725",
+          "attributes": {
+            "title": "The Chase 2011",
+            "version": "Martin Brodin Remix",
+            "isrc": "SEVMN1100101",
+            "duration": "PT6M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2011 MB DISCO"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2223021837995582,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/87579725",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "87579724"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                },
+                {
+                  "type": "artists",
+                  "id": "3524024"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "94947819",
+          "attributes": {
+            "title": "The Chase",
+            "version": "Jam & Spoon Radio Mix",
+            "isrc": "FR6V80033042",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27040061354637146,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/94947819",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "94947800"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "137556242",
+          "attributes": {
+            "title": "The Chase (Enne Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "1993-02-17",
+            "copyright": {
+              "text": "Solaris Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "165651174",
+          "attributes": {
+            "title": "Club Remixes Selection, Vol. 4 (Back to the Roots)",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-12-28",
+            "copyright": {
+              "text": "Solaris Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "17045838",
+          "attributes": {
+            "title": "Trance - The Early Years (1997-2002)",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-09-21",
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "17870542",
+          "attributes": {
+            "title": "The Chase (The Classic Mixes Europe)",
+            "albumType": "EP",
+            "releaseDate": "2000-08-07",
+            "copyright": {
+              "text": "Raboisen Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "The Classic Mixes Europe"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "19020542",
+          "attributes": {
+            "title": "50 Best Trance Hits Ever, Vol. 2",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-03-22",
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "191943207",
+          "attributes": {
+            "title": "Instrumental Remixes, Vol. 1",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-08-20",
+            "copyright": {
+              "text": "Solaris Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "20024386",
+          "attributes": {
+            "title": "Best of Electronic Disco (Deluxe Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-06-24",
+            "copyright": {
+              "text": "(C) 2013 Repertoire Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "20115556",
+          "attributes": {
+            "title": "Random Access Memories",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-05-20",
+            "copyright": {
+              "text": "(P)  2013 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8847"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "211822890",
+          "attributes": {
+            "title": "Random Access Memories",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-05-20",
+            "copyright": {
+              "text": "(P)  2013 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8847"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "241291723",
+          "attributes": {
+            "title": "Scarface (Expanded Motion Picture Soundtrack)",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-09-09",
+            "copyright": {
+              "text": "1983 Universal Studios"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "250106434",
+          "attributes": {
+            "title": "Radio Edits, Vol. 2",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-09-30",
+            "copyright": {
+              "text": "Solaris Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "278238150",
+          "attributes": {
+            "title": "Best of Disco Music- Classics",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-03-01",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "293301129",
+          "attributes": {
+            "title": "Random Access Memories (10th Anniversary Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-05-20",
+            "copyright": {
+              "text": "(P) 2023 Daft Life Limited under exclusive license to Columbia Records, a Division of Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "10th Anniversary Edition"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8847"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "324358752",
+          "attributes": {
+            "title": "70s Movie Hits Collected (Seventies Soundtrack)",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-11-02",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3291295",
+          "attributes": {
+            "title": "Cat People",
+            "albumType": "ALBUM",
+            "releaseDate": "1982-01-01",
+            "copyright": {
+              "text": "© 1982 Backstreet Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "452496602",
+          "attributes": {
+            "title": "The Chase (Martin Brodin 2025 Revised Radio Mix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-08-22",
+            "copyright": {
+              "text": "(C) 2025 MB Disco"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "513802774",
+          "attributes": {
+            "title": "Chase (Martin Brodin Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-04-24",
+            "copyright": {
+              "text": "MB Disco"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Martin Brodin Remix"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                },
+                {
+                  "type": "artists",
+                  "id": "3524024"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "573223",
+          "attributes": {
+            "title": "Midnight Express (Original Motion Picture Soundtrack)",
+            "albumType": "ALBUM",
+            "releaseDate": "1978-01-01",
+            "copyright": {
+              "text": "© 1978 The Island Def Jam Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Original Motion Picture Soundtrack"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "87579724",
+          "attributes": {
+            "title": "The Chase 2011",
+            "albumType": "SINGLE",
+            "releaseDate": "2011-01-27",
+            "copyright": {
+              "text": "(C) 2011 MB DISCO"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "7540"
+                },
+                {
+                  "type": "artists",
+                  "id": "3524024"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "94947800",
+          "attributes": {
+            "title": "50 Best Trance Hits Ever, Vol. 2",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-03-22",
+            "copyright": {
+              "text": "Armada Music B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3524024",
+          "attributes": {
+            "name": "Martin Brodin"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5947039",
+          "attributes": {
+            "name": "Joe Esposito"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7540",
+          "attributes": {
+            "name": "Giorgio Moroder"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8847",
+          "attributes": {
+            "name": "Daft Punk"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "137556243",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Enne Remix",
+          "isrc": "DEDD72020003",
+          "duration": "PT7M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.18244989019751431,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/137556243",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "137556242"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7540"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "139853961",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Enne Remix",
+          "isrc": "DEDD72020003",
+          "duration": "PT7M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/139853961",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "139853951"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7540"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "165651188",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Enne Remix",
+          "isrc": "DEDD72020003",
+          "duration": "PT7M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2772125005722046,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/165651188",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "165651174"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7540"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "247271831",
+        "attributes": {
+          "title": "The Chase",
+          "version": "Enne Remix",
+          "isrc": "DEDD72020003",
+          "duration": "PT7M16S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Tenor Recordings"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08272154629230499,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/247271831",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "247271829"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7540"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "137556242",
+        "attributes": {
+          "title": "The Chase (Enne Remix)",
+          "albumType": "SINGLE",
+          "releaseDate": "1993-02-17",
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7540"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "139853951",
+        "attributes": {
+          "title": "Giorgio Moroder Classics the Chase Remixes, Vol. 1",
+          "albumType": "EP",
+          "releaseDate": "2020-02-07",
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7540"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "165651174",
+        "attributes": {
+          "title": "Club Remixes Selection, Vol. 4 (Back to the Roots)",
+          "albumType": "ALBUM",
+          "releaseDate": "2020-12-28",
+          "copyright": {
+            "text": "Solaris Records"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "7540"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "247271829",
+        "attributes": {
+          "title": "That House Vibe, Vol. 3",
+          "albumType": "ALBUM",
+          "releaseDate": "2021-03-12",
+          "copyright": {
+            "text": "Tenor Recordings"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "7540",
+        "attributes": {
+          "name": "Giorgio Moroder"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,3218 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Lucio Dalla",
+    "title": "Caruso"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "2Lem3lJgkxSYGMj8yse2dlkPSzVVEBmuFtU2IsomsWmFEDN9K3DGJ",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "1723348"
+              },
+              {
+                "type": "tracks",
+                "id": "7234885"
+              },
+              {
+                "type": "tracks",
+                "id": "14569711"
+              },
+              {
+                "type": "tracks",
+                "id": "663047"
+              },
+              {
+                "type": "tracks",
+                "id": "572260777"
+              },
+              {
+                "type": "tracks",
+                "id": "572260778"
+              },
+              {
+                "type": "tracks",
+                "id": "23908950"
+              },
+              {
+                "type": "tracks",
+                "id": "285035624"
+              },
+              {
+                "type": "tracks",
+                "id": "1287465"
+              },
+              {
+                "type": "tracks",
+                "id": "107949"
+              },
+              {
+                "type": "tracks",
+                "id": "1722952"
+              },
+              {
+                "type": "tracks",
+                "id": "501160"
+              },
+              {
+                "type": "tracks",
+                "id": "1129145"
+              },
+              {
+                "type": "tracks",
+                "id": "2823596"
+              },
+              {
+                "type": "tracks",
+                "id": "3146706"
+              },
+              {
+                "type": "tracks",
+                "id": "96405685"
+              },
+              {
+                "type": "tracks",
+                "id": "33144771"
+              },
+              {
+                "type": "tracks",
+                "id": "329557816"
+              },
+              {
+                "type": "tracks",
+                "id": "688112"
+              },
+              {
+                "type": "tracks",
+                "id": "8315672"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/2Lem3lJgkxSYGMj8yse2dlkPSzVVEBmuFtU2IsomsWmFEDN9K3DGJ/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "107949",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17718417211182785,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/107949",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1129145",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "GBF078810720",
+          "duration": "PT5M21S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1988 Dama Luma s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5792884864584914,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1129145",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1287465",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28665801882743835,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1287465",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14569711",
+        "attributes": {
+          "title": "Lucio dalla: Caruso",
+          "isrc": "FR6V81297458",
+          "duration": "PT5M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Kicco Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19931473473246808,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14569711",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1722952",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1722952",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1723348",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5820195816772439,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1723348",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23908950",
+        "attributes": {
+          "title": "Caruso (Live 2004)",
+          "isrc": "ITK871300035",
+          "duration": "PT6M9S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2013 Fonoprint Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1615595893972489,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23908950",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "2823596",
+        "attributes": {
+          "title": "Caruso",
+          "version": "live",
+          "isrc": "ITC750800020",
+          "duration": "PT5M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2008 Pressing Line Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09673389571757067,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/2823596",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "285035624",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB002300483",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3320259871347809,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/285035624",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3146706",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06424373450877764,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3146706",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "329557816",
+        "attributes": {
+          "title": "Caruso",
+          "version": "Bonus track",
+          "isrc": "ITB002301432",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2023 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08922353359247963,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/329557816",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "33144771",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09235081577351609,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/33144771",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "501160",
+        "attributes": {
+          "title": "Caruso (with Lucio Dalla)",
+          "isrc": "ES5029700065",
+          "duration": "PT5M39S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 BMG Music Spain S.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.29151505686958823,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/501160",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "572260777",
+        "attributes": {
+          "title": "Caruso",
+          "version": "Remastered in 192 KHz",
+          "isrc": "ITB001700969",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5339936901257144,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/572260777",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "572260778",
+        "attributes": {
+          "title": "Caruso",
+          "version": "Live al Teatro Goldoni di Venezia, 1989",
+          "isrc": "ITB002601315",
+          "duration": "PT5M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2026 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5339936901257144,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/572260778",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "663047",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43930393878497986,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/663047",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "688112",
+        "attributes": {
+          "title": "Cosa sarà",
+          "isrc": "ITB007800872",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1978 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.39102624137366704,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/688112",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "7234885",
+        "attributes": {
+          "title": "Dalla: Caruso",
+          "isrc": "GBF079240504",
+          "duration": "PT5M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1993 Decca Music Group Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4368552241464589,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/7234885",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "8315672",
+        "attributes": {
+          "title": "Caruso (Lucio Dalla)",
+          "isrc": "BGA261120411",
+          "duration": "PT4M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2010 Yo Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12525183920564992,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/8315672",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "96405685",
+        "attributes": {
+          "title": "Caruso",
+          "version": "Remastered in 192 KHz",
+          "isrc": "ITB001700969",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1188037667257426,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/96405685",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "107949",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "ITB008600207",
+            "duration": "PT5M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17718417211182785,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/107949",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "107943"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1129145",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "GBF078810720",
+            "duration": "PT5M21S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1988 Dama Luma s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5792884864584914,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1129145",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1129119"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5557"
+                },
+                {
+                  "type": "artists",
+                  "id": "5887625"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1287465",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "ITB008600207",
+            "duration": "PT5M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.28665801882743835,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1287465",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "699089"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "14569711",
+          "attributes": {
+            "title": "Lucio dalla: Caruso",
+            "isrc": "FR6V81297458",
+            "duration": "PT5M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Kicco Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19931473473246808,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/14569711",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "14569704"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4558860"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1722952",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "ITB008600207",
+            "duration": "PT5M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10133492164004973,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1722952",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1722919"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1723348",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "ITB008600207",
+            "duration": "PT5M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5820195816772439,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1723348",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1722834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23908950",
+          "attributes": {
+            "title": "Caruso (Live 2004)",
+            "isrc": "ITK871300035",
+            "duration": "PT6M9S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2013 Fonoprint Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1615595893972489,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23908950",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23908939"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "2823596",
+          "attributes": {
+            "title": "Caruso",
+            "version": "live",
+            "isrc": "ITC750800020",
+            "duration": "PT5M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2008 Pressing Line Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09673389571757067,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/2823596",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "2823576"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "285035624",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "ITB002300483",
+            "duration": "PT5M13S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3320259871347809,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/285035624",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "285035623"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "3146706",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "ITB008600207",
+            "duration": "PT5M11S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06424373450877764,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/3146706",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "3146686"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "329557816",
+          "attributes": {
+            "title": "Caruso",
+            "version": "Bonus track",
+            "isrc": "ITB002301432",
+            "duration": "PT5M12S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2023 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08922353359247963,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/329557816",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "329557774"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "33144771",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "ITB008600207",
+            "duration": "PT5M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09235081577351609,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/33144771",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "33144768"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "88837387"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "501160",
+          "attributes": {
+            "title": "Caruso (with Lucio Dalla)",
+            "isrc": "ES5029700065",
+            "duration": "PT5M39S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1997 BMG Music Spain S.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.29151505686958823,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/501160",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "501156"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4321"
+                },
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "572260777",
+          "attributes": {
+            "title": "Caruso",
+            "version": "Remastered in 192 KHz",
+            "isrc": "ITB001700969",
+            "duration": "PT5M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5339936901257144,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/572260777",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "572260776"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "572260778",
+          "attributes": {
+            "title": "Caruso",
+            "version": "Live al Teatro Goldoni di Venezia, 1989",
+            "isrc": "ITB002601315",
+            "duration": "PT5M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2026 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5339936901257144,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/572260778",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "572260776"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "663047",
+          "attributes": {
+            "title": "Caruso",
+            "isrc": "ITB008600207",
+            "duration": "PT5M13S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43930393878497986,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/663047",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "662969"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "688112",
+          "attributes": {
+            "title": "Cosa sarà",
+            "isrc": "ITB007800872",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1978 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.39102624137366704,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/688112",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "687435"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                },
+                {
+                  "type": "artists",
+                  "id": "2338"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "7234885",
+          "attributes": {
+            "title": "Dalla: Caruso",
+            "isrc": "GBF079240504",
+            "duration": "PT5M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1993 Decca Music Group Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4368552241464589,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/7234885",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "7234881"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5557"
+                },
+                {
+                  "type": "artists",
+                  "id": "2450"
+                },
+                {
+                  "type": "artists",
+                  "id": "5924423"
+                },
+                {
+                  "type": "artists",
+                  "id": "5924422"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "8315672",
+          "attributes": {
+            "title": "Caruso (Lucio Dalla)",
+            "isrc": "BGA261120411",
+            "duration": "PT4M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2010 Yo Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12525183920564992,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/8315672",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "8315661"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                },
+                {
+                  "type": "artists",
+                  "id": "4126860"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "96405685",
+          "attributes": {
+            "title": "Caruso",
+            "version": "Remastered in 192 KHz",
+            "isrc": "ITB001700969",
+            "duration": "PT5M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.1188037667257426,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/96405685",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "96405647"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "107943",
+          "attributes": {
+            "title": "Caro Amico Ti Scrivo...",
+            "albumType": "ALBUM",
+            "releaseDate": "2002-10-29",
+            "copyright": {
+              "text": "This Compilation (P) 2002 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1129119",
+          "attributes": {
+            "title": "Luciano Pavarotti - The Best",
+            "albumType": "ALBUM",
+            "releaseDate": "2005-01-01",
+            "copyright": {
+              "text": "© 2005 Decca Music Group Limited"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5557"
+                },
+                {
+                  "type": "artists",
+                  "id": "6026635"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "14569704",
+          "attributes": {
+            "title": "Stardust, Vol. 2",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-04-02",
+            "copyright": {
+              "text": "Kicco Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4558860"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1722834",
+          "attributes": {
+            "title": "12000 lune",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-10-09",
+            "copyright": {
+              "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAIMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1722919",
+          "attributes": {
+            "title": "12000 lune",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-10-09",
+            "copyright": {
+              "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAIMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "23908939",
+          "attributes": {
+            "title": "In quella notte di stelle (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-10-01",
+            "copyright": {
+              "text": "This Product (P) 2013 Fonoprint S.r.l. Under exclusive license to Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "2823576",
+          "attributes": {
+            "title": "La Neve Con La Luna......",
+            "albumType": "ALBUM",
+            "releaseDate": "2008-01-22",
+            "copyright": {
+              "text": "(P) 2008 Pressing Line Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "285035623",
+          "attributes": {
+            "title": "Dallamericaruso",
+            "albumType": "ALBUM",
+            "releaseDate": "1995-11-14",
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "3146686",
+          "attributes": {
+            "title": "Passione",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-10-23",
+            "copyright": {
+              "text": "(P) 2009 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "329557774",
+          "attributes": {
+            "title": "Dallamericaruso - Live at Village Gate, New York 23/03/1986",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-11-20",
+            "copyright": {
+              "text": "(P) 2023 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "33144768",
+          "attributes": {
+            "title": "Passione Italia!",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-08-20",
+            "copyright": {
+              "text": "(P) 2014 Sony Music Entertainment Sweden AB"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "501156",
+          "attributes": {
+            "title": "Mirame",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-07-01",
+            "copyright": {
+              "text": "(P) 1997 BMG Music Spain, S.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4321"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "572260776",
+          "attributes": {
+            "title": "Caruso",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-10-27",
+            "copyright": {
+              "text": "(P) 2026 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "662969",
+          "attributes": {
+            "title": "Dallamericaruso",
+            "albumType": "ALBUM",
+            "releaseDate": "1995-11-14",
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "687435",
+          "attributes": {
+            "title": "Lucio Dalla",
+            "albumType": "ALBUM",
+            "releaseDate": "1979-01-01",
+            "copyright": {
+              "text": "(P) 1979 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "699089",
+          "attributes": {
+            "title": "Dig'Hits All Italie",
+            "albumType": "ALBUM",
+            "releaseDate": "2006-10-02",
+            "copyright": {
+              "text": "(P) 2006 SONY BMG MUSIC ENTERTAINMENT"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "7234881",
+          "attributes": {
+            "title": "Pavarotti & Friends",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-01-01",
+            "copyright": {
+              "text": "© 1993 Decca Music Group Limited"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5557"
+                },
+                {
+                  "type": "artists",
+                  "id": "17356"
+                },
+                {
+                  "type": "artists",
+                  "id": "7699"
+                },
+                {
+                  "type": "artists",
+                  "id": "2450"
+                },
+                {
+                  "type": "artists",
+                  "id": "1232"
+                },
+                {
+                  "type": "artists",
+                  "id": "10529"
+                },
+                {
+                  "type": "artists",
+                  "id": "3866"
+                },
+                {
+                  "type": "artists",
+                  "id": "9683"
+                },
+                {
+                  "type": "artists",
+                  "id": "11030"
+                },
+                {
+                  "type": "artists",
+                  "id": "24878"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "8315661",
+          "attributes": {
+            "title": "Lady In Red",
+            "albumType": "ALBUM",
+            "releaseDate": "2002-01-01",
+            "copyright": {
+              "text": "2010 Yo Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4126860"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "96405647",
+          "attributes": {
+            "title": "duvudubà",
+            "albumType": "ALBUM",
+            "releaseDate": "2018-03-30",
+            "copyright": {
+              "text": "(P) 2018 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2450"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "10529",
+          "attributes": {
+            "name": "Aaron Neville"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "11030",
+          "attributes": {
+            "name": "Brian May"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "1232",
+          "attributes": {
+            "name": "The Neville Brothers"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "17356",
+          "attributes": {
+            "name": "Sting"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2338",
+          "attributes": {
+            "name": "Francesco De Gregori"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2450",
+          "attributes": {
+            "name": "Lucio Dalla"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "24878",
+          "attributes": {
+            "name": "Bob Geldof"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3866",
+          "attributes": {
+            "name": "Suzanne Vega"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4126860",
+          "attributes": {
+            "name": "Gentlemen In Blue"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4321",
+          "attributes": {
+            "name": "Ana Belén"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4558860",
+          "attributes": {
+            "name": "Anthony Ranieri"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5557",
+          "attributes": {
+            "name": "Luciano Pavarotti"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5887625",
+          "attributes": {
+            "name": "Orchestra del Teatro Comunale di Bologna"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5924422",
+          "attributes": {
+            "name": "Aldo Sisilli"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5924423",
+          "attributes": {
+            "name": "Orchestra da Camera Arcangelo Corelli"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6026635",
+          "attributes": {
+            "name": "Harjit Mand"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "7699",
+          "attributes": {
+            "name": "Zucchero"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "88837387",
+          "attributes": {
+            "name": "Lucio Dalla"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9683",
+          "attributes": {
+            "name": "Mike Oldfield"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "1723348",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5820195816772439,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1723348",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "1722834"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "663047",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43930393878497986,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/663047",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "662969"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "107949",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17718417211182785,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/107949",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "107943"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1722952",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1722952",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "1722919"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "33144771",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09235081577351609,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/33144771",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "33144768"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "88837387"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34420697",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34420697",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "34420691"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "3146706",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06424373450877764,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/3146706",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "3146686"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1287465",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M13S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.28665801882743835,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1287465",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "699089"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "45371",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2215611187786334,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/45371",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "39907"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12270355",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21047097473416118,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12270355",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "12270336"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "12198211",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1830605633952624,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/12198211",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "12198203"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34843145",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14855123769011,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34843145",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "34843139"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34876366",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1264481081283186,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34876366",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "34876365"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "33668825",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11022967845201492,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/33668825",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "33668809"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "33693210",
+        "attributes": {
+          "title": "Caruso",
+          "isrc": "ITB008600207",
+          "duration": "PT5M11S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04621705412864685,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/33693210",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "33693194"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "107943",
+        "attributes": {
+          "title": "Caro Amico Ti Scrivo...",
+          "albumType": "ALBUM",
+          "releaseDate": "2002-10-29",
+          "copyright": {
+            "text": "This Compilation (P) 2002 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "12198203",
+        "attributes": {
+          "title": "Caro Amico Ti Scrivo",
+          "albumType": "ALBUM",
+          "releaseDate": "2002-10-29",
+          "copyright": {
+            "text": "This Compilation (P) 2002 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "12270336",
+        "attributes": {
+          "title": "Caro Amico Ti Scrivo...",
+          "albumType": "ALBUM",
+          "releaseDate": "2002-10-29",
+          "copyright": {
+            "text": "This Compilation (P) 2002 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "1722834",
+        "attributes": {
+          "title": "12000 lune",
+          "albumType": "ALBUM",
+          "releaseDate": "2006-10-09",
+          "copyright": {
+            "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAIMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "1722919",
+        "attributes": {
+          "title": "12000 lune",
+          "albumType": "ALBUM",
+          "releaseDate": "2006-10-09",
+          "copyright": {
+            "text": "This Compilation (P) 2006 SONY BMG MUSIC ENTERTAIMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "3146686",
+        "attributes": {
+          "title": "Passione",
+          "albumType": "ALBUM",
+          "releaseDate": "2009-10-23",
+          "copyright": {
+            "text": "(P) 2009 Sony Music Entertainment"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "33144768",
+        "attributes": {
+          "title": "Passione Italia!",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-08-20",
+          "copyright": {
+            "text": "(P) 2014 Sony Music Entertainment Sweden AB"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "33668809",
+        "attributes": {
+          "title": "#VOICES",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-04-21",
+          "copyright": {
+            "text": "(P) 2014 Sony Music Entertainment Asia Inc"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "33693194",
+        "attributes": {
+          "title": "#VOICES",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-04-21",
+          "copyright": {
+            "text": "(P) 2014 Sony Music Entertainment Asia Inc"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "34420691",
+        "attributes": {
+          "title": "Qui dove il mare luccica",
+          "albumType": "ALBUM",
+          "releaseDate": "2012-11-27",
+          "copyright": {
+            "text": "this product (P) 2012 Sony Music Entertainment Italy S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "34843139",
+        "attributes": {
+          "title": "Locos X los Cantautores",
+          "albumType": "ALBUM",
+          "releaseDate": "2013-09-30",
+          "copyright": {
+            "text": "(P)2013 De Esta Recopilación Sony Music Entertainment España, S.L."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "34876365",
+        "attributes": {
+          "title": "Locos X Italia",
+          "albumType": "ALBUM",
+          "releaseDate": "2013-11-18",
+          "copyright": {
+            "text": "(P)2013 De Esta Recopilación Sony Music Entertainment España, S.L."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "39907",
+        "attributes": {
+          "title": "Historias Y Cuentos",
+          "albumType": "ALBUM",
+          "releaseDate": "2003-04-15",
+          "copyright": {
+            "text": "(P) 2003 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "662969",
+        "attributes": {
+          "title": "Dallamericaruso",
+          "albumType": "ALBUM",
+          "releaseDate": "1995-11-14",
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2450"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "699089",
+        "attributes": {
+          "title": "Dig'Hits All Italie",
+          "albumType": "ALBUM",
+          "releaseDate": "2006-10-02",
+          "copyright": {
+            "text": "(P) 2006 SONY BMG MUSIC ENTERTAINMENT"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2450",
+        "attributes": {
+          "name": "Lucio Dalla"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "88837387",
+        "attributes": {
+          "name": "Lucio Dalla"
+        }
+      }
+    ]
+  }
+}

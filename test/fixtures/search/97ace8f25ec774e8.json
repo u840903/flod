@@ -1,0 +1,3167 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Baltimora",
+    "title": "Tarzan Boy"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "e3IqfhoCZxDh480NaDaQK6Jew7ZkMcr8I9OQ9U83ZqCh5xHk63UZMwj",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "4829970"
+              },
+              {
+                "type": "tracks",
+                "id": "1527873"
+              },
+              {
+                "type": "tracks",
+                "id": "373513916"
+              },
+              {
+                "type": "tracks",
+                "id": "4490234"
+              },
+              {
+                "type": "tracks",
+                "id": "235629626"
+              },
+              {
+                "type": "tracks",
+                "id": "4829984"
+              },
+              {
+                "type": "tracks",
+                "id": "315172318"
+              },
+              {
+                "type": "tracks",
+                "id": "27999687"
+              },
+              {
+                "type": "tracks",
+                "id": "222202920"
+              },
+              {
+                "type": "tracks",
+                "id": "6436864"
+              },
+              {
+                "type": "tracks",
+                "id": "251878188"
+              },
+              {
+                "type": "tracks",
+                "id": "240562435"
+              },
+              {
+                "type": "tracks",
+                "id": "359574908"
+              },
+              {
+                "type": "tracks",
+                "id": "309632036"
+              },
+              {
+                "type": "tracks",
+                "id": "189463764"
+              },
+              {
+                "type": "tracks",
+                "id": "183411459"
+              },
+              {
+                "type": "tracks",
+                "id": "359772674"
+              },
+              {
+                "type": "tracks",
+                "id": "320168701"
+              },
+              {
+                "type": "tracks",
+                "id": "50730683"
+              },
+              {
+                "type": "tracks",
+                "id": "39397826"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/e3IqfhoCZxDh480NaDaQK6Jew7ZkMcr8I9OQ9U83ZqCh5xHk63UZMwj/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "1527873",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7411931313529108,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1527873",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "183411459",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500035",
+          "duration": "PT3M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.0644018833628713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/183411459",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "189463764",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500035",
+          "duration": "PT3M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2792172045647493,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/189463764",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "222202920",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITUM72101484",
+          "duration": "PT3M50S",
+          "mediaTags": [
+            "DOLBY_ATMOS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.238495239936066,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/222202920",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "235629626",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500035",
+          "duration": "PT3M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1985 EMI Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.41591724297142174,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/235629626",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "240562435",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500035",
+          "duration": "PT3M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.29064953327178955,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/240562435",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "251878188",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD001000193",
+          "duration": "PT3M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 Emi Music Italy srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24050367841129985,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/251878188",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "27999687",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "version": "Dance Remix",
+          "isrc": "FR6V80244038",
+          "duration": "PT3M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "P.S. Productions"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34691011218334217,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/27999687",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "309632036",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500035",
+          "duration": "PT3M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26526349782943726,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/309632036",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "315172318",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.316009368335904,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/315172318",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "320168701",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500035",
+          "duration": "PT3M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03872776270636248,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/320168701",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "359574908",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27970450456722884,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/359574908",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "359772674",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14007315353869976,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/359772674",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "373513916",
+        "attributes": {
+          "title": "Baltimora - Tarzan Boy",
+          "isrc": "KRA251400449",
+          "duration": "PT1M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2024 RIAK"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.10133492164004973,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/373513916",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "39397826",
+        "attributes": {
+          "title": "Tarzan Boy (In the Style of Baltimora) [Karaoke Version]",
+          "isrc": "USK4W0721380",
+          "duration": "PT3M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2014 Stingray Music Group"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06420668513249647,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/39397826",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4490234",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500035",
+          "duration": "PT3M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5845847181695293,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4490234",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4829970",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD001000193",
+          "duration": "PT3M50S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 Emi Music Italy srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7429026666635371,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4829970",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4829984",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "version": "Summer Version / 2010 Digital Remaster",
+          "isrc": "ITD001000196",
+          "duration": "PT6M47S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2010 EMI Music Italy s.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4524728839226236,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4829984",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "50730683",
+        "attributes": {
+          "title": "Promienie",
+          "isrc": "PLG551402668",
+          "duration": "PT4M8S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1996 Agencja Artystyczna B. M."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21777613013354832,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/50730683",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6436864",
+        "attributes": {
+          "title": "Tarzan Boy (Original version)",
+          "isrc": "ITD008500035",
+          "duration": "PT3M53S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 The Copyright in this sound recording is owned by EMI Music Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3809179328552849,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6436864",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "1527873",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500001",
+            "duration": "PT6M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7411931313529108,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1527873",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1527872"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "183411459",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500035",
+            "duration": "PT3M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.0644018833628713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/183411459",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "183411448"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "189463764",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500035",
+            "duration": "PT3M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2792172045647493,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/189463764",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "189463739"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "222202920",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITUM72101484",
+            "duration": "PT3M50S",
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.238495239936066,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/222202920",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "222202919"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "235629626",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500035",
+            "duration": "PT3M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1985 EMI Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.41591724297142174,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/235629626",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "235629609"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "240562435",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500035",
+            "duration": "PT3M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.29064953327178955,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/240562435",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "240562385"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "251878188",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD001000193",
+            "duration": "PT3M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 Emi Music Italy srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24050367841129985,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/251878188",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "251878162"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "27999687",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "version": "Dance Remix",
+            "isrc": "FR6V80244038",
+            "duration": "PT3M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "P.S. Productions"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34691011218334217,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/27999687",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "27999678"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "309632036",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500035",
+            "duration": "PT3M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26526349782943726,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/309632036",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "309632013"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "315172318",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500001",
+            "duration": "PT6M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.316009368335904,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/315172318",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "315172297"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "320168701",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500035",
+            "duration": "PT3M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03872776270636248,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/320168701",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "320168688"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "359574908",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500001",
+            "duration": "PT6M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.27970450456722884,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/359574908",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "359574859"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "359772674",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500001",
+            "duration": "PT6M19S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14007315353869976,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/359772674",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "359772672"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "373513916",
+          "attributes": {
+            "title": "Baltimora - Tarzan Boy",
+            "isrc": "KRA251400449",
+            "duration": "PT1M51S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2024 RIAK"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.10133492164004973,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/373513916",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "373513874"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "48898757"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "39397826",
+          "attributes": {
+            "title": "Tarzan Boy (In the Style of Baltimora) [Karaoke Version]",
+            "isrc": "USK4W0721380",
+            "duration": "PT3M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2014 Stingray Music Group"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06420668513249647,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/39397826",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "39397825"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3722473"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4490234",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD008500035",
+            "duration": "PT3M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5845847181695293,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4490234",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4490229"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4829970",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "isrc": "ITD001000193",
+            "duration": "PT3M50S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 Emi Music Italy srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7429026666635371,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4829970",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4829969"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4829984",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "version": "Summer Version / 2010 Digital Remaster",
+            "isrc": "ITD001000196",
+            "duration": "PT6M47S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2010 EMI Music Italy s.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4524728839226236,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4829984",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4829969"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "50730683",
+          "attributes": {
+            "title": "Promienie",
+            "isrc": "PLG551402668",
+            "duration": "PT4M8S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1996 Agencja Artystyczna B. M."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21777613013354832,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/50730683",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "50730673"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4859113"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6436864",
+          "attributes": {
+            "title": "Tarzan Boy (Original version)",
+            "isrc": "ITD008500035",
+            "duration": "PT3M53S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1985 The Copyright in this sound recording is owned by EMI Music Italy SpA"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3809179328552849,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6436864",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6436844"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "1527872",
+          "attributes": {
+            "title": "Living In The Background",
+            "albumType": "ALBUM",
+            "releaseDate": "1985-01-01",
+            "copyright": {
+              "text": "© 1985 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "183411448",
+          "attributes": {
+            "title": "Anni ottanta- Canzoni Italiane",
+            "albumType": "ALBUM",
+            "releaseDate": "2020-03-20",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "189463739",
+          "attributes": {
+            "title": "ITALIAN HITS",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-07-05",
+            "copyright": {
+              "text": "© 2021 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "222202919",
+          "attributes": {
+            "title": "Tarzan Boy",
+            "albumType": "SINGLE",
+            "releaseDate": "1985-05-10",
+            "copyright": {
+              "text": "© 1985 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "235629609",
+          "attributes": {
+            "title": "Stranger Things: Soundtrack from the Netflix Series, Season 4",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-07-01",
+            "copyright": {
+              "text": "This compilation (P) 2022 Sony Music Entertainment"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "240562385",
+          "attributes": {
+            "title": "Italian Classics Unforgettable Songs",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-08-01",
+            "copyright": {
+              "text": "© 2022 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "251878162",
+          "attributes": {
+            "title": "80's Music Grandi Successi",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-04-28",
+            "copyright": {
+              "text": "© 2022 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "27999678",
+          "attributes": {
+            "title": "Discofox 80's Hits (Remixes)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-04-01",
+            "copyright": {
+              "text": "P.S. Productions"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Remixes"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "309632013",
+          "attributes": {
+            "title": "Bella Italia - die besten Italo Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-08-07",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "315172297",
+          "attributes": {
+            "title": "Aquí No Hay Playa Pero Sí Hay Temazos Del Verano",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-09-15",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "320168688",
+          "attributes": {
+            "title": "Nu-Disco Temazos",
+            "albumType": "ALBUM",
+            "releaseDate": "2023-10-13",
+            "copyright": {
+              "text": "© 2023 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "359574859",
+          "attributes": {
+            "title": "80s Pop Songs by uDiscover",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-05-02",
+            "copyright": {
+              "text": "© 2024 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "359772672",
+          "attributes": {
+            "title": "TOP 50 - 80s/90s Pop Hits",
+            "albumType": "ALBUM",
+            "releaseDate": "2024-05-03",
+            "copyright": {
+              "text": "© 2024 UMG Recordings, Inc."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "373513874",
+          "attributes": {
+            "title": "DJ 한용진 Car Drive Music 2014",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-07-16",
+            "copyright": {
+              "text": "2024 RIAK"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "48898757"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "39397825",
+          "attributes": {
+            "title": "The Karaoke Channel - Sing Tarzan Boy Like Baltimora",
+            "albumType": "SINGLE",
+            "releaseDate": "2008-01-01",
+            "copyright": {
+              "text": "2014 Stingray Music Group"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3722473"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4490229",
+          "attributes": {
+            "title": "Lost Hits Of The 80's (All Original Artists & Versions)",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-04-08",
+            "copyright": {
+              "text": "© 2010 Capitol Records, LLC"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "All Original Artists & Versions"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4829969",
+          "attributes": {
+            "title": "Tarzan Boy: The World Of Baltimora",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-01-01",
+            "copyright": {
+              "text": "© 2010 EMI Music Italy s.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "28273"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "50730673",
+          "attributes": {
+            "title": "Kaligula",
+            "albumType": "ALBUM",
+            "releaseDate": "1996-02-08",
+            "copyright": {
+              "text": "1996 Agencja Artystyczna B. M."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4859113"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "6436844",
+          "attributes": {
+            "title": "Massive Hits! - Summer",
+            "albumType": "ALBUM",
+            "releaseDate": "2011-04-18",
+            "copyright": {
+              "text": "© 2011 Parlophone Records Ltd, a Warner Music Group Company"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "28273",
+          "attributes": {
+            "name": "Baltimora"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3722473",
+          "attributes": {
+            "name": "The Karaoke Channel"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4859113",
+          "attributes": {
+            "name": "Tarzan Boy"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "48898757",
+          "attributes": {
+            "name": "한용진"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "1527873",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7411931313529108,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1527873",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "1527872"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "315172318",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.316009368335904,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/315172318",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "315172297"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "359574908",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.27970450456722884,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/359574908",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "359574859"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "359772674",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14007315353869976,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/359772674",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "359772672"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "514034583",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06757002434015595,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/514034583",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "514034576"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "272221439",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06470566342070429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/272221439",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "272221409"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "301615220",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23525701463222504,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/301615220",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "301615212"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "266174025",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21092343065393487,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/266174025",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "266174018"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "429552211",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.16869843969898476,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/429552211",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "429552182"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "369980109",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15421647026826432,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/369980109",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "369980107"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "319017207",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14713507875018617,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/319017207",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "319017164"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "330921931",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13579228520393372,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/330921931",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "330921900"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "514301611",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.1292464465273311,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/514301611",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "514301592"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "35368540",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 The copyright in this sound recording is owned by EMI Music Italy SpA"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11564706897767399,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/35368540",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "35368529"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "311544237",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11167412251234055,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/311544237",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "311544212"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "550153664",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08975937554681847,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/550153664",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "550153628"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "515972767",
+        "attributes": {
+          "title": "Tarzan Boy",
+          "isrc": "ITD008500001",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1985 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/515972767",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "515972753"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "1527872",
+        "attributes": {
+          "title": "Living In The Background",
+          "albumType": "ALBUM",
+          "releaseDate": "1985-01-01",
+          "copyright": {
+            "text": "© 1985 EMI Music Italy s.r.l."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "28273"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "266174018",
+        "attributes": {
+          "title": "Retro Classics Vol 2",
+          "albumType": "ALBUM",
+          "releaseDate": "2022-12-19",
+          "copyright": {
+            "text": "© 2022 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "272221409",
+        "attributes": {
+          "title": "Party Hits",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-01-26",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "301615212",
+        "attributes": {
+          "title": "1985 Best of by uDiscover",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-07-02",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "311544212",
+        "attributes": {
+          "title": "Canciones De Hace Un Tiempo - 80's",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-08-25",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "315172297",
+        "attributes": {
+          "title": "Aquí No Hay Playa Pero Sí Hay Temazos Del Verano",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-09-15",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "319017164",
+        "attributes": {
+          "title": "El Mejo Pop Ochentero",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-10-06",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "330921900",
+        "attributes": {
+          "title": "Pop de los 80s",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-12-01",
+          "copyright": {
+            "text": "© 2023 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "35368529",
+        "attributes": {
+          "title": "Guilty Pleasures",
+          "albumType": "ALBUM",
+          "releaseDate": "2010-08-24",
+          "copyright": {
+            "text": "© 2010 EMI Music Canada"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "359574859",
+        "attributes": {
+          "title": "80s Pop Songs by uDiscover",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-05-02",
+          "copyright": {
+            "text": "© 2024 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "359772672",
+        "attributes": {
+          "title": "TOP 50 - 80s/90s Pop Hits",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-05-03",
+          "copyright": {
+            "text": "© 2024 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "369980107",
+        "attributes": {
+          "title": "TOP 50 - Happy Hits",
+          "albumType": "ALBUM",
+          "releaseDate": "2024-06-25",
+          "copyright": {
+            "text": "© 2024 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "429552182",
+        "attributes": {
+          "title": "Canciones Cañeras Ochenteras",
+          "albumType": "ALBUM",
+          "releaseDate": "2025-04-18",
+          "copyright": {
+            "text": "© 2025 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "514034576",
+        "attributes": {
+          "title": "Éxitos & Hits de los 80s",
+          "albumType": "ALBUM",
+          "releaseDate": "2026-04-10",
+          "copyright": {
+            "text": "© 2026 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "514301592",
+        "attributes": {
+          "title": "Música Para El Mejor Padre",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-03-10",
+          "copyright": {
+            "text": "© 2026 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "515972753",
+        "attributes": {
+          "title": "Full 80s",
+          "albumType": "ALBUM",
+          "releaseDate": "2023-07-07",
+          "copyright": {
+            "text": "© 2026 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "550153628",
+        "attributes": {
+          "title": "Pop Retro Nocturno",
+          "albumType": "ALBUM",
+          "releaseDate": "2026-08-08",
+          "copyright": {
+            "text": "© 2026 UMG Recordings, Inc."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "28273",
+        "attributes": {
+          "name": "Baltimora"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      }
+    ]
+  }
+}

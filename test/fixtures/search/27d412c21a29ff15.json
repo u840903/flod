@@ -1,0 +1,2058 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Space",
+    "title": "Magic Fly"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "24HkRueBIna5BSbvCCwQjzAiQ5lpg35kiamKEcNBrb1wySiUb",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "392507799"
+              },
+              {
+                "type": "tracks",
+                "id": "402513250"
+              },
+              {
+                "type": "tracks",
+                "id": "560065985"
+              },
+              {
+                "type": "tracks",
+                "id": "560066005"
+              },
+              {
+                "type": "tracks",
+                "id": "14253962"
+              },
+              {
+                "type": "tracks",
+                "id": "18280888"
+              },
+              {
+                "type": "tracks",
+                "id": "14253964"
+              },
+              {
+                "type": "tracks",
+                "id": "560065997"
+              },
+              {
+                "type": "tracks",
+                "id": "41210162"
+              },
+              {
+                "type": "tracks",
+                "id": "560066002"
+              },
+              {
+                "type": "tracks",
+                "id": "495288986"
+              },
+              {
+                "type": "tracks",
+                "id": "129235490"
+              },
+              {
+                "type": "tracks",
+                "id": "551998183"
+              },
+              {
+                "type": "tracks",
+                "id": "543374995"
+              },
+              {
+                "type": "tracks",
+                "id": "399313712"
+              },
+              {
+                "type": "tracks",
+                "id": "509376607"
+              },
+              {
+                "type": "tracks",
+                "id": "10059209"
+              },
+              {
+                "type": "tracks",
+                "id": "64093372"
+              },
+              {
+                "type": "tracks",
+                "id": "14253963"
+              },
+              {
+                "type": "tracks",
+                "id": "495288987"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/24HkRueBIna5BSbvCCwQjzAiQ5lpg35kiamKEcNBrb1wySiUb/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "10059209",
+        "attributes": {
+          "title": "Magic Fly",
+          "isrc": "USA560676866",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2007 Purple Pyramid Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2908543884429815,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/10059209",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "129235490",
+        "attributes": {
+          "title": "Space Magic",
+          "isrc": "QMPKX1873789",
+          "duration": "PT4M27S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "meganeko"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3343109212840079,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/129235490",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14253962",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "Reysan Khan Battlestar Galactica Mix",
+          "isrc": "DEBL61219326",
+          "duration": "PT3M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "GR8 AL Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24554380506942658,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14253962",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14253963",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "Human Force Outer Space Mix",
+          "isrc": "DEBL61219327",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "GR8 AL Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20512328125257193,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14253963",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "14253964",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "Maincrashers Extraterrestrial Edit",
+          "isrc": "DEBL61219328",
+          "duration": "PT3M54S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "GR8 AL Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17922201093699264,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/14253964",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "18280888",
+        "attributes": {
+          "title": "Space Fly (Magic Fly)",
+          "version": "Album Version",
+          "isrc": "NLD911200832",
+          "duration": "PT6M46S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1989 Rams Horn"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20359338999227355,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/18280888",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "392507799",
+        "attributes": {
+          "title": "Magic Fly",
+          "isrc": "GBPUP0915204",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6008197052708903,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/392507799",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "399313712",
+        "attributes": {
+          "title": "Magic Fly",
+          "isrc": "RUA1D2363657",
+          "duration": "PT4M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Bastien Music distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06411768075956178,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/399313712",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "402513250",
+        "attributes": {
+          "title": "Magic Fly",
+          "isrc": "GBPUP0915204",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.32054032781710584,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/402513250",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "41210162",
+        "attributes": {
+          "title": "Magic Fly",
+          "isrc": "ITA731000301",
+          "duration": "PT6M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Dieffe sas"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06755555397697927,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/41210162",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "495288986",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "The Toxic Avenger Remix",
+          "isrc": "FR6P12503740",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/495288986",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "495288987",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "Domenico Torti Remix",
+          "isrc": "FR6P12503750",
+          "duration": "PT4M48S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2256334028483124,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/495288987",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "509376607",
+        "attributes": {
+          "title": "Space Magic Fly",
+          "isrc": "CH6542645261",
+          "duration": "PT6M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "DISCOOX"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03315225287525232,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/509376607",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "543374995",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "Venice Beach Dub",
+          "isrc": "GBHCD1315080",
+          "duration": "PT4M29S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2013 Nang"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03421316483239626,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/543374995",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "551998183",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "Vince Clarke Rework",
+          "isrc": "GBHCD1721395",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2019 Nang"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04762544079288829,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/551998183",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "560065985",
+        "attributes": {
+          "title": "Magic Fly",
+          "isrc": "GBPUP0915204",
+          "duration": "PT4M20S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09265027857930805,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/560065985",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "560065997",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "The Toxic Avenger Remix",
+          "isrc": "FR6P12503740",
+          "duration": "PT5M12S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15924330264390116,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/560065997",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "560066002",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "Domenico Torti Remix",
+          "isrc": "FR6P12503750",
+          "duration": "PT4M48S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15022252372557962,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/560066002",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "560066005",
+        "attributes": {
+          "title": "Magic Fly",
+          "version": "Edit",
+          "isrc": "FR6P12602430",
+          "duration": "PT3M26S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2566311455854314,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/560066005",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "64093372",
+        "attributes": {
+          "title": "Magic Fly",
+          "isrc": "DEA311001193",
+          "duration": "PT6M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(C)2010 ZYX Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09584510587502953,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/64093372",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "10059209",
+          "attributes": {
+            "title": "Magic Fly",
+            "isrc": "USA560676866",
+            "duration": "PT4M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2007 Purple Pyramid Records"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2908543884429815,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/10059209",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "10059175"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4267305"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "129235490",
+          "attributes": {
+            "title": "Space Magic",
+            "isrc": "QMPKX1873789",
+            "duration": "PT4M27S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "meganeko"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3343109212840079,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/129235490",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "129235488"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5539371"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "14253962",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "Reysan Khan Battlestar Galactica Mix",
+            "isrc": "DEBL61219326",
+            "duration": "PT3M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "GR8 AL Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24554380506942658,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/14253962",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "14253961"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4538408"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "14253963",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "Human Force Outer Space Mix",
+            "isrc": "DEBL61219327",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "GR8 AL Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.20512328125257193,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/14253963",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "14253961"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4538408"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "14253964",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "Maincrashers Extraterrestrial Edit",
+            "isrc": "DEBL61219328",
+            "duration": "PT3M54S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "GR8 AL Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17922201093699264,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/14253964",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "14253961"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4538408"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "18280888",
+          "attributes": {
+            "title": "Space Fly (Magic Fly)",
+            "version": "Album Version",
+            "isrc": "NLD911200832",
+            "duration": "PT6M46S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1989 Rams Horn"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.20359338999227355,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/18280888",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "18280884"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3556909"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "392507799",
+          "attributes": {
+            "title": "Magic Fly",
+            "isrc": "GBPUP0915204",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6008197052708903,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/392507799",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "392507792"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "399313712",
+          "attributes": {
+            "title": "Magic Fly",
+            "isrc": "RUA1D2363657",
+            "duration": "PT4M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Bastien Music distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06411768075956178,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/399313712",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "399313704"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                },
+                {
+                  "type": "artists",
+                  "id": "5346210"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "402513250",
+          "attributes": {
+            "title": "Magic Fly",
+            "isrc": "GBPUP0915204",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.32054032781710584,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/402513250",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "402513249"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "41210162",
+          "attributes": {
+            "title": "Magic Fly",
+            "isrc": "ITA731000301",
+            "duration": "PT6M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Dieffe sas"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06755555397697927,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/41210162",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "41210147"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4906261"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "495288986",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "The Toxic Avenger Remix",
+            "isrc": "FR6P12503740",
+            "duration": "PT5M12S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/495288986",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "495288983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                },
+                {
+                  "type": "artists",
+                  "id": "3922686"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "495288987",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "Domenico Torti Remix",
+            "isrc": "FR6P12503750",
+            "duration": "PT4M48S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2256334028483124,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/495288987",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "495288983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                },
+                {
+                  "type": "artists",
+                  "id": "9519252"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "509376607",
+          "attributes": {
+            "title": "Space Magic Fly",
+            "isrc": "CH6542645261",
+            "duration": "PT6M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "DISCOOX"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03315225287525232,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/509376607",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "509376606"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "70977529"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "543374995",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "Venice Beach Dub",
+            "isrc": "GBHCD1315080",
+            "duration": "PT4M29S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2013 Nang"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03421316483239626,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/543374995",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "543374988"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "551998183",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "Vince Clarke Rework",
+            "isrc": "GBHCD1721395",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2019 Nang"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04762544079288829,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/551998183",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "551998179"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "560065985",
+          "attributes": {
+            "title": "Magic Fly",
+            "isrc": "GBPUP0915204",
+            "duration": "PT4M20S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09265027857930805,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/560065985",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "560065983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "560065997",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "The Toxic Avenger Remix",
+            "isrc": "FR6P12503740",
+            "duration": "PT5M12S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15924330264390116,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/560065997",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "560065983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "560066002",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "Domenico Torti Remix",
+            "isrc": "FR6P12503750",
+            "duration": "PT4M48S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15022252372557962,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/560066002",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "560065983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "560066005",
+          "attributes": {
+            "title": "Magic Fly",
+            "version": "Edit",
+            "isrc": "FR6P12602430",
+            "duration": "PT3M26S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.2566311455854314,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/560066005",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "560065983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "64093372",
+          "attributes": {
+            "title": "Magic Fly",
+            "isrc": "DEA311001193",
+            "duration": "PT6M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09584510587502953,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/64093372",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "64093367"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "8067044"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "10059175",
+          "attributes": {
+            "title": "Keyboard Wizards & Classic Tracks",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-07-24",
+            "copyright": {
+              "text": "(C) 2007 Purple Pyramid Records"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "129235488",
+          "attributes": {
+            "title": "Nascens",
+            "albumType": "EP",
+            "releaseDate": "2018-09-12",
+            "copyright": {
+              "text": "meganeko"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "5539371"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "14253961",
+          "attributes": {
+            "title": "Magic Fly",
+            "albumType": "EP",
+            "releaseDate": "2012-03-18",
+            "copyright": {
+              "text": "GR8 AL Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "4538408"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "18280884",
+          "attributes": {
+            "title": "The Big Bang Album",
+            "albumType": "ALBUM",
+            "releaseDate": "1989-09-20",
+            "copyright": {
+              "text": "1989 Rams Horn"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3556909"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "392507792",
+          "attributes": {
+            "title": "Magic Fly",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-01-01",
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "399313704",
+          "attributes": {
+            "title": "Symphonic Space Dream",
+            "albumType": "ALBUM",
+            "releaseDate": "2002-01-01",
+            "copyright": {
+              "text": "Bastien Music distributed by Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                },
+                {
+                  "type": "artists",
+                  "id": "5346210"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "402513249",
+          "attributes": {
+            "title": "Best of Space",
+            "albumType": "ALBUM",
+            "releaseDate": "2009-09-29",
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "41210147",
+          "attributes": {
+            "title": "Progressive Dream: in The 90's",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-02-08",
+            "copyright": {
+              "text": "Dieffe sas"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "495288983",
+          "attributes": {
+            "title": "Magic Fly Remixes",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-03-06",
+            "copyright": {
+              "text": "Because Music courtesy of Didier Marouani, The Jean-Philippe Iliesco de Grimaldi Estate and John Bryan"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                },
+                {
+                  "type": "artists",
+                  "id": "3922686"
+                },
+                {
+                  "type": "artists",
+                  "id": "9519252"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "509376606",
+          "attributes": {
+            "title": "Space Magic Fly",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-03-28",
+            "copyright": {
+              "text": "DISCOOX"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "70977529"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "543374988",
+          "attributes": {
+            "title": "Nang Presents The Array Volume 4",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-02-25",
+            "copyright": {
+              "text": "2013 Nang"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "551998179",
+          "attributes": {
+            "title": "Nang Presents The Array Volume 10",
+            "albumType": "ALBUM",
+            "releaseDate": "2019-03-01",
+            "copyright": {
+              "text": "2019 Nang"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "560065983",
+          "attributes": {
+            "title": "The Art Of Space Disco (1977-1978)",
+            "albumType": "ALBUM",
+            "releaseDate": "2026-10-16",
+            "copyright": {
+              "text": "Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3634238"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "64093367",
+          "attributes": {
+            "title": "Italo Disco Hits Vol. 1 - Collector's Edition",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-05-10",
+            "copyright": {
+              "text": "(C)2010 ZYX Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2935"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2935",
+          "attributes": {
+            "name": "Various Artists"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3556909",
+          "attributes": {
+            "name": "Proxyon"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3634238",
+          "attributes": {
+            "name": "Space"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3922686",
+          "attributes": {
+            "name": "The Toxic Avenger"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4267305",
+          "attributes": {
+            "name": "Magic Fly"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4538408",
+          "attributes": {
+            "name": "Space Aliens"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4906261",
+          "attributes": {
+            "name": "Space Blasters"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5346210",
+          "attributes": {
+            "name": "Didier Marouani"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5539371",
+          "attributes": {
+            "name": "Meganeko"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "70977529",
+          "attributes": {
+            "name": "DiscoObsession"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8067044",
+          "attributes": {
+            "name": "Space Lovers"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9519252",
+          "attributes": {
+            "name": "Domenico Torti"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "10059209",
+        "attributes": {
+          "title": "Magic Fly",
+          "isrc": "USA560676866",
+          "duration": "PT4M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2007 Purple Pyramid Records"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.2908543884429815,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/10059209",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "10059175"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "4267305"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "10059175",
+        "attributes": {
+          "title": "Keyboard Wizards & Classic Tracks",
+          "albumType": "ALBUM",
+          "releaseDate": "2007-07-24",
+          "copyright": {
+            "text": "(C) 2007 Purple Pyramid Records"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "2935"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "2935",
+        "attributes": {
+          "name": "Various Artists"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "4267305",
+        "attributes": {
+          "name": "Magic Fly"
+        }
+      }
+    ]
+  }
+}

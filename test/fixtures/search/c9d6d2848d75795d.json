@@ -1,0 +1,2117 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Jean-Michel Jarre",
+    "title": "Magnetic Fields (Part 2)"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "8MdaFFFQLksExApL7Ic57Fi8igljWd4PWj7AyfVR3fk9j8c8ZY2NNMlQjwetqWBUSB1cZkIbHc70Pw254Ig6LsxsALBX7",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "492302254"
+              },
+              {
+                "type": "tracks",
+                "id": "492301673"
+              },
+              {
+                "type": "tracks",
+                "id": "574105294"
+              },
+              {
+                "type": "tracks",
+                "id": "574105509"
+              },
+              {
+                "type": "tracks",
+                "id": "491601259"
+              },
+              {
+                "type": "tracks",
+                "id": "574105280"
+              },
+              {
+                "type": "tracks",
+                "id": "574105517"
+              },
+              {
+                "type": "tracks",
+                "id": "574105281"
+              },
+              {
+                "type": "tracks",
+                "id": "492302253"
+              },
+              {
+                "type": "tracks",
+                "id": "574105228"
+              },
+              {
+                "type": "tracks",
+                "id": "492302258"
+              },
+              {
+                "type": "tracks",
+                "id": "492302256"
+              },
+              {
+                "type": "tracks",
+                "id": "491601258"
+              },
+              {
+                "type": "tracks",
+                "id": "492302257"
+              },
+              {
+                "type": "tracks",
+                "id": "491601262"
+              },
+              {
+                "type": "tracks",
+                "id": "494617946"
+              },
+              {
+                "type": "tracks",
+                "id": "492301664"
+              },
+              {
+                "type": "tracks",
+                "id": "494617951"
+              },
+              {
+                "type": "tracks",
+                "id": "491550817"
+              },
+              {
+                "type": "tracks",
+                "id": "492301667"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/8MdaFFFQLksExApL7Ic57Fi8igljWd4PWj7AyfVR3fk9j8c8ZY2NNMlQjwetqWBUSB1cZkIbHc70Pw254Ig6LsxsALBX7/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "491550817",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43650782550593503,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550817",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491601258",
+        "attributes": {
+          "title": "Magnetic Fields, Pt. 1",
+          "isrc": "FR14F8100180",
+          "duration": "PT17M58S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.17177640903508645,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491601258",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491601259",
+        "attributes": {
+          "title": "Magnetic Fields, Pt. 2",
+          "isrc": "FR14F8100120",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12525183920564992,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491601259",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "491601262",
+        "attributes": {
+          "title": "Magnetic Fields, Pt. 4",
+          "isrc": "FR14F1100580",
+          "duration": "PT6M26S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12525183920564992,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491601262",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301664",
+        "attributes": {
+          "title": "Oxygène, Pt. 1",
+          "isrc": "FR45F7600100",
+          "duration": "PT7M39S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.47688961316168216,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301664",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301667",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.41705286469390596,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301667",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301673",
+        "attributes": {
+          "title": "Oxygène, Pt. 4",
+          "isrc": "FR45F1100080",
+          "duration": "PT4M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5841832517078245,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301673",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492302253",
+        "attributes": {
+          "title": "Magnetic Fields, Pt. 1",
+          "isrc": "FR14F8100180",
+          "duration": "PT17M58S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.23872587751350816,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492302253",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492302254",
+        "attributes": {
+          "title": "Magnetic Fields, Pt. 2",
+          "isrc": "FR14F8100120",
+          "duration": "PT3M58S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.24626104366841228,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492302254",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492302256",
+        "attributes": {
+          "title": "Magnetic Fields, Pt. 3",
+          "isrc": "FR14F1100570",
+          "duration": "PT4M10S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19840934022216708,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492302256",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492302257",
+        "attributes": {
+          "title": "Magnetic Fields, Pt. 4",
+          "isrc": "FR14F1100580",
+          "duration": "PT6M26S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21814802056639213,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492302257",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492302258",
+        "attributes": {
+          "title": "Magnetic Fields, Pt. 5",
+          "isrc": "FR14F8100140",
+          "duration": "PT3M29S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14605533828728995,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492302258",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "494617946",
+        "attributes": {
+          "title": "Chants magnétiques (Pt. 3) / Magnetic Fields Part 3",
+          "version": "Live - Remastered 2022",
+          "isrc": "FR0LO2200020",
+          "duration": "PT3M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 BMG Rights Management (France) SARL, division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13435429749795177,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/494617946",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "494617951",
+        "attributes": {
+          "title": "Chants magnétiques (Pt. 2) / Magnetic Fields Part 2",
+          "version": "Live - Remastered 2022",
+          "isrc": "FR0LO2200025",
+          "duration": "PT6M19S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2022 BMG Rights Management (France) SARL, division Francis Dreyfus Music / Jean-Michel Jarre"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.03898325192528145,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/494617951",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105228",
+        "attributes": {
+          "title": "EPICA TAKE 2",
+          "isrc": "UK9LA2200051",
+          "duration": "PT5M34S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710712630998255,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105228",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105280",
+        "attributes": {
+          "title": "Zero Gravity",
+          "version": "Notre-Dame Rework / Live",
+          "isrc": "UK9LA2000004",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710719586916462,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105280",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105281",
+        "attributes": {
+          "title": "Zero Gravity",
+          "version": "Binaural Headphone Mix / Live At Notre-Dame",
+          "isrc": "UK9LA2000024",
+          "duration": "PT4M47S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5710719586916462,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105281",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105294",
+        "attributes": {
+          "title": "EPICA TAKE 2",
+          "isrc": "UK9LA2200051",
+          "duration": "PT5M34S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5712194386861429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105294",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105509",
+        "attributes": {
+          "title": "Zero Gravity",
+          "version": "Notre-Dame Rework / Live",
+          "isrc": "UK9LA2000004",
+          "duration": "PT4M35S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5712194386861429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105509",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105517",
+        "attributes": {
+          "title": "Zero Gravity",
+          "version": "Binaural Headphone Mix / Live At Notre-Dame",
+          "isrc": "UK9LA2000024",
+          "duration": "PT4M47S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5712194386861429,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105517",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "491550817",
+          "attributes": {
+            "title": "Oxygène, Pt. 2",
+            "isrc": "FR45F1100060",
+            "duration": "PT7M46S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43650782550593503,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491550817",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491550815"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491601258",
+          "attributes": {
+            "title": "Magnetic Fields, Pt. 1",
+            "isrc": "FR14F8100180",
+            "duration": "PT17M58S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.17177640903508645,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491601258",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491601256"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491601259",
+          "attributes": {
+            "title": "Magnetic Fields, Pt. 2",
+            "isrc": "FR14F8100120",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12525183920564992,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491601259",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491601256"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "491601262",
+          "attributes": {
+            "title": "Magnetic Fields, Pt. 4",
+            "isrc": "FR14F1100580",
+            "duration": "PT6M26S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.12525183920564992,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/491601262",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "491601256"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301664",
+          "attributes": {
+            "title": "Oxygène, Pt. 1",
+            "isrc": "FR45F7600100",
+            "duration": "PT7M39S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.47688961316168216,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301664",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301667",
+          "attributes": {
+            "title": "Oxygène, Pt. 2",
+            "isrc": "FR45F1100060",
+            "duration": "PT7M46S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.41705286469390596,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301667",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492301673",
+          "attributes": {
+            "title": "Oxygène, Pt. 4",
+            "isrc": "FR45F1100080",
+            "duration": "PT4M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5841832517078245,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492301673",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492301658"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492302253",
+          "attributes": {
+            "title": "Magnetic Fields, Pt. 1",
+            "isrc": "FR14F8100180",
+            "duration": "PT17M58S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.23872587751350816,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492302253",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492302250"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492302254",
+          "attributes": {
+            "title": "Magnetic Fields, Pt. 2",
+            "isrc": "FR14F8100120",
+            "duration": "PT3M58S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.24626104366841228,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492302254",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492302250"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492302256",
+          "attributes": {
+            "title": "Magnetic Fields, Pt. 3",
+            "isrc": "FR14F1100570",
+            "duration": "PT4M10S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19840934022216708,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492302256",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492302250"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492302257",
+          "attributes": {
+            "title": "Magnetic Fields, Pt. 4",
+            "isrc": "FR14F1100580",
+            "duration": "PT6M26S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21814802056639213,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492302257",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492302250"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "492302258",
+          "attributes": {
+            "title": "Magnetic Fields, Pt. 5",
+            "isrc": "FR14F8100140",
+            "duration": "PT3M29S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14605533828728995,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/492302258",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "492302250"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "494617946",
+          "attributes": {
+            "title": "Chants magnétiques (Pt. 3) / Magnetic Fields Part 3",
+            "version": "Live - Remastered 2022",
+            "isrc": "FR0LO2200020",
+            "duration": "PT3M46S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 BMG Rights Management (France) SARL, division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13435429749795177,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/494617946",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "494617937"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "494617951",
+          "attributes": {
+            "title": "Chants magnétiques (Pt. 2) / Magnetic Fields Part 2",
+            "version": "Live - Remastered 2022",
+            "isrc": "FR0LO2200025",
+            "duration": "PT6M19S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2022 BMG Rights Management (France) SARL, division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.03898325192528145,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/494617951",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "494617937"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105228",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "isrc": "UK9LA2200051",
+            "duration": "PT5M34S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710712630998255,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105228",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105227"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105280",
+          "attributes": {
+            "title": "Zero Gravity",
+            "version": "Notre-Dame Rework / Live",
+            "isrc": "UK9LA2000004",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710719586916462,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105280",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105279"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105281",
+          "attributes": {
+            "title": "Zero Gravity",
+            "version": "Binaural Headphone Mix / Live At Notre-Dame",
+            "isrc": "UK9LA2000024",
+            "duration": "PT4M47S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5710719586916462,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105281",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105279"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105294",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "isrc": "UK9LA2200051",
+            "duration": "PT5M34S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5712194386861429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105294",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105293"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105509",
+          "attributes": {
+            "title": "Zero Gravity",
+            "version": "Notre-Dame Rework / Live",
+            "isrc": "UK9LA2000004",
+            "duration": "PT4M35S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5712194386861429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105509",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105503"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "574105517",
+          "attributes": {
+            "title": "Zero Gravity",
+            "version": "Binaural Headphone Mix / Live At Notre-Dame",
+            "isrc": "UK9LA2000024",
+            "duration": "PT4M47S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5712194386861429,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/574105517",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "574105503"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "491550815",
+          "attributes": {
+            "title": "Oxygène",
+            "albumType": "ALBUM",
+            "releaseDate": "1976-12-05",
+            "copyright": {
+              "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "491601256",
+          "attributes": {
+            "title": "Les chants magnétiques / Magnetic Fields",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "© 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492301658",
+          "attributes": {
+            "title": "Oxygène",
+            "albumType": "ALBUM",
+            "releaseDate": "1976-12-05",
+            "copyright": {
+              "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "492302250",
+          "attributes": {
+            "title": "Les chants magnétiques / Magnetic Fields",
+            "albumType": "ALBUM",
+            "releaseDate": "1981-01-01",
+            "copyright": {
+              "text": "© 1981 BMG Rights Management (France), division Francis Dreyfus Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "494617937",
+          "attributes": {
+            "title": "The Concerts in China (40th Anniversary - Remastered Edition)",
+            "albumType": "ALBUM",
+            "releaseDate": "1982-01-01",
+            "copyright": {
+              "text": "© 2026 , 2022 BMG Rights Management (France), division Francis Dreyfus Music / Jean-Michel Jarre"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105227",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105279",
+          "attributes": {
+            "title": "Zero Gravity (Live In Notre-Dame VR)",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live In Notre-Dame VR"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105293",
+          "attributes": {
+            "title": "EPICA TAKE 2",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2023 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "6156988"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "574105503",
+          "attributes": {
+            "title": "Zero Gravity (Live In Notre-Dame VR)",
+            "albumType": "SINGLE",
+            "releaseDate": "2026-11-05",
+            "copyright": {
+              "text": "© 2021 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "version": "Live In Notre-Dame VR"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3963778"
+                },
+                {
+                  "type": "artists",
+                  "id": "4352"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3963778",
+          "attributes": {
+            "name": "Jean-Michel Jarre"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "4352",
+          "attributes": {
+            "name": "Tangerine Dream"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6156988",
+          "attributes": {
+            "name": "French 79"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "491550817",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43650782550593503,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/491550817",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "491550815"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "492301667",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.41705286469390596,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/492301667",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "492301658"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105251",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.049990611273334824,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105251",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "574105249"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "574105468",
+        "attributes": {
+          "title": "Oxygène, Pt. 2",
+          "isrc": "FR45F1100060",
+          "duration": "PT7M46S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.12504835728889638,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/574105468",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "574105465"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "491550815",
+        "attributes": {
+          "title": "Oxygène",
+          "albumType": "ALBUM",
+          "releaseDate": "1976-12-05",
+          "copyright": {
+            "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "492301658",
+        "attributes": {
+          "title": "Oxygène",
+          "albumType": "ALBUM",
+          "releaseDate": "1976-12-05",
+          "copyright": {
+            "text": "© 1976 BMG Rights Management (France), division Francis Dreyfus Music"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "574105249",
+        "attributes": {
+          "title": "Oxygene Trilogy",
+          "albumType": "ALBUM",
+          "releaseDate": "2016-12-02",
+          "copyright": {
+            "text": "© 2016 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "albums",
+        "id": "574105465",
+        "attributes": {
+          "title": "Oxygene Trilogy",
+          "albumType": "ALBUM",
+          "releaseDate": "2016-12-02",
+          "copyright": {
+            "text": "© 2016 Jean-Michel Jarre, under exclusive license to BMG Rights Management (UK) Limited"
+          },
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3963778"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3963778",
+        "attributes": {
+          "name": "Jean-Michel Jarre"
+        }
+      }
+    ]
+  }
+}

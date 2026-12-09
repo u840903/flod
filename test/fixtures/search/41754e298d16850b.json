@@ -1,0 +1,2054 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Cerrone",
+    "title": "Supernature"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "ZH8jTNerzrtlYZ9RKz2ZmrNWCHcFLo9eHzeMr9EMCOIFcwmxHoT",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "147754617"
+              },
+              {
+                "type": "tracks",
+                "id": "82992835"
+              },
+              {
+                "type": "tracks",
+                "id": "81656581"
+              },
+              {
+                "type": "tracks",
+                "id": "226364054"
+              },
+              {
+                "type": "tracks",
+                "id": "198648937"
+              },
+              {
+                "type": "tracks",
+                "id": "94543043"
+              },
+              {
+                "type": "tracks",
+                "id": "226282760"
+              },
+              {
+                "type": "tracks",
+                "id": "396940421"
+              },
+              {
+                "type": "tracks",
+                "id": "81656675"
+              },
+              {
+                "type": "tracks",
+                "id": "376190453"
+              },
+              {
+                "type": "tracks",
+                "id": "251171586"
+              },
+              {
+                "type": "tracks",
+                "id": "441220588"
+              },
+              {
+                "type": "tracks",
+                "id": "376190454"
+              },
+              {
+                "type": "tracks",
+                "id": "82993992"
+              },
+              {
+                "type": "tracks",
+                "id": "94543042"
+              },
+              {
+                "type": "tracks",
+                "id": "82993999"
+              },
+              {
+                "type": "tracks",
+                "id": "376190455"
+              },
+              {
+                "type": "tracks",
+                "id": "82992877"
+              },
+              {
+                "type": "tracks",
+                "id": "441438293"
+              },
+              {
+                "type": "tracks",
+                "id": "117532365"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/ZH8jTNerzrtlYZ9RKz2ZmrNWCHcFLo9eHzeMr9EMCOIFcwmxHoT/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "117532365",
+        "attributes": {
+          "title": "Supernature Variations : Acte I",
+          "isrc": "FRODO1000020",
+          "duration": "PT4M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2010 Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11944846182971576,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/117532365",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "147754617",
+        "attributes": {
+          "title": "Supernature",
+          "isrc": "FRF887700150",
+          "duration": "PT9M45S",
+          "mediaTags": [
+            "DOLBY_ATMOS",
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6579732764008812,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/147754617",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "198648937",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Edit",
+          "isrc": "FR0D07700140",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3115008568851566,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/198648937",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226282760",
+        "attributes": {
+          "title": "Supernature",
+          "isrc": "FR0D02200064",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.14338395212436508,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226282760",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "226364054",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Original Cerrone 12\" Mix",
+          "isrc": "FR0D02200024",
+          "duration": "PT10M6S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08913039262901913,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/226364054",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "251171586",
+        "attributes": {
+          "title": "Supernature (feat. Brendan Reilly)",
+          "isrc": "FR0D02200256",
+          "duration": "PT6M36S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19178585602633041,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/251171586",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "376190453",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Original Version",
+          "isrc": "FRF887700150",
+          "duration": "PT9M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19727840397560759,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/376190453",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "376190454",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Original Edit",
+          "isrc": "FR0D07700140",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11944214869292115,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/376190454",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "376190455",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Climax Edit",
+          "isrc": "FR0D01800015",
+          "duration": "PT3M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08921771961924503,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/376190455",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "396940421",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Symphonic Version",
+          "isrc": "FR0D02400040",
+          "duration": "PT8M6S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence distributed by Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.26309926522033245,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/396940421",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "441220588",
+        "attributes": {
+          "title": "Supernature MMXXV",
+          "version": "Purple Disco Machine Remix - Edit",
+          "isrc": "FR0D02500014",
+          "duration": "PT3M30S",
+          "mediaTags": [
+            "DOLBY_ATMOS",
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence / Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.34731460623160054,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/441220588",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "441438293",
+        "attributes": {
+          "title": "Supernature MMXXV",
+          "version": "Purple Disco Machine Remix",
+          "isrc": "FR0D02500013",
+          "duration": "PT6M31S",
+          "mediaTags": [
+            "DOLBY_ATMOS",
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence / Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.3012869494918994,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/441438293",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "81656581",
+        "attributes": {
+          "title": "Supernature",
+          "isrc": "FR0D01700047",
+          "duration": "PT6M15S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.32409256016682286,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/81656581",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "81656675",
+        "attributes": {
+          "title": "Supernature",
+          "isrc": "FR0D01700037",
+          "duration": "PT8M17S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "1982 Malligator Préférence under exclusive license to Because Music LC33186"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13702039390398177,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/81656675",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "82992835",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Edit",
+          "isrc": "FR0D07700140",
+          "duration": "PT4M22S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Préférence Prod under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5008306996449043,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/82992835",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "82992877",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Sonove Remix",
+          "isrc": "FR6P11403070",
+          "duration": "PT5M32S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Préférence Prod under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11944846182971576,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/82992877",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "82993992",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Kevin Saunderson Remix",
+          "isrc": "FR0D09500290",
+          "duration": "PT5M10S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Préférence Prod under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.06762591960282496,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/82993992",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "82993999",
+        "attributes": {
+          "title": "Supernature",
+          "version": "Can Love Be Synth Remix",
+          "isrc": "FR6P11403110",
+          "duration": "PT7M43S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "Préférence Prod under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.13706286057495104,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/82993999",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "94543042",
+        "attributes": {
+          "title": "Supernature (Instrumental original version)",
+          "isrc": "FR0D01800013",
+          "duration": "PT10M40S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Malligatore Preference under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.21250371762206477,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/94543042",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "94543043",
+        "attributes": {
+          "title": "Supernature (Instrumental CLIMAX edit)",
+          "isrc": "FR0D01800015",
+          "duration": "PT3M30S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2018 Malligatore Preference under exclusive licence to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.45112438460363086,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/94543043",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "117532365",
+          "attributes": {
+            "title": "Supernature Variations : Acte I",
+            "isrc": "FRODO1000020",
+            "duration": "PT4M38S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2010 Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11944846182971576,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/117532365",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "117532363"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "147754617",
+          "attributes": {
+            "title": "Supernature",
+            "isrc": "FRF887700150",
+            "duration": "PT9M45S",
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6579732764008812,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/147754617",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "147754616"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "198648937",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Edit",
+            "isrc": "FR0D07700140",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3115008568851566,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/198648937",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "198648936"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226282760",
+          "attributes": {
+            "title": "Supernature",
+            "isrc": "FR0D02200064",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.14338395212436508,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226282760",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226282756"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "226364054",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Original Cerrone 12\" Mix",
+            "isrc": "FR0D02200024",
+            "duration": "PT10M6S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08913039262901913,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/226364054",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "226364050"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "251171586",
+          "attributes": {
+            "title": "Supernature (feat. Brendan Reilly)",
+            "isrc": "FR0D02200256",
+            "duration": "PT6M36S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19178585602633041,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/251171586",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "251171570"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "3932966"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "376190453",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Original Version",
+            "isrc": "FRF887700150",
+            "duration": "PT9M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19727840397560759,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/376190453",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "376190449"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "376190454",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Original Edit",
+            "isrc": "FR0D07700140",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11944214869292115,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/376190454",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "376190449"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "376190455",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Climax Edit",
+            "isrc": "FR0D01800015",
+            "duration": "PT3M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08921771961924503,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/376190455",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "376190449"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "396940421",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Symphonic Version",
+            "isrc": "FR0D02400040",
+            "duration": "PT8M6S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.26309926522033245,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/396940421",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "396940369"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "441220588",
+          "attributes": {
+            "title": "Supernature MMXXV",
+            "version": "Purple Disco Machine Remix - Edit",
+            "isrc": "FR0D02500014",
+            "duration": "PT3M30S",
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence / Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.34731460623160054,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/441220588",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "441220587"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3765344"
+                },
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "5058145"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "441438293",
+          "attributes": {
+            "title": "Supernature MMXXV",
+            "version": "Purple Disco Machine Remix",
+            "isrc": "FR0D02500013",
+            "duration": "PT6M31S",
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence / Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.3012869494918994,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/441438293",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "441438279"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "5058145"
+                },
+                {
+                  "type": "artists",
+                  "id": "3765344"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "81656581",
+          "attributes": {
+            "title": "Supernature",
+            "isrc": "FR0D01700047",
+            "duration": "PT6M15S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.32409256016682286,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/81656581",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "81656574"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "16056"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "81656675",
+          "attributes": {
+            "title": "Supernature",
+            "isrc": "FR0D01700037",
+            "duration": "PT8M17S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "1982 Malligator Préférence under exclusive license to Because Music LC33186"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13702039390398177,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/81656675",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "81656668"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "82992835",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Edit",
+            "isrc": "FR0D07700140",
+            "duration": "PT4M22S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5008306996449043,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/82992835",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "82992834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "82992877",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Sonove Remix",
+            "isrc": "FR6P11403070",
+            "duration": "PT5M32S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.11944846182971576,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/82992877",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "82992834"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "82993992",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Kevin Saunderson Remix",
+            "isrc": "FR0D09500290",
+            "duration": "PT5M10S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.06762591960282496,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/82993992",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "82993984"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "82993999",
+          "attributes": {
+            "title": "Supernature",
+            "version": "Can Love Be Synth Remix",
+            "isrc": "FR6P11403110",
+            "duration": "PT7M43S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.13706286057495104,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/82993999",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "82993984"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "94543042",
+          "attributes": {
+            "title": "Supernature (Instrumental original version)",
+            "isrc": "FR0D01800013",
+            "duration": "PT10M40S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2018 Malligatore Preference under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.21250371762206477,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/94543042",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "94543041"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "94543043",
+          "attributes": {
+            "title": "Supernature (Instrumental CLIMAX edit)",
+            "isrc": "FR0D01800015",
+            "duration": "PT3M30S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "2018 Malligatore Preference under exclusive licence to Because Music"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.45112438460363086,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/94543043",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "94543041"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "117532363",
+          "attributes": {
+            "title": "Cerrone Symphony : Variations of Supernature",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-01-01",
+            "copyright": {
+              "text": "2010 Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "147754616",
+          "attributes": {
+            "title": "3 - Supernature",
+            "albumType": "ALBUM",
+            "releaseDate": "1977-11-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "198648936",
+          "attributes": {
+            "title": "The Best of Cerrone",
+            "albumType": "ALBUM",
+            "releaseDate": "2021-10-08",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226282756",
+          "attributes": {
+            "title": "Addict",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "226364050",
+          "attributes": {
+            "title": "Supernature (Remixes)",
+            "albumType": "ALBUM",
+            "releaseDate": "1996-01-01",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "251171570",
+          "attributes": {
+            "title": "Cerrone by Cerrone",
+            "albumType": "ALBUM",
+            "releaseDate": "2022-10-14",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "376190449",
+          "attributes": {
+            "title": "Supernature (EP)",
+            "albumType": "EP",
+            "releaseDate": "2024-07-26",
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "396940369",
+          "attributes": {
+            "title": "Disco Symphony",
+            "albumType": "ALBUM",
+            "releaseDate": "2025-02-21",
+            "copyright": {
+              "text": "Malligator Préférence distributed by Because Music"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "441220587",
+          "attributes": {
+            "title": "Supernature MMXXV (Purple Disco Machine Remix)",
+            "albumType": "SINGLE",
+            "releaseDate": "2025-07-04",
+            "copyright": {
+              "text": "Malligator Préférence / Because Music"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3765344"
+                },
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "5058145"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "441438279",
+          "attributes": {
+            "title": "Catching feelings",
+            "albumType": "EP",
+            "releaseDate": "2025-07-04",
+            "copyright": {
+              "text": "Malligator Préférence / Because Music"
+            },
+            "mediaTags": [
+              "DOLBY_ATMOS",
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "5058145"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "81656574",
+          "attributes": {
+            "title": "Cerrone by Bob Sinclar",
+            "albumType": "ALBUM",
+            "releaseDate": "2001-07-03",
+            "copyright": {
+              "text": "Malligator Préférence under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                },
+                {
+                  "type": "artists",
+                  "id": "16056"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "81656668",
+          "attributes": {
+            "title": "Cerrone 8 - Back Track",
+            "albumType": "ALBUM",
+            "releaseDate": "1982-01-01",
+            "copyright": {
+              "text": "1982 Malligator Préférence under exclusive license to Because Music LC33186"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "82992834",
+          "attributes": {
+            "title": "The Best of Cerrone Productions",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-12-01",
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "82993984",
+          "attributes": {
+            "title": "Give Me Remixes",
+            "albumType": "ALBUM",
+            "releaseDate": "2015-05-04",
+            "copyright": {
+              "text": "Préférence Prod under exclusive license to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "94543041",
+          "attributes": {
+            "title": "Supernature (instrumental)",
+            "albumType": "SINGLE",
+            "releaseDate": "2018-09-07",
+            "copyright": {
+              "text": "2018 Malligatore Preference under exclusive licence to Because Music"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "30159"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16056",
+          "attributes": {
+            "name": "Bob Sinclar"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "30159",
+          "attributes": {
+            "name": "Cerrone"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3765344",
+          "attributes": {
+            "name": "Purple Disco Machine"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3932966",
+          "attributes": {
+            "name": "Brendan Reilly"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "5058145",
+          "attributes": {
+            "name": "Christine and the Queens"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "117532365",
+        "attributes": {
+          "title": "Supernature Variations : Acte I",
+          "isrc": "FRODO1000020",
+          "duration": "PT4M38S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "2010 Malligator Préférence under exclusive license to Because Music"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.11944846182971576,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/117532365",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "117532363"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "30159"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "117532363",
+        "attributes": {
+          "title": "Cerrone Symphony : Variations of Supernature",
+          "albumType": "ALBUM",
+          "releaseDate": "2010-01-01",
+          "copyright": {
+            "text": "2010 Malligator Préférence under exclusive license to Because Music"
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ]
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "30159"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "30159",
+        "attributes": {
+          "name": "Cerrone"
+        }
+      }
+    ]
+  }
+}

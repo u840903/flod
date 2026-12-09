@@ -1,0 +1,2046 @@
+{
+  "schemaVersion": 1,
+  "query": {
+    "artist": "Eros Ramazzotti",
+    "title": "Adesso tu"
+  },
+  "search": {
+    "data": [
+      {
+        "type": "searchResults",
+        "id": "3RCZHRlyG14TBoTAe0yTJXrFIhOeNZIw1H1ZRxNwAw06wsV9nOs4mChyKrreO3ZRt",
+        "attributes": {},
+        "relationships": {
+          "tracks": {
+            "data": [
+              {
+                "type": "tracks",
+                "id": "36118665"
+              },
+              {
+                "type": "tracks",
+                "id": "23673"
+              },
+              {
+                "type": "tracks",
+                "id": "6871522"
+              },
+              {
+                "type": "tracks",
+                "id": "46063"
+              },
+              {
+                "type": "tracks",
+                "id": "4919437"
+              },
+              {
+                "type": "tracks",
+                "id": "35196564"
+              },
+              {
+                "type": "tracks",
+                "id": "34043278"
+              },
+              {
+                "type": "tracks",
+                "id": "23451337"
+              },
+              {
+                "type": "tracks",
+                "id": "23672"
+              },
+              {
+                "type": "tracks",
+                "id": "6871497"
+              },
+              {
+                "type": "tracks",
+                "id": "157490546"
+              },
+              {
+                "type": "tracks",
+                "id": "548235"
+              },
+              {
+                "type": "tracks",
+                "id": "1403757"
+              },
+              {
+                "type": "tracks",
+                "id": "16894548"
+              },
+              {
+                "type": "tracks",
+                "id": "662986"
+              },
+              {
+                "type": "tracks",
+                "id": "23352"
+              },
+              {
+                "type": "tracks",
+                "id": "36118683"
+              },
+              {
+                "type": "tracks",
+                "id": "133427751"
+              },
+              {
+                "type": "tracks",
+                "id": "597839"
+              },
+              {
+                "type": "tracks",
+                "id": "36118676"
+              }
+            ],
+            "links": {
+              "next": "/searchResults/3RCZHRlyG14TBoTAe0yTJXrFIhOeNZIw1H1ZRxNwAw06wsV9nOs4mChyKrreO3ZRt/relationships/tracks?countryCode=SE&page%5Bcursor%5D=3nI1Esi"
+            }
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "tracks",
+        "id": "133427751",
+        "attributes": {
+          "title": "Una storia importante / Adesso tu (feat. Eros Ramazzotti)",
+          "version": "Live",
+          "isrc": "ITC831400207",
+          "duration": "PT4M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "IIris S.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/133427751",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "1403757",
+        "attributes": {
+          "title": "Cose Della Vita",
+          "isrc": "ITB009700361",
+          "duration": "PT4M51S",
+          "mediaTags": [],
+          "copyright": {
+            "text": "(P) 1997 The copyright in this sound recording is owned by BMG Ricordi SpA, Fonoprint Di (Bologna), Italy"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.6954001427293794,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/1403757",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "157490546",
+        "attributes": {
+          "title": "Adesso Tu",
+          "version": "Live Cinecittà 2012",
+          "isrc": "ITUM71300882",
+          "duration": "PT3M36S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2013 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.04497326022229102,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/157490546",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "16894548",
+        "attributes": {
+          "title": "Adesso tu (feat. Gian Piero Reverberi & London Session Orchestra)",
+          "isrc": "NLP760700053",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2007 Sony Music Entertainment Netherlands B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.20693865935336914,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/16894548",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23352",
+        "attributes": {
+          "title": "Musica è",
+          "isrc": "ITB009700357",
+          "duration": "PT9M45S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5951029222558649,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23352",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23451337",
+        "attributes": {
+          "title": "Adesso Tu",
+          "version": "Live Cinecittà 2012",
+          "isrc": "ITUM71300882",
+          "duration": "PT2M51S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "℗ 2013 Universal Music Italia Srl"
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.08919469524927896,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23451337",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23672",
+        "attributes": {
+          "title": "Più bella cosa",
+          "isrc": "ITB009600582",
+          "duration": "PT4M24S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1996 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.7092395317285389,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23672",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "23673",
+        "attributes": {
+          "title": "Adesso tu",
+          "isrc": "ITB009700355",
+          "duration": "PT4M3S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.43500639089362536,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/23673",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "34043278",
+        "attributes": {
+          "title": "Adesso tu",
+          "version": "Live",
+          "isrc": "ITB009170674",
+          "duration": "PT4M23S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1991 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.33347487449645996,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/34043278",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "35196564",
+        "attributes": {
+          "title": "Otra Como Tu",
+          "isrc": "ITB009370634",
+          "duration": "PT4M37S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1993 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5631791905379298,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/35196564",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118665",
+        "attributes": {
+          "title": "Adesso tu",
+          "isrc": "ITB008671030",
+          "duration": "PT3M59S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.443914318007366,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118665",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118676",
+        "attributes": {
+          "title": "Fuoco nel fuoco",
+          "isrc": "NLA200000084",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2000 BMG Nederland B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5311957326992773,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118676",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "36118683",
+        "attributes": {
+          "title": "I Belong to You (feat. Anastacia)",
+          "isrc": "NLA200500097",
+          "duration": "PT4M25S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2005 Sony Music Entertainment Netherlands B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.4790372894519619,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/36118683",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "46063",
+        "attributes": {
+          "title": "Adesso tu (live)",
+          "isrc": "ITB009800269",
+          "duration": "PT3M28S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.15145689116895003,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/46063",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "4919437",
+        "attributes": {
+          "title": "Adesso tu",
+          "version": "live 2010",
+          "isrc": "NLP761000190",
+          "duration": "PT2M14S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2010 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.22206579207324445,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/4919437",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "548235",
+        "attributes": {
+          "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+          "isrc": "ITB009700361",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5903779189177756,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/548235",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "597839",
+        "attributes": {
+          "title": "Cosas De La Vida",
+          "isrc": "ITB009370595",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5546698961385971,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/597839",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "662986",
+        "attributes": {
+          "title": "Cose della vita",
+          "isrc": "ITB009370596",
+          "duration": "PT4M49S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.5876300845137261,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/662986",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6871497",
+        "attributes": {
+          "title": "Ahora Tu (Adesso Tu)",
+          "version": "with Gian Piero Reverberi & London Session Orchestra",
+          "isrc": "NLP760700071",
+          "duration": "PT4M1S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 2007 Sony Music Entertainment Netherlands B.V."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.19650130520577758,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6871497",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "tracks",
+        "id": "6871522",
+        "attributes": {
+          "title": "Adesso tu",
+          "isrc": "ITB008670754",
+          "duration": "PT5M5S",
+          "mediaTags": [
+            "HIRES_LOSSLESS",
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/6871522",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "details": [
+    {
+      "data": [
+        {
+          "type": "tracks",
+          "id": "133427751",
+          "attributes": {
+            "title": "Una storia importante / Adesso tu (feat. Eros Ramazzotti)",
+            "version": "Live",
+            "isrc": "ITC831400207",
+            "duration": "PT4M57S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "IIris S.r.l."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09622494509875713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/133427751",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "133427744"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3603221"
+                },
+                {
+                  "type": "artists",
+                  "id": "16789200"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "1403757",
+          "attributes": {
+            "title": "Cose Della Vita",
+            "isrc": "ITB009700361",
+            "duration": "PT4M51S",
+            "mediaTags": [],
+            "copyright": {
+              "text": "(P) 1997 The copyright in this sound recording is owned by BMG Ricordi SpA, Fonoprint Di (Bologna), Italy"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.6954001427293794,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/1403757",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "1403730"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "9214"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "157490546",
+          "attributes": {
+            "title": "Adesso Tu",
+            "version": "Live Cinecittà 2012",
+            "isrc": "ITUM71300882",
+            "duration": "PT3M36S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2013 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.04497326022229102,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/157490546",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "157490511"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "16894548",
+          "attributes": {
+            "title": "Adesso tu (feat. Gian Piero Reverberi & London Session Orchestra)",
+            "isrc": "NLP760700053",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2007 Sony Music Entertainment Netherlands B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.20693865935336914,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/16894548",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "16894529"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "6211303"
+                },
+                {
+                  "type": "artists",
+                  "id": "3380"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23352",
+          "attributes": {
+            "title": "Musica è",
+            "isrc": "ITB009700357",
+            "duration": "PT9M45S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5951029222558649,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23352",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "8104"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23451337",
+          "attributes": {
+            "title": "Adesso Tu",
+            "version": "Live Cinecittà 2012",
+            "isrc": "ITUM71300882",
+            "duration": "PT2M51S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "℗ 2013 Universal Music Italia Srl"
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.08919469524927896,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23451337",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23451308"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23672",
+          "attributes": {
+            "title": "Più bella cosa",
+            "isrc": "ITB009600582",
+            "duration": "PT4M24S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1996 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.7092395317285389,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23672",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "23673",
+          "attributes": {
+            "title": "Adesso tu",
+            "isrc": "ITB009700355",
+            "duration": "PT4M3S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.43500639089362536,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/23673",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "34043278",
+          "attributes": {
+            "title": "Adesso tu",
+            "version": "Live",
+            "isrc": "ITB009170674",
+            "duration": "PT4M23S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1991 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.33347487449645996,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/34043278",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "34043273"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "35196564",
+          "attributes": {
+            "title": "Otra Como Tu",
+            "isrc": "ITB009370634",
+            "duration": "PT4M37S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1993 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5631791905379298,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/35196564",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "35196556"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36118665",
+          "attributes": {
+            "title": "Adesso tu",
+            "isrc": "ITB008671030",
+            "duration": "PT3M59S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.443914318007366,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36118665",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36118662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36118676",
+          "attributes": {
+            "title": "Fuoco nel fuoco",
+            "isrc": "NLA200000084",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2000 BMG Nederland B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5311957326992773,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36118676",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36118662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "36118683",
+          "attributes": {
+            "title": "I Belong to You (feat. Anastacia)",
+            "isrc": "NLA200500097",
+            "duration": "PT4M25S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2005 Sony Music Entertainment Netherlands B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.4790372894519619,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/36118683",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "36118662"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "325"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "46063",
+          "attributes": {
+            "title": "Adesso tu (live)",
+            "isrc": "ITB009800269",
+            "duration": "PT3M28S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.15145689116895003,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/46063",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "39983"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "4919437",
+          "attributes": {
+            "title": "Adesso tu",
+            "version": "live 2010",
+            "isrc": "NLP761000190",
+            "duration": "PT2M14S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2010 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.22206579207324445,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/4919437",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "4919258"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "548235",
+          "attributes": {
+            "title": "Cose della vita (Can't Stop Thinking of You) (feat. Tina Turner)",
+            "isrc": "ITB009700361",
+            "duration": "PT4M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1997 Sony Music Entertainment Italy S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5903779189177756,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/548235",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "23091"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                },
+                {
+                  "type": "artists",
+                  "id": "9214"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "597839",
+          "attributes": {
+            "title": "Cosas De La Vida",
+            "isrc": "ITB009370595",
+            "duration": "PT4M49S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5546698961385971,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/597839",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "494016"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "662986",
+          "attributes": {
+            "title": "Cose della vita",
+            "isrc": "ITB009370596",
+            "duration": "PT4M49S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1993 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.5876300845137261,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/662986",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "662346"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6871497",
+          "attributes": {
+            "title": "Ahora Tu (Adesso Tu)",
+            "version": "with Gian Piero Reverberi & London Session Orchestra",
+            "isrc": "NLP760700071",
+            "duration": "PT4M1S",
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 2007 Sony Music Entertainment Netherlands B.V."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.19650130520577758,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6871497",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6871478"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "tracks",
+          "id": "6871522",
+          "attributes": {
+            "title": "Adesso tu",
+            "isrc": "ITB008670754",
+            "duration": "PT5M5S",
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ],
+            "copyright": {
+              "text": "(P) 1986 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "accessType": "PUBLIC",
+            "popularity": 0.09622494509875713,
+            "externalLinks": [
+              {
+                "href": "https://tidal.com/browse/track/6871522",
+                "meta": {
+                  "type": "TIDAL_SHARING"
+                }
+              }
+            ]
+          },
+          "relationships": {
+            "albums": {
+              "data": [
+                {
+                  "type": "albums",
+                  "id": "6871514"
+                }
+              ]
+            },
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "included": [
+        {
+          "type": "albums",
+          "id": "133427744",
+          "attributes": {
+            "title": "Palco Antonacci (Live)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-11-17",
+            "copyright": {
+              "text": "Iris S.r.l."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Live"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "3603221"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "1403730",
+          "attributes": {
+            "title": "All The Best",
+            "albumType": "ALBUM",
+            "releaseDate": "2004-12-28",
+            "copyright": {
+              "text": "(C) 2004 EMI Records LtdThis label copy information is the subject of copyright protection. All rights reserved.(C) 2004 EMI Records Ltd"
+            },
+            "mediaTags": []
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "9214"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "157490511",
+          "attributes": {
+            "title": "Noi Due",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-11-26",
+            "copyright": {
+              "text": "© 2020 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "16894529",
+          "attributes": {
+            "title": "E2",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-11-13",
+            "copyright": {
+              "text": "this product (P) 2007 SONY MUSIC ENTERTAINMENT (Netherlands) B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "23091",
+          "attributes": {
+            "title": "Eros - Best Of",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-10-28",
+            "copyright": {
+              "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "23451308",
+          "attributes": {
+            "title": "Noi Due",
+            "albumType": "ALBUM",
+            "releaseDate": "2013-11-26",
+            "copyright": {
+              "text": "© 2013 Universal Music Italia Srl"
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "34043273",
+          "attributes": {
+            "title": "Eros In Concert",
+            "albumType": "ALBUM",
+            "releaseDate": "1992-01-01",
+            "copyright": {
+              "text": "(P) 1992 BMG Ariola, S.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "35196556",
+          "attributes": {
+            "title": "Eros Romántico",
+            "albumType": "ALBUM",
+            "releaseDate": "2012-02-07",
+            "copyright": {
+              "text": "This Product (P) 2012 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "36118662",
+          "attributes": {
+            "title": "Eros 30 (Deluxe Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "2014-10-27",
+            "copyright": {
+              "text": "This product (P) 2014 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Deluxe Version"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "39983",
+          "attributes": {
+            "title": "Eros Live",
+            "albumType": "ALBUM",
+            "releaseDate": "1998-10-27",
+            "copyright": {
+              "text": "(P) 1998 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "4919258",
+          "attributes": {
+            "title": "21.00: Eros Live World Tour 2009/2010 Special Edition",
+            "albumType": "ALBUM",
+            "releaseDate": "2010-12-07",
+            "copyright": {
+              "text": "(P) 2010 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "494016",
+          "attributes": {
+            "title": "Eros (Spanish Version)",
+            "albumType": "ALBUM",
+            "releaseDate": "1997-10-28",
+            "copyright": {
+              "text": "(P) 1997 SONY BMG MUSIC ENTERTAINMENT (Italy) S.p.A."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ],
+            "version": "Spanish Version"
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "662346",
+          "attributes": {
+            "title": "Tutte storie",
+            "albumType": "ALBUM",
+            "releaseDate": "1993-07-27",
+            "copyright": {
+              "text": "(P) 1993 DDD"
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "6871478",
+          "attributes": {
+            "title": "e2",
+            "albumType": "ALBUM",
+            "releaseDate": "2007-11-13",
+            "copyright": {
+              "text": "(P) 2007 Sony Music Entertainment Netherlands B.V."
+            },
+            "mediaTags": [
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "albums",
+          "id": "6871514",
+          "attributes": {
+            "title": "Nuovi Eroi",
+            "albumType": "ALBUM",
+            "releaseDate": "1995-08-01",
+            "copyright": {
+              "text": "(P) 1984 - 1985 - 1986 Sony Music Entertainment Italy S.p.A."
+            },
+            "mediaTags": [
+              "HIRES_LOSSLESS",
+              "LOSSLESS"
+            ]
+          },
+          "relationships": {
+            "artists": {
+              "data": [
+                {
+                  "type": "artists",
+                  "id": "2843"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "artists",
+          "id": "16789200",
+          "attributes": {
+            "name": "Eros Ramazzoti"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "2843",
+          "attributes": {
+            "name": "Eros Ramazzotti"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "325",
+          "attributes": {
+            "name": "Anastacia"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3380",
+          "attributes": {
+            "name": "The London Session Orchestra"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "3603221",
+          "attributes": {
+            "name": "Biagio Antonacci"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "6211303",
+          "attributes": {
+            "name": "Gian Piero Reverberi"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "8104",
+          "attributes": {
+            "name": "Andrea Bocelli"
+          }
+        },
+        {
+          "type": "artists",
+          "id": "9214",
+          "attributes": {
+            "name": "Tina Turner"
+          }
+        }
+      ]
+    }
+  ],
+  "isrc": {
+    "data": [
+      {
+        "type": "tracks",
+        "id": "133427751",
+        "attributes": {
+          "title": "Una storia importante / Adesso tu (feat. Eros Ramazzotti)",
+          "version": "Live",
+          "isrc": "ITC831400207",
+          "duration": "PT4M57S",
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "copyright": {
+            "text": "IIris S.r.l."
+          },
+          "accessType": "PUBLIC",
+          "popularity": 0.09622494509875713,
+          "externalLinks": [
+            {
+              "href": "https://tidal.com/browse/track/133427751",
+              "meta": {
+                "type": "TIDAL_SHARING"
+              }
+            }
+          ]
+        },
+        "relationships": {
+          "albums": {
+            "data": [
+              {
+                "type": "albums",
+                "id": "133427744"
+              }
+            ]
+          },
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3603221"
+              },
+              {
+                "type": "artists",
+                "id": "16789200"
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "included": [
+      {
+        "type": "albums",
+        "id": "133427744",
+        "attributes": {
+          "title": "Palco Antonacci (Live)",
+          "albumType": "ALBUM",
+          "releaseDate": "2014-11-17",
+          "copyright": {
+            "text": "Iris S.r.l."
+          },
+          "mediaTags": [
+            "LOSSLESS"
+          ],
+          "version": "Live"
+        },
+        "relationships": {
+          "artists": {
+            "data": [
+              {
+                "type": "artists",
+                "id": "3603221"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "artists",
+        "id": "16789200",
+        "attributes": {
+          "name": "Eros Ramazzoti"
+        }
+      },
+      {
+        "type": "artists",
+        "id": "3603221",
+        "attributes": {
+          "name": "Biagio Antonacci"
+        }
+      }
+    ]
+  }
+}
