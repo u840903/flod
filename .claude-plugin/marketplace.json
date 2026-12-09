@@ -1,0 +1,15 @@
+{
+  "name": "flod",
+  "description": "flod: TIDAL playlists from a prompt, as a Claude Code plugin",
+  "owner": {
+    "name": "u840903",
+    "url": "https://github.com/u840903"
+  },
+  "plugins": [
+    {
+      "name": "flod",
+      "source": "./",
+      "description": "TIDAL playlist builder for Claude Code that picks each song's original version"
+    }
+  ]
+}

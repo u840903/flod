@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { DraftStore } from "../src/store/drafts.ts";
-import { draftId, M0_SONGS, previewId, run, syntheticSongs, testDeps } from "./cli-helpers.ts";
+import { draftId, FakeAuth, M0_SONGS, previewId, run, syntheticSongs, testDeps } from "./cli-helpers.ts";
 
 const ERROR_LINE = /^ERROR [A-Z_]+: .+\. .+$/;
 
@@ -137,4 +137,33 @@ test("--help prints usage", async () => {
   const r = await run(testDeps(), "--help");
   assert.equal(r.code, 0);
   assert.match(r.stdout, /flod save apply <previewId>/);
+});
+
+test("setup: logs in with the shared app, switches apps, and explains the own-app steps", async () => {
+  const d = testDeps();
+  const auth = d.auth as FakeAuth;
+  let r = await run(d, "setup");
+  assert.match(r.stdout, /Already set up \(the shared flod app\)/);
+
+  auth.t = undefined;
+  r = await run(d, "setup");
+  assert.equal(r.code, 0, r.stderr);
+  assert.match(r.stdout, /Using the shared flod app/);
+
+  r = await run(d, "setup", "--own-app");
+  assert.match(r.stdout, /developer\.tidal\.com[\s\S]*127\.0\.0\.1:8765\/callback[\s\S]*playlists\.write/);
+
+  r = await run(d, "setup", "--client-id", "abc");
+  assert.match(r.stderr, /^ERROR INVALID_INPUT/);
+  r = await run(d, "setup", "--client-id", "OwnApp123456");
+  assert.match(r.stdout, /Using your own TIDAL app/);
+  assert.equal(auth.app, "OwnApp123456");
+
+  r = await run(d, "setup", "--shared");
+  assert.match(r.stdout, /Using the shared flod app/);
+
+  auth.t = undefined;
+  auth.loginWorks = false;
+  r = await run(d, "setup");
+  assert.match(r.stderr, /flod setup --own-app/);
 });

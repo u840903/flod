@@ -19,7 +19,7 @@ export type ErrorCode =
   | "INTERNAL";
 
 const DEFAULT_FIX: Record<ErrorCode, string> = {
-  CONFIG_MISSING: "Follow docs/setup.md.",
+  CONFIG_MISSING: "Run flod setup.",
   AUTH_REQUIRED: "Run flod login and click the link.",
   AUTH_EXPIRED: "Run flod login and click the link.",
   SCOPE_MISSING: "Run flod login again; approve all permissions.",

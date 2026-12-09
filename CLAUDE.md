@@ -5,7 +5,9 @@ flod builds TIDAL playlists from a prompt. The owner talks to Claude Code; Claud
 ## Architecture
 
 ```
-.claude/skills/flod/SKILL.md   how Claude runs a session (no TIDAL facts)
+.claude-plugin/                plugin.json and marketplace.json: flod is a Claude Code plugin
+skills/flod/SKILL.md           how Claude runs a session (no TIDAL facts)
+bin/flod                       launcher on PATH for plugin users: checks Node 24, installs deps, runs bin/flod.ts
 bin/flod.ts → src/cli.ts       argument parsing, prints text
 src/commands/*.ts              one file per command; uses core, store and the TIDAL port
 src/core/*.ts                  pure: ranking, rules, draft edits, totals, save plan, rendering
@@ -18,7 +20,7 @@ src/tidal/schema.d.ts          generated from spec/tidal-api-oas.json — never 
 
 `src/core/` never imports `src/tidal/adapter.ts`, `src/store/` or anything that touches the network or disk (only types from `src/tidal/types.ts`).
 
-Node 26 runs the `.ts` files directly (type stripping): no build step, only erasable syntax — no `enum`, `namespace` or constructor parameter properties; imports end in `.ts`.
+Node 24 or newer runs the `.ts` files directly (type stripping): no build step, only erasable syntax — no `enum`, `namespace` or constructor parameter properties; imports end in `.ts`.
 
 ## Commands
 
@@ -49,3 +51,5 @@ When a command that worked before fails (often `ERROR API_SHAPE_CHANGED`):
 * Nothing personal in the repo: config, token, drafts and previews live in `~/.config/flod/` and `~/.flod/`.
 * `openapi-fetch` is the only runtime dependency unless the owner agrees to another.
 * Never print or log the client secret or tokens.
+* `SHARED_CLIENT_ID` in `src/config.ts` is the owner's TIDAL app, used by everyone without their own app. It is not a secret (PKCE, no client secret needed). Changing it logs every shared-app user out.
+* Bump `version` in `.claude-plugin/plugin.json` and `package.json` together when releasing; plugin users get updates by version.

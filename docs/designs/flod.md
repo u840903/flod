@@ -1246,3 +1246,13 @@ Rule changes found by these runs:
 
 Known weaknesses left: unfamiliar mix names in brackets ("Datura sonoro") are not seen as remixes; a "(Naked)" version can be picked when the original album isn't in the top 10 search results; compilations that carry the original date (GIANNAGOLD) can beat the original album.
 
+## Easier setup for others (2026-12-10)
+
+Requested by the owner after Step 6. Changes from the plan above:
+
+* **Shared app.** `src/config.ts` carries the owner's client ID as `SHARED_CLIENT_ID`. With no config file, flod uses it, so a new user needs no developer account. A token refresh without the client secret was checked live. Not yet checked: whether TIDAL accepts logins from other accounts on an app that isn't approved for production. If it refuses, `flod setup --own-app` shows the portal steps and `flod setup --client-id <id>` saves the user's own app.
+* **`flod setup`.** One command from install to login; replaces the hand-written config file. A config file without `clientId` is still `CONFIG_MISSING`.
+* **Claude Code plugin.** The repo is a plugin and its own marketplace (`.claude-plugin/`). The skill moved to `skills/flod/` and pre-approves the read and draft commands with `allowed-tools`; `save apply` and `logout` still ask. `bin/flod` is on PATH for plugin users; it checks Node and installs `openapi-fetch` if the plugin cache has no `node_modules`.
+* **Node 24.** Type stripping works on Node 24; all tests and `flod doctor` pass on 24.22.1. `engines` is `>=24`.
+* **gitleaks** is needed only to work on flod, not to use it.
+

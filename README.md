@@ -25,19 +25,17 @@ Total 3:24:46 of 2:00:00 (+1:24:46, outside ±5:00) · 39 active · 1 ambiguous 
 
 ## Install
 
-You need macOS, Node 26, [gitleaks](https://github.com/gitleaks/gitleaks), Claude Code, a TIDAL account and an app at [developer.tidal.com](https://developer.tidal.com).
+In Claude Code:
 
-```sh
-git clone https://github.com/u840903/flod.git
-cd flod
-npm install && npm link
+```
+/plugin install flod --marketplace u840903/flod
 ```
 
-Then follow [docs/setup.md](docs/setup.md) to connect your TIDAL app and log in.
+Then ask Claude to "set up flod". It runs `flod setup`, which opens TIDAL's login page in your browser; approve access and you're done. You need Node 24 or newer and a TIDAL account. If TIDAL refuses the login, [docs/setup.md](docs/setup.md) shows how to use your own TIDAL developer app instead.
 
 ## Usage
 
-Open Claude Code in the `flod` folder and ask for a playlist: "classic Italian songs from the 80s–90s", "90 minutes of 80s Italo disco, nothing after 1989". Claude shows the draft, suggests what to do with doubtful rows, and takes revisions such as "drop 7 12", "use 15b" or "nothing after 1979". Say "save" when you're happy.
+Ask Claude Code for a playlist: "classic Italian songs from the 80s–90s", "90 minutes of 80s Italo disco, nothing after 1989". Claude shows the draft, suggests what to do with doubtful rows, and takes revisions such as "drop 7 12", "use 15b" or "nothing after 1979". Say "save" when you're happy.
 
 ### Commands
 
@@ -91,7 +89,15 @@ Every failure prints one line, `ERROR <CODE>: <what happened>. <what to do>`, an
 
 ## Development
 
-There is no CI; these run locally, and gitleaks runs before every commit (`git config core.hooksPath .githooks`).
+To work on flod itself, you need Node 24 or newer and [gitleaks](https://github.com/gitleaks/gitleaks):
+
+```sh
+git clone https://github.com/u840903/flod.git && cd flod
+npm install && npm link
+git config core.hooksPath .githooks   # gitleaks before every commit
+```
+
+There is no CI; these run locally:
 
 ```sh
 npm run check      # typecheck and all tests, offline

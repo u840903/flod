@@ -1,7 +1,7 @@
 // Command dispatch. See docs/designs/flod.md, "Commands" and file 13.
 
 import { execFile } from "node:child_process";
-import { parseArgs } from "node:util";
+import { parseArgs, type ParseArgsOptionsConfig } from "node:util";
 import { paths } from "./config.ts";
 import { RealAuth } from "./auth/session.ts";
 import { FlodError, flodError } from "./errors.ts";
@@ -13,12 +13,17 @@ import type { Deps } from "./commands/deps.ts";
 import { doctor } from "./commands/doctor.ts";
 import { draftEdit, draftList, draftNew, draftShow } from "./commands/draft.ts";
 import { login, loginFinish, logout } from "./commands/login.ts";
+import { setup } from "./commands/setup.ts";
 import { match } from "./commands/match.ts";
 import { load, playlists } from "./commands/playlists.ts";
 import { saveApply, savePreview } from "./commands/save.ts";
 
 export const USAGE = `flod: build TIDAL playlists from a prompt.
 
+  flod setup                         log in with the shared flod app (first run)
+  flod setup --own-app               how to use your own TIDAL developer app
+  flod setup --client-id <id>        switch to your own app and log in
+  flod setup --shared                switch back to the shared app and log in
   flod login                         log in through the browser
   flod login finish '<address>'      finish a login from the browser's address
   flod logout                        delete the token
@@ -73,7 +78,7 @@ export function realDeps(): Deps {
   };
 }
 
-function opts(args: string[], options: Record<string, { type: "string" }>) {
+function opts<T extends ParseArgsOptionsConfig>(args: string[], options: T) {
   try {
     return parseArgs({ args, options, allowPositionals: true, strict: true });
   } catch (e) {
@@ -90,6 +95,10 @@ async function dispatch(argv: string[], deps: Deps): Promise<{ code: number; std
     case "-h":
     case "help":
       return ok(USAGE);
+    case "setup": {
+      const { values } = opts(argv.slice(1), { "client-id": { type: "string" }, "own-app": { type: "boolean" }, shared: { type: "boolean" } });
+      return ok(await setup(deps, values));
+    }
     case "login":
       if (sub === "finish") return ok(await loginFinish(deps, rest[0]));
       if (sub !== undefined) break;

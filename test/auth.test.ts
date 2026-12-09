@@ -1,3 +1,4 @@
+import { writeFileSync } from "node:fs";
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { statSync, existsSync } from "node:fs";
@@ -6,7 +7,7 @@ import { TokenStore, type FetchLike } from "../src/auth/token-store.ts";
 import { startLogin, finishLogin } from "../src/auth/login.ts";
 import { redact } from "../src/debug.ts";
 import { FlodError } from "../src/errors.ts";
-import { loadConfig } from "../src/config.ts";
+import { loadConfig, saveConfig, SHARED_CLIENT_ID, usesSharedApp } from "../src/config.ts";
 import { jsonResponse, tempPaths, testConfig } from "./helpers.ts";
 
 test("PKCE challenge matches the RFC 7636 appendix B example", () => {
@@ -120,6 +121,15 @@ test("debug redaction removes token values and secrets", () => {
   assert.ok(out.includes('"ok":1'));
 });
 
-test("a missing config file gives CONFIG_MISSING", () => {
-  assert.throws(() => loadConfig(tempPaths()), (e: unknown) => e instanceof FlodError && e.code === "CONFIG_MISSING" && /docs\/setup\.md/.test(e.fix));
+test("no config file means the shared app; a broken one gives CONFIG_MISSING", () => {
+  const p = tempPaths();
+  assert.equal(loadConfig(p).clientId, SHARED_CLIENT_ID);
+  assert.ok(usesSharedApp(loadConfig(p)));
+  saveConfig(p, "ownapp12345");
+  assert.equal(loadConfig(p).clientId, "ownapp12345");
+  assert.equal(loadConfig(p).redirectUri, "http://127.0.0.1:8765/callback");
+  saveConfig(p, undefined);
+  assert.ok(usesSharedApp(loadConfig(p)));
+  writeFileSync(p.configFile, JSON.stringify({ schemaVersion: 1, redirectUri: "x" }));
+  assert.throws(() => loadConfig(p), (e: unknown) => e instanceof FlodError && e.code === "CONFIG_MISSING" && /flod setup/.test(e.fix));
 });

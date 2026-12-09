@@ -1,3 +1,5 @@
+import { SHARED_CLIENT_ID } from "../src/config.ts";
+import { flodError } from "../src/errors.ts";
 import { mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -14,10 +16,17 @@ import { testConfig } from "./helpers.ts";
 
 export class FakeAuth implements Auth {
   t: TokenFile | undefined = { schemaVersion: 1, accessToken: "a", expiresAt: Infinity, scopes: [...testConfig.scopes], country: "XX" };
-  config() { return testConfig; }
+  config() { return { ...testConfig, clientId: this.app ?? SHARED_CLIENT_ID }; }
+  app: string | undefined;
+  useApp(id: string | undefined) { this.app = id; this.t = undefined; }
   token() { return this.t; }
   async getAccessToken() { return "a"; }
-  async login() { return this.t!; }
+  loginWorks = true;
+  async login() {
+    if (!this.loginWorks) throw flodError("AUTH_REQUIRED", "TIDAL refused the login");
+    this.t = { schemaVersion: 1, accessToken: "a", expiresAt: Infinity, scopes: [...testConfig.scopes], country: "XX" };
+    return this.t;
+  }
   async finish() { return this.t!; }
   saveUser() {}
   requireScopes(s: string[]) {

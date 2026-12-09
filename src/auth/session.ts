@@ -1,14 +1,16 @@
 // What the commands need from login and the token, behind one interface so tests can replace it.
 
 import { rmSync } from "node:fs";
-import { loadConfig, paths as defaultPaths, REQUIRED_SCOPES, type Config, type Paths } from "../config.ts";
+import { loadConfig, paths as defaultPaths, REQUIRED_SCOPES, saveConfig, type Config, type Paths } from "../config.ts";
 import type { UserInfo } from "../tidal/types.ts";
 import { finishLogin, runLogin, type LoginIO } from "./login.ts";
 import { TokenStore, type TokenFile } from "./token-store.ts";
 
 export interface Auth {
-  /** Throws CONFIG_MISSING. */
+  /** The config file, or the shared app. Throws CONFIG_MISSING for a broken file. */
   config(): Config;
+  /** Switches to the user's own app (a client ID) or back to the shared app (undefined), and logs out. */
+  useApp(clientId: string | undefined): void;
   token(): TokenFile | undefined;
   getAccessToken(force?: boolean): Promise<string>;
   login(io: LoginIO): Promise<TokenFile>;
@@ -28,6 +30,12 @@ export class RealAuth implements Auth {
 
   config(): Config {
     return loadConfig(this.p);
+  }
+
+  useApp(clientId: string | undefined): void {
+    this.logout();
+    saveConfig(this.p, clientId);
+    this.store = undefined;
   }
 
   private tokens(): TokenStore {
