@@ -1,18 +1,47 @@
-# flod
+**flod** [fluːd] *noun* (Swedish): river; flood tide.
 
-Builds TIDAL playlists from a prompt such as "2 hours of 70s French electro". You talk to Claude Code; Claude suggests tracks, flod finds the right version of each on TIDAL (original before remaster before compilation; live, remix, cover and karaoke versions never picked by themselves), shows a draft table to revise, and saves it as a new unlisted playlist.
+<hr />
 
-flod uses TIDAL's official API only.
+TIDAL playlist builder for Claude Code that picks each song's original version
 
-## Requirements
+You ask Claude Code for a playlist in plain words. Claude suggests the tracks and flod does the TIDAL work: it finds each track, picks the right version, shows a draft to revise, and saves it as a new unlisted playlist.
 
-* macOS, Node 26, [gitleaks](https://github.com/gitleaks/gitleaks)
-* A TIDAL account and an app at [developer.tidal.com](https://developer.tidal.com)
-* Claude Code
+> **You:** 2 hours of 70s French electro
 
-First-time setup: [docs/setup.md](docs/setup.md).
+| # | Claude | TIDAL | Len | Q | Status | Why |
+|---|---|---|---|---|---|---|
+| 8 | Space – Magic Fly (1977) | Magic Fly · 1977 | 4:20 | hires | matched | original album 1977 |
+| 15 | Cerrone – Supernature (1977) | Supernature · 1977 | 9:45 | atmos | matched | original album 1977 |
+| 41 | Jean-Michel Jarre – Oxygène (Part V) (1976) | Oxygène, Pt. 5 · 1976 | 10:16 | hires | matched | original album 1976 |
+| 41a | ↳ alt | Oxygène, Pt. 5 · 1976 | 10:34 | atmos | | remaster: album 1976 (℗2026) |
 
-## Commands
+```
+Total 3:24:46 of 2:00:00 (+1:24:46, outside ±5:00) · 39 active · 1 ambiguous · 8 not found
+```
+
+- **Original versions first.** The original album beats remasters, deluxe editions, singles and compilations; live, remix, cover and karaoke versions are never picked by themselves. On a 50-song test list it picks the expected version 48 times ([golden list](test/golden/golden-50.json), [scorer](test/golden/golden.check.ts)).
+- **Nothing is written without a preview.** Every save goes through a stored preview you approve, creates a new playlist and leaves existing ones alone ([save tests](test/save.test.ts)).
+- **Official TIDAL API only.** flod talks to `openapi.tidal.com/v2` and TIDAL's own login, nothing else ([client](src/tidal/client.ts)).
+
+## Install
+
+You need macOS, Node 26, [gitleaks](https://github.com/gitleaks/gitleaks), Claude Code, a TIDAL account and an app at [developer.tidal.com](https://developer.tidal.com).
+
+```sh
+git clone https://github.com/u840903/flod.git
+cd flod
+npm install && npm link
+```
+
+Then follow [docs/setup.md](docs/setup.md) to connect your TIDAL app and log in.
+
+## Usage
+
+Open Claude Code in the `flod` folder and ask for a playlist: "classic Italian songs from the 80s–90s", "90 minutes of 80s Italo disco, nothing after 1989". Claude shows the draft, suggests what to do with doubtful rows, and takes revisions such as "drop 7 12", "use 15b" or "nothing after 1979". Say "save" when you're happy.
+
+### Commands
+
+Claude runs these for you; you can also run them yourself.
 
 | Command | Example |
 |---|---|
@@ -32,13 +61,12 @@ First-time setup: [docs/setup.md](docs/setup.md).
 
 Edit operations: `drop <n>…`, `restore <n>…`, `use <n><a|b|c>`, `move <n> <position>`, `rule year<=YYYY` / `rule year>=YYYY` / `rule clear`, `quality original-first|atmos-first`, `note <text>`.
 
-## Where files live
+### Where files live
 
-* `~/.config/flod/` — `config.json` (client ID), `token.json` (mode 0600), pending login. Override with `FLOD_CONFIG_DIR`.
-* `~/.flod/` — drafts and previews. Override with `FLOD_DATA_DIR`.
-* Nothing personal is kept in this repository.
+* `~/.config/flod/`: `config.json` (client ID), `token.json` (mode 0600), pending login. Override with `FLOD_CONFIG_DIR`.
+* `~/.flod/`: drafts and previews. Override with `FLOD_DATA_DIR`.
 
-## Errors
+### Errors
 
 Every failure prints one line, `ERROR <CODE>: <what happened>. <what to do>`, and exits with code 1.
 
@@ -61,8 +89,24 @@ Every failure prints one line, `ERROR <CODE>: <what happened>. <what to do>`, an
 | `INVALID_INPUT` | A bad argument or bad candidate JSON. | Names the exact problem. |
 | `INTERNAL` | Anything unexpected. | "Run flod doctor and report this." |
 
-## For maintainers
+## Development
 
-See [CLAUDE.md](CLAUDE.md) and the design, [docs/designs/flod.md](docs/designs/flod.md).
+There is no CI; these run locally, and gitleaks runs before every commit (`git config core.hooksPath .githooks`).
 
-License: MIT.
+```sh
+npm run check      # typecheck and all tests, offline
+npm run coverage   # at least 85% of lines in src/core and src/store
+npm run golden     # version choice on the 50-song list; must stay at 40 or more
+flod doctor        # read-only checks against your TIDAL account
+```
+
+When TIDAL changes its API, follow "TIDAL changed" in [CLAUDE.md](CLAUDE.md). The design is in [docs/designs/flod.md](docs/designs/flod.md). Report problems in [GitHub issues](https://github.com/u840903/flod/issues).
+
+## Credits
+
+* [TIDAL API reference](https://tidal-music.github.io/tidal-api-reference/): the OpenAPI spec, copied to `spec/tidal-api-oas.json`.
+* [openapi-fetch](https://github.com/openapi-ts/openapi-typescript): the HTTP client.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
