@@ -2,13 +2,12 @@
 
 ## Usual setup
 
-1. Install Node 24 or newer from [nodejs.org](https://nodejs.org) (on a Mac: `brew install node`).
-2. In Claude Code: `/plugin install flod --marketplace u840903/flod`
-3. Ask Claude to "set up flod". Claude runs `flod setup`, which opens TIDAL's login page. Approve access.
+1. In Claude Code: `/plugin install flod --marketplace u840903/flod`
+2. Ask Claude to "set up flod". Claude runs `flod setup`, which opens TIDAL's login page. Approve access.
    If the browser doesn't come back to flod, copy the address it shows and paste it into chat; Claude runs `flod login finish '<address>'`.
-4. Claude runs `flod doctor`. Every line should say `OK`.
+3. Claude runs `flod doctor`. Every line should say `OK`.
 
-flod logs in through a shared TIDAL app, so you don't need a developer account. flod never needs a client secret.
+The first flod command downloads the flod program for your computer (macOS or Linux, about 90 MB) from GitHub once. flod logs in through a shared TIDAL app, so you don't need a developer account. flod never needs a client secret.
 
 ## Your own TIDAL app
 

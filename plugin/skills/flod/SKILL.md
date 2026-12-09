@@ -10,7 +10,7 @@ flod does the TIDAL work: finding versions, ranking, totals, saving. You choose 
 
 ## 0. First run
 
-If `flod` isn't found, or it says it needs Node 24, tell the owner to install Node from https://nodejs.org (or `brew install node` on a Mac), then try again.
+The first `flod` command downloads the flod program for this computer from GitHub (about 90 MB, once). If that fails, say so and try again in a few minutes. flod runs on macOS and Linux.
 
 If flod isn't set up yet (`AUTH_REQUIRED`, `CONFIG_MISSING`, or the owner asks to set it up), run `flod setup`. It opens TIDAL's login page in the browser; tell the owner to approve access there. If the browser doesn't come back to flod, ask the owner to paste the address the browser shows and run `flod login finish '<address>'`. Then run `flod doctor`: every line should say `OK`.
 

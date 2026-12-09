@@ -1,6 +1,6 @@
 {
   "name": "flod",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "TIDAL playlist builder for Claude Code that picks each song's original version",
   "license": "MIT",
@@ -20,13 +20,15 @@
     "spec:update": "node scripts/update-spec.ts",
     "m0": "node scripts/m0.ts",
     "fixtures:golden": "node scripts/record-fixtures.ts --golden",
-    "golden": "node test/golden/golden.check.ts"
+    "golden": "node test/golden/golden.check.ts",
+    "build": "for t in darwin-arm64 darwin-x64 linux-x64 linux-arm64; do bun build --compile --minify --target=bun-$t bin/flod.ts --outfile dist/flod-$t || exit 1; done"
   },
   "dependencies": {
     "openapi-fetch": "0.17.0"
   },
   "devDependencies": {
     "@types/node": "26.6.11",
+    "bun": "1.4.5",
     "openapi-typescript": "7.13.0",
     "typescript": "5.9.3"
   }

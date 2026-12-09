@@ -1,7 +1,7 @@
 {
   "name": "flod",
   "description": "TIDAL playlist builder for Claude Code that picks each song's original version",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": {
     "name": "u840903",
     "url": "https://github.com/u840903"
@@ -19,7 +19,9 @@
       "openapi.tidal.com",
       "login.tidal.com",
       "auth.tidal.com",
-      "registry.npmjs.org"
+      "github.com",
+      "objects.githubusercontent.com",
+      "release-assets.githubusercontent.com"
     ]
   }
 }

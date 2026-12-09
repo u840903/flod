@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "flod",
-      "source": "./",
+      "source": "./plugin",
       "description": "TIDAL playlist builder for Claude Code that picks each song's original version"
     }
   ]

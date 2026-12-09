@@ -1,0 +1,37 @@
+#!/bin/sh
+# The flod command for Claude Code plugin users (the plugin's bin/ is on PATH).
+# Downloads the flod program for this plugin version from GitHub once, checks it against the
+# release's SHA256SUMS, and runs it. No Node needed. Working on flod itself uses bin/flod.ts instead.
+root="$(cd "$(dirname "$0")/.." && pwd)"
+version=$(sed -n 's/.*"version": *"\([^"]*\)".*/\1/p' "$root/.claude-plugin/plugin.json" | head -n 1)
+case "$(uname -s)" in Darwin) os=darwin ;; Linux) os=linux ;; *) os="" ;; esac
+case "$(uname -m)" in arm64 | aarch64) arch=arm64 ;; x86_64 | amd64) arch=x64 ;; *) arch="" ;; esac
+if [ -z "$os" ] || [ -z "$arch" ]; then
+  echo "ERROR INTERNAL: flod has no build for $(uname -s) $(uname -m) yet. See https://github.com/u840903/flod" >&2
+  exit 1
+fi
+name="flod-$os-$arch"
+dir="$root/.bin"
+exe="$dir/$name"
+
+if [ ! -x "$exe" ]; then
+  url="${FLOD_RELEASE_URL:-https://github.com/u840903/flod/releases/download/v$version}"
+  mkdir -p "$dir"
+  tmp="$dir/.$name.$$"
+  echo "Downloading flod $version for $os $arch (once)…" >&2
+  if ! curl -fsSL "$url/$name" -o "$tmp" || ! curl -fsSL "$url/SHA256SUMS" -o "$dir/SHA256SUMS"; then
+    rm -f "$tmp"
+    echo "ERROR UPSTREAM_UNAVAILABLE: couldn't download flod $version from GitHub. Try again in a few minutes." >&2
+    exit 1
+  fi
+  want=$(grep " $name\$" "$dir/SHA256SUMS" | cut -d ' ' -f 1)
+  if command -v sha256sum >/dev/null 2>&1; then got=$(sha256sum "$tmp" | cut -d ' ' -f 1); else got=$(shasum -a 256 "$tmp" | cut -d ' ' -f 1); fi
+  if [ -z "$want" ] || [ "$want" != "$got" ]; then
+    rm -f "$tmp"
+    echo "ERROR INTERNAL: the downloaded flod doesn't match its checksum, so it wasn't run. Report it at https://github.com/u840903/flod/issues" >&2
+    exit 1
+  fi
+  chmod +x "$tmp"
+  mv "$tmp" "$exe"
+fi
+exec "$exe" "$@"

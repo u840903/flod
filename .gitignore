@@ -5,3 +5,5 @@ private-values.json
 pending-login.json
 *.log
 .DS_Store
+dist/
+plugin/.bin/

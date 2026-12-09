@@ -4,6 +4,8 @@
 
 TIDAL playlist builder for Claude Code that picks each song's original version
 
+[![CI](https://github.com/u840903/flod/actions/workflows/ci.yml/badge.svg)](https://github.com/u840903/flod/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/u840903/flod)](https://github.com/u840903/flod/releases)
+
 You ask Claude Code for a playlist in plain words. Claude suggests the tracks and flod does the TIDAL work: it finds each track, picks the right version, shows a draft to revise, and saves it as a new unlisted playlist.
 
 > **You:** 2 hours of 70s French electro
@@ -31,7 +33,7 @@ In Claude Code:
 /plugin install flod --marketplace u840903/flod
 ```
 
-Then ask Claude to "set up flod". It runs `flod setup`, which opens TIDAL's login page in your browser; approve access and you're done. You need Node 24 or newer and a TIDAL account. If TIDAL refuses the login, [docs/setup.md](docs/setup.md) shows how to use your own TIDAL developer app instead.
+Then ask Claude to "set up flod". It runs `flod setup`, which opens TIDAL's login page in your browser; approve access and you're done. The first command downloads the flod program for your computer (macOS or Linux) from this repo's [releases](https://github.com/u840903/flod/releases) and checks it against their checksums. Nothing else to install; you need a TIDAL account. If TIDAL refuses the login, [docs/setup.md](docs/setup.md) shows how to use your own TIDAL developer app instead.
 
 ## Usage
 
@@ -97,7 +99,7 @@ npm install && npm link
 git config core.hooksPath .githooks   # gitleaks before every commit
 ```
 
-There is no CI; these run locally:
+[CI](.github/workflows/ci.yml) runs the same checks on every push:
 
 ```sh
 npm run check      # typecheck and all tests, offline
@@ -105,6 +107,8 @@ npm run coverage   # at least 85% of lines in src/core and src/store
 npm run golden     # version choice on the 50-song list; must stay at 40 or more
 flod doctor        # read-only checks against your TIDAL account
 ```
+
+`npm run build` makes the programs in `dist/`. To release, raise `version` in `plugin/.claude-plugin/plugin.json` and `package.json`, commit, and push a tag `v<version>`: the [release workflow](.github/workflows/release.yml) builds and publishes them.
 
 When TIDAL changes its API, follow "TIDAL changed" in [CLAUDE.md](CLAUDE.md). The design is in [docs/designs/flod.md](docs/designs/flod.md). Report problems in [GitHub issues](https://github.com/u840903/flod/issues).
 

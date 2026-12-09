@@ -1,0 +1,59 @@
+# Builds the flod program for each platform and publishes a GitHub release.
+# Runs when a tag vX.Y.Z is pushed; the tag must match the version in plugin/.claude-plugin/plugin.json.
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        include:
+          - { os: macos-latest, target: darwin-arm64, smoke: true }
+          - { os: macos-latest, target: darwin-x64, smoke: false }
+          - { os: ubuntu-latest, target: linux-x64, smoke: true }
+          - { os: ubuntu-24.04-arm, target: linux-arm64, smoke: true }
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Tag matches the plugin and package versions
+        run: |
+          plugin=$(node -p "require('./plugin/.claude-plugin/plugin.json').version")
+          package=$(node -p "require('./package.json').version")
+          test "v$plugin" = "$GITHUB_REF_NAME" && test "$plugin" = "$package"
+      - run: npm test
+      - run: npx bun build --compile --minify --target=bun-${{ matrix.target }} bin/flod.ts --outfile dist/flod-${{ matrix.target }}
+      - name: Smoke test
+        if: matrix.smoke
+        run: |
+          dist/flod-${{ matrix.target }} --help
+          dist/flod-${{ matrix.target }} setup --own-app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: flod-${{ matrix.target }}
+          path: dist/flod-${{ matrix.target }}
+          if-no-files-found: error
+
+  publish:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: dist
+          merge-multiple: true
+      - run: cd dist && sha256sum flod-* > SHA256SUMS && cat SHA256SUMS
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "$GITHUB_REF_NAME" dist/* --repo "$GITHUB_REPOSITORY" --title "flod $GITHUB_REF_NAME" --generate-notes

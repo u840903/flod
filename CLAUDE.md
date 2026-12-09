@@ -5,10 +5,10 @@ flod builds TIDAL playlists from a prompt. The owner talks to Claude Code; Claud
 ## Architecture
 
 ```
-.claude-plugin/                plugin.json and marketplace.json: flod is a Claude Code plugin
-skills/flod/SKILL.md           how Claude runs a session (no TIDAL facts)
-bin/flod                       launcher on PATH for plugin users: checks Node 24, installs deps, runs bin/flod.ts
-bin/flod.ts → src/cli.ts       argument parsing, prints text
+.claude-plugin/marketplace.json  the repo is a Claude Code marketplace; its one plugin is plugin/
+plugin/skills/flod/SKILL.md    how Claude runs a session (no TIDAL facts)
+plugin/bin/flod                launcher on PATH for plugin users: downloads the release program, checks SHA256SUMS
+bin/flod.ts → src/cli.ts       argument parsing, prints text (npm link for development; bun compiles it for releases)
 src/commands/*.ts              one file per command; uses core, store and the TIDAL port
 src/core/*.ts                  pure: ranking, rules, draft edits, totals, save plan, rendering
 src/store/*.ts                 drafts and previews under ~/.flod/ (FLOD_DATA_DIR)
@@ -26,6 +26,7 @@ Node 24 or newer runs the `.ts` files directly (type stripping): no build step, 
 
 * `npm run check` — typecheck and all tests (offline).
 * `npm run coverage` — at least 85% of lines in `src/core/` and `src/store/`.
+* `npm run build` — the release programs in `dist/` (Bun, pinned in devDependencies).
 * `npm run golden` — version choice on the 50-song golden list; must stay at 40/50 or more (today 48/50).
 * `flod doctor` — read-only live checks against the owner's account.
 
@@ -52,4 +53,5 @@ When a command that worked before fails (often `ERROR API_SHAPE_CHANGED`):
 * `openapi-fetch` is the only runtime dependency unless the owner agrees to another.
 * Never print or log the client secret or tokens.
 * `SHARED_CLIENT_ID` in `src/config.ts` is the owner's TIDAL app, used by everyone without their own app. It is not a secret (PKCE, no client secret needed). Changing it logs every shared-app user out.
-* Bump `version` in `.claude-plugin/plugin.json` and `package.json` together when releasing; plugin users get updates by version.
+* Releasing: raise `version` in `plugin/.claude-plugin/plugin.json` and `package.json` together, commit, push, then push the tag `v<version>`. `.github/workflows/release.yml` builds the four programs and the release; the plugin launcher downloads `v<its version>`, so a plugin version without a release doesn't run. Check the release exists before telling anyone to update.
+* `FLOD_RELEASE_URL` points the launcher at another download folder (for testing it).

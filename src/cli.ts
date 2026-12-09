@@ -73,7 +73,7 @@ export function realDeps(): Deps {
     previews: new PreviewStore(p.previewsDir),
     clock: () => new Date(),
     stdin: readStdin,
-    openUrl: (u) => { execFile("open", [u], () => {}); },
+    openUrl: (u) => { execFile(process.platform === "darwin" ? "open" : "xdg-open", [u], () => {}); },
     progress: (l) => process.stderr.write(`${l}\n`),
   };
 }
