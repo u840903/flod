@@ -8,6 +8,7 @@ import type { TokenFile } from "../src/auth/token-store.ts";
 import { main } from "../src/cli.ts";
 import type { Deps } from "../src/commands/deps.ts";
 import type { Candidate } from "../src/core/types.ts";
+import { DeleteStore } from "../src/store/deletes.ts";
 import { DraftStore } from "../src/store/drafts.ts";
 import { PreviewStore } from "../src/store/previews.ts";
 import { v } from "./core/factory.ts";
@@ -36,7 +37,7 @@ export class FakeAuth implements Auth {
   logout() { this.t = undefined; }
 }
 
-export function testDeps(port = new FakeTidal(), stdin = ""): Deps & { port: FakeTidal; input: (s: string) => void } {
+export function testDeps(port = new FakeTidal(), stdin = ""): Deps & { port: FakeTidal; input: (s: string) => void; advance: (ms: number) => void } {
   const dir = mkdtempSync(join(tmpdir(), "flod-cli-"));
   let input = stdin;
   let clock = Date.parse("2026-12-09T10:00:00Z");
@@ -45,11 +46,13 @@ export function testDeps(port = new FakeTidal(), stdin = ""): Deps & { port: Fak
     auth: new FakeAuth(),
     drafts: new DraftStore(join(dir, "drafts")),
     previews: new PreviewStore(join(dir, "previews")),
+    deletes: new DeleteStore(join(dir, "deletes")),
     clock: () => new Date(clock++ * 1),
     stdin: async () => input,
     openUrl: () => {},
     progress: () => {},
     input: (s: string) => { input = s; },
+    advance: (ms: number) => { clock += ms; },
   };
 }
 
@@ -90,6 +93,10 @@ export function syntheticSongs(port: FakeTidal, n: number, seconds = 160): Candi
 
 export function draftId(stdout: string): string {
   return /Draft ([a-z0-9]{6})/.exec(stdout)![1]!;
+}
+
+export function deleteId(stdout: string): string {
+  return /Delete ID: ([a-z0-9]{6})/.exec(stdout)![1]!;
 }
 
 export function previewId(stdout: string): string {
