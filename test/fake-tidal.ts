@@ -25,8 +25,16 @@ export class FakeTidal implements TidalPort {
   readonly playlists = new Map<string, { summary: PlaylistSummary; entries: PlaylistEntry[] }>();
   private readonly searches = new Map<string, string[]>();
   private readonly tracks = new Map<string, TrackVersion>();
-  private readonly creates = new Map<string, string>();
+  /** Idempotency key → the summary it created, so a replay works even after a delete. */
+  private readonly creates = new Map<string, PlaylistSummary>();
+  private readonly notMineIds = new Set<string>();
   private nextItem = 1;
+  private nextPlaylist = 1;
+  private deleteFailAfter = Infinity;
+  private deletesDone = 0;
+  private crashAfterDelete = false;
+  /** Called with the playlist ID at the start of every successful delete, before the playlist is removed. */
+  onDelete: ((id: string) => void) | undefined;
   private addFailAfter = Infinity;
   private addsDone = 0;
   private rateLimitNext = false;
@@ -42,6 +50,18 @@ export class FakeTidal implements TidalPort {
   }
 
   failAddAfter(n: number): this { this.addFailAfter = n; this.addsDone = 0; return this; }
+  /** Deletes after the first n give UPSTREAM_UNAVAILABLE. */
+  failDeleteAfter(n: number): this { this.deleteFailAfter = n; this.deletesDone = 0; return this; }
+  /** The next delete removes the playlist, then throws UPSTREAM_UNAVAILABLE (as if flod lost the answer). */
+  failAfterDelete(): this { this.crashAfterDelete = true; return this; }
+  /** The playlist exists but isn't the user's: left out of listings, and a delete gives NOT_OWNER. */
+  notMine(id: string): this { this.notMineIds.add(id); return this; }
+  /** Seeds an owned playlist. */
+  addPlaylist(id: string, name: string, trackIds: string[], extras: { description?: string; accessType?: string; numberOfItems?: number } = {}): this {
+    const summary: PlaylistSummary = { id, name, link: `https://tidal.com/browse/playlist/${id}`, ...extras };
+    this.playlists.set(id, { summary, entries: trackIds.map((trackId) => ({ itemId: `item-${this.nextItem++}`, trackId })) });
+    return this;
+  }
   rateLimitOnce(): this { this.rateLimitNext = true; return this; }
   changePlaylistBeforeRead(): this { this.changeBeforeRead = true; return this; }
   knownTrackIds(): string[] { return [...this.tracks.keys()]; }
@@ -76,7 +96,9 @@ export class FakeTidal implements TidalPort {
 
   async listMyPlaylists(): Promise<PlaylistSummary[]> {
     this.tick("listMyPlaylists");
-    return [...this.playlists.values()].map((p) => ({ ...p.summary, numberOfItems: p.entries.length }));
+    return [...this.playlists.values()]
+      .filter((p) => !this.notMineIds.has(p.summary.id))
+      .map((p) => ({ ...p.summary, numberOfItems: p.summary.numberOfItems ?? p.entries.length }));
   }
 
   async getPlaylistEntries(id: string): Promise<PlaylistEntry[]> {
@@ -95,18 +117,32 @@ export class FakeTidal implements TidalPort {
     return [...p.entries];
   }
 
-  async createPlaylist(name: string, _description: string, idempotencyKey: string): Promise<PlaylistSummary> {
+  async createPlaylist(name: string, description: string, idempotencyKey: string, accessType?: "PUBLIC" | "UNLISTED"): Promise<PlaylistSummary> {
     this.tick("createPlaylist");
     const existing = this.creates.get(idempotencyKey);
-    if (existing) return this.playlists.get(existing)!.summary;
-    const id = `pl-${this.playlists.size + 1}`;
-    const summary = { id, name, link: `https://tidal.com/browse/playlist/${id}` };
+    if (existing) return existing;
+    const id = `pl-${this.nextPlaylist++}`;
+    const summary: PlaylistSummary = { id, name, link: `https://tidal.com/browse/playlist/${id}`, accessType: accessType ?? "UNLISTED", ...(description ? { description } : {}) };
     this.playlists.set(id, { summary, entries: [] });
-    this.creates.set(idempotencyKey, id);
+    this.creates.set(idempotencyKey, summary);
     return summary;
   }
 
-  async addTracks(id: string, trackIds: string[]): Promise<{ added: number; skipped: string[] }> {
+  async deletePlaylist(id: string, _idempotencyKey: string): Promise<void> {
+    this.tick("deletePlaylist");
+    if (!this.playlists.has(id)) throw flodError("NOT_FOUND", "TIDAL answered 404", { status: 404 });
+    if (this.notMineIds.has(id)) throw flodError("NOT_OWNER", "TIDAL answered 403", { status: 403 });
+    if (this.deletesDone >= this.deleteFailAfter) throw flodError("UPSTREAM_UNAVAILABLE", "TIDAL answered 503", { status: 503 });
+    this.deletesDone++;
+    this.onDelete?.(id);
+    this.playlists.delete(id);
+    if (this.crashAfterDelete) {
+      this.crashAfterDelete = false;
+      throw flodError("UPSTREAM_UNAVAILABLE", "network error: connection reset", { method: "DELETE" });
+    }
+  }
+
+  async addTracks(id: string, trackIds: string[], onDuplicates: "SKIP" | "ADD" = "SKIP"): Promise<{ added: number; skipped: string[] }> {
     this.tick("addTracks");
     if (this.addsDone >= this.addFailAfter) throw flodError("UPSTREAM_UNAVAILABLE", "TIDAL answered 503", { status: 503 });
     this.addsDone++;
@@ -115,7 +151,7 @@ export class FakeTidal implements TidalPort {
     const present = new Set(p.entries.map((e) => e.trackId));
     const skipped: string[] = [];
     for (const t of trackIds) {
-      if (present.has(t)) { skipped.push(t); continue; }
+      if (onDuplicates === "SKIP" && present.has(t)) { skipped.push(t); continue; }
       p.entries.push({ itemId: `item-${this.nextItem++}`, trackId: t });
       present.add(t);
     }

@@ -146,3 +146,69 @@ test("createPlaylist sends Idempotency-Key and UNLISTED", async () => {
   assert.equal(req!.headers.get("idempotency-key"), "prev-1");
   assert.equal(body!.data.attributes.accessType, "UNLISTED");
 });
+
+/** A Response whose url is the request URL, as fetch would give; unwrap reads the path from it. */
+function at(res: Response, url: URL): Response {
+  Object.defineProperty(res, "url", { value: url.toString() });
+  return res;
+}
+
+test("deletePlaylist sends DELETE to /v2/playlists/<id> with Idempotency-Key", async () => {
+  let req: Request | undefined;
+  const { adapter, seen } = adapterWith((_u, r) => { req = r; return new Response(null, { status: 204 }); });
+  await adapter.deletePlaylist("abc", "k3x9qa-abc");
+  assert.equal(req!.method, "DELETE");
+  assert.equal(seen[0]!.pathname, "/v2/playlists/abc");
+  assert.equal(req!.headers.get("idempotency-key"), "k3x9qa-abc");
+});
+
+test("deletePlaylist accepts a 200 with a document, a 200 with no body, and a 204", async () => {
+  for (const make of [
+    () => jsonResponse(200, { data: { id: "abc", type: "playlists" } }),
+    () => new Response(null, { status: 200 }),
+    () => new Response("", { status: 200, headers: { "content-type": "application/vnd.api+json" } }),
+    () => new Response(null, { status: 204 }),
+  ]) {
+    const { adapter } = adapterWith(make);
+    assert.equal(await adapter.deletePlaylist("abc", "k"), undefined);
+  }
+});
+
+test("deletePlaylist maps 404 to NOT_FOUND and 403 to NOT_OWNER", async () => {
+  let { adapter } = adapterWith((u) => at(jsonResponse(404, { errors: [{ code: "NOT_FOUND" }] }), u));
+  await assert.rejects(adapter.deletePlaylist("abc", "k"), (e: unknown) => e instanceof FlodError && e.code === "NOT_FOUND");
+  ({ adapter } = adapterWith((u) => at(jsonResponse(403, { errors: [{ code: "FORBIDDEN" }] }), u)));
+  await assert.rejects(adapter.deletePlaylist("abc", "k"), (e: unknown) => e instanceof FlodError && e.code === "NOT_OWNER");
+});
+
+test("createPlaylist sends PUBLIC when asked", async () => {
+  let body: { data: { attributes: Record<string, unknown> } } | undefined;
+  const { adapter } = adapterWith(async (_u, r) => {
+    body = await r.json();
+    return jsonResponse(201, { data: { id: "new", type: "playlists", attributes: { name: "N" } } });
+  });
+  await adapter.createPlaylist("N", "D", "k", "PUBLIC");
+  assert.equal(body!.data.attributes.accessType, "PUBLIC");
+});
+
+test("addTracks sends ADD when asked", async () => {
+  let body: unknown;
+  const { adapter } = adapterWith(async (_u, r) => { body = await r.json(); return jsonResponse(200, {}); });
+  assert.deepEqual(await adapter.addTracks("pl", ["1", "1"], "ADD"), { added: 2, skipped: [] });
+  assert.deepEqual((body as { meta: unknown }).meta, { onDuplicates: "ADD" });
+});
+
+test("playlistFromResource reads description", () => {
+  assert.equal(playlistFromResource({ id: "p", type: "playlists", attributes: { name: "A", description: "Made with flod" } }).description, "Made with flod");
+  assert.equal(playlistFromResource({ id: "p", type: "playlists", attributes: { name: "A", description: "" } }).description, undefined);
+});
+
+test("getPlaylistEntries throws INTERNAL when every page has a next cursor", async () => {
+  let n = 0;
+  const { adapter } = adapterWith(() => jsonResponse(200, {
+    data: [{ id: String(++n), type: "tracks", meta: { itemId: `i${n}` } }],
+    links: { next: `/playlists/p/relationships/items?page%5Bcursor%5D=c${n}` },
+  }));
+  await assert.rejects(adapter.getPlaylistEntries("p"), (e: unknown) => e instanceof FlodError && e.code === "INTERNAL" && /more than 100 pages/.test(e.message));
+  assert.equal(n, 100);
+});

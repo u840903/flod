@@ -8,6 +8,10 @@ import { versionYear } from "./year.ts";
 
 export { formatDuration } from "./format.ts";
 
+export function playlistLink(id: string): string {
+  return `https://tidal.com/browse/playlist/${id}`;
+}
+
 function cell(s: string | number | undefined): string {
   return String(s ?? "").replace(/[\r\n]+/g, " ").replace(/\|/g, "\\|");
 }
