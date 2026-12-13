@@ -1,7 +1,7 @@
 ---
 name: flod
-description: Make, revise or save TIDAL playlists with the flod CLI. Use when the owner asks for a playlist ("2 hours of 70s French electro", "classic Italian songs from the 80s"), wants to change a draft ("drop 7", "nothing after 1979", "use 15b"), save to TIDAL, load an existing playlist, asks to set up flod or connect TIDAL, or when flod prints an ERROR.
-allowed-tools: Bash(flod setup), Bash(flod setup:*), Bash(flod login), Bash(flod login:*), Bash(flod doctor), Bash(flod draft:*), Bash(flod match:*), Bash(flod playlists), Bash(flod load:*), Bash(flod save preview:*), Bash(flod --help)
+description: Make, revise or save TIDAL playlists with the flod CLI. Use when the owner asks for a playlist ("2 hours of 70s French electro", "classic Italian songs from the 80s"), wants to change a draft ("drop 7", "nothing after 1979", "use 15b"), save to TIDAL, load an existing playlist, deleting playlists (or undoing a delete), asks to set up flod or connect TIDAL, or when flod prints an ERROR.
+allowed-tools: Bash(flod setup), Bash(flod setup:*), Bash(flod login), Bash(flod login:*), Bash(flod doctor), Bash(flod draft:*), Bash(flod match:*), Bash(flod playlists), Bash(flod load:*), Bash(flod save preview:*), Bash(flod delete preview:*), Bash(flod delete list), Bash(flod delete undo:*), Bash(flod --help)
 ---
 
 # Running a flod session
@@ -82,7 +82,18 @@ The length is a guide, not a rule (owner, 2026-12-09: "2h isn't that important")
 
 If apply says `PARTIAL_WRITE`, run the same apply again. A save after further edits needs a new preview and creates a new playlist; the earlier one is left alone.
 
-## 9. Errors
+## 9. Deleting
+
+1. When the owner names playlists to delete, find them in `flod playlists` and pass their links to `flod delete preview <link> <link>…`. For "all my playlists", use `flod delete preview --all`. flod refuses playlists the owner didn't make (`NOT_OWNER`).
+2. Show the preview as printed.
+3. Only after the owner says to delete: `flod delete apply <deleteId>`. Claude Code asks the owner for permission; that is expected. If it says `PARTIAL_WRITE`, run the same apply again.
+4. Show the result, including the undo deadline ("Undo until …").
+5. Run `flod delete undo <deleteId>` only when the owner asks to undo or revert a delete, and then without asking again. Say that undo makes new playlists with new links: the old links and followers can't come back.
+6. After a context reset, run `flod delete list` to find the delete. If it shows more than one, ask the owner which one before you undo.
+
+The copies that undo needs exist only on this computer, for 24 hours after the delete.
+
+## 10. Errors
 
 On `ERROR <CODE>: …`, repeat the fix in plain words. For `AUTH_REQUIRED` or `AUTH_EXPIRED`, run `flod login` and give the owner the link it prints. For `API_SHAPE_CHANGED` inside the flod repository itself, follow CLAUDE.md, "TIDAL changed".
 
@@ -103,9 +114,9 @@ On `ERROR <CODE>: …`, repeat the fix in plain words. For `AUTH_REQUIRED` or `A
 | INVALID_INPUT | A bad command or candidate; fix what the message names. |
 | INTERNAL | Something unexpected; run flod doctor. |
 
-## 10. After a context reset
+## 11. After a context reset
 
-Run `flod draft list` to find the draft, then `flod draft show <id>`.
+Run `flod draft list` to find the draft, then `flod draft show <id>`. To undo a delete, run `flod delete list` (see 9).
 
 ## Example
 

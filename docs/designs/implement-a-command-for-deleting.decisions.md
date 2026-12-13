@@ -163,3 +163,31 @@ Choices made without the user while designing and building
 *   **Chosen:** keep `pl-N` from a counter that never goes down; seeded playlists use UUID-shaped IDs
 *   **Source:** repo: pattern in test/save.test.ts and test/cli.test.ts (assert `pl-1`)
 *   **Why:** Existing tests assert `pl-1`; seeded IDs must pass `playlistId()`.
+
+## D24: Output wording when nothing was deleted or restored, and for one playlist
+*   **Phase / gate:** implement round 1, texts of renderDeletePreview, renderDeleteResult and renderUndoResult
+*   **Options:** print the templates as they are ("Deleted 0 playlists: ", "Restored 0 playlists as new playlists:", "recreate them" for one); special texts for these cases
+*   **Chosen:** "Deleted 0 playlists." with no undo line when every item was already gone; "Nothing was deleted, so nothing was restored." when undo restores nothing; a one-playlist preview says "recreate it as a new playlist"; "(1 track)" in the singular
+*   **Source:** judgment
+*   **Why:** An undo line for a delete that removed nothing would invite a pointless undo; the templates only cover the plural case.
+
+## D25: Which records `flod delete list` shows, and undo's own expiry check
+*   **Phase / gate:** implement round 1, deleteList and deleteUndo
+*   **Options:** list every unexpired record; list only unexpired records with at least one `deleted` item
+*   **Chosen:** only unexpired records with at least one `deleted` item; undo also refuses an expired record itself (NOT_FOUND) in case purge couldn't remove it
+*   **Source:** judgment
+*   **Why:** A record whose apply failed before any delete has nothing to undo, and listing it would make Claude ask "which one" for no reason.
+
+## D26: Progress lines of apply and undo
+*   **Phase / gate:** implement round 1, deps.progress text
+*   **Options:** `Deleted <i>/<n>` by position in the preview; by number deleted so far
+*   **Chosen:** `Deleted <deleted so far>/<n>: <name>`; also `Already gone: <name>` during apply and `Restored: <name>` during undo
+*   **Source:** judgment
+*   **Why:** Counting deletes keeps the numbers right on a rerun that skips playlists done earlier.
+
+## D27: Where the "Deleting" section goes in the plugin skill
+*   **Phase / gate:** implement round 1, plugin/skills/flod/SKILL.md layout
+*   **Options:** an unnumbered section; "9. Deleting" with Errors and "After a context reset" renumbered to 10 and 11
+*   **Chosen:** "9. Deleting", later sections renumbered
+*   **Source:** repo: the skill's sections are numbered in order
+*   **Why:** Keeps the skill's numbered sequence; nothing outside `.verk/` refers to the old numbers.

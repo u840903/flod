@@ -57,14 +57,18 @@ Claude runs these for you; you can also run them yourself.
 | `flod playlists` | Your playlists with track count, length and link. |
 | `flod load <link>` | `flod load https://tidal.com/browse/playlist/<id>` — copies a playlist into a new draft "<name> (v2)". |
 | `flod save preview <id>` | `flod save preview k3x9qa --name "French Electro"` |
-| `flod save apply <previewId>` | `flod save apply p7k2qx` — the only command that writes to TIDAL. |
+| `flod save apply <previewId>` | `flod save apply p7k2qx` — creates the playlist on TIDAL. |
+| `flod delete preview <link\|id>… \| --all` | Lists the playlists that would be deleted; changes nothing. |
+| `flod delete apply <deleteId>` | Deletes them on TIDAL after you approve; keeps a copy for 24 hours. |
+| `flod delete undo <deleteId>` | Recreates them as new playlists (new links) within 24 hours. |
+| `flod delete list` | Deletes that can still be undone. |
 
 Edit operations: `drop <n>…`, `restore <n>…`, `use <n><a|b|c>`, `move <n> <position>`, `rule year<=YYYY` / `rule year>=YYYY` / `rule clear`, `quality original-first|atmos-first`, `note <text>`.
 
 ### Where files live
 
 * `~/.config/flod/`: `config.json` (client ID), `token.json` (mode 0600), pending login. Override with `FLOD_CONFIG_DIR`.
-* `~/.flod/`: drafts and previews. Override with `FLOD_DATA_DIR`.
+* `~/.flod/`: drafts, previews and delete copies (kept 24 hours). Override with `FLOD_DATA_DIR`.
 
 ### Errors
 

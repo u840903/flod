@@ -11,7 +11,7 @@ plugin/bin/flod                launcher on PATH for plugin users: downloads the 
 bin/flod.ts → src/cli.ts       argument parsing, prints text (npm link for development; bun compiles it for releases)
 src/commands/*.ts              one file per command; uses core, store and the TIDAL port
 src/core/*.ts                  pure: ranking, rules, draft edits, totals, save plan, rendering
-src/store/*.ts                 drafts and previews under ~/.flod/ (FLOD_DATA_DIR)
+src/store/*.ts                 drafts, previews and delete copies under ~/.flod/ (FLOD_DATA_DIR)
 src/auth/*.ts                  OAuth + PKCE login, token file under ~/.config/flod/ (FLOD_CONFIG_DIR)
 src/tidal/client.ts            fetch wrapper: one call at a time, 350 ms apart, 429/5xx/refresh handling
 src/tidal/adapter.ts           the ONLY code that knows TIDAL's JSON:API shapes
@@ -47,9 +47,9 @@ When a command that worked before fails (often `ERROR API_SHAPE_CHANGED`):
 * Official TIDAL API only (`openapi.tidal.com/v2`, `login.tidal.com`, `auth.tidal.com`). No unofficial endpoints or libraries.
 * Never simulate a reorder by removing and re-adding tracks.
 * Never print raw TIDAL responses; print through `src/core/render.ts`.
-* Never write to TIDAL without a stored preview (`flod save preview` → `flod save apply <previewId>`).
+* Never write to TIDAL without a stored plan: a save preview (`flod save preview` → `flod save apply <previewId>`), a delete preview (`flod delete preview` → `flod delete apply <deleteId>`), or, for `flod delete undo <deleteId>`, the stored copies of that delete. Undo needs no second approval (owner, 2026-12-13).
 * Never commit fixtures that didn't go through `src/tidal/clean.ts`. `npm test` includes a privacy check; gitleaks runs before every commit.
-* Nothing personal in the repo: config, token, drafts and previews live in `~/.config/flod/` and `~/.flod/`.
+* Nothing personal in the repo: config, token, drafts, previews and delete copies live in `~/.config/flod/` and `~/.flod/`.
 * `openapi-fetch` is the only runtime dependency unless the owner agrees to another.
 * Never print or log the client secret or tokens.
 * `SHARED_CLIENT_ID` in `src/config.ts` is the owner's TIDAL app, used by everyone without their own app. It is not a secret (PKCE, no client secret needed). Changing it logs every shared-app user out.

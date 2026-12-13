@@ -1257,3 +1257,10 @@ Requested by the owner after Step 6. Changes from the plan above:
 * **gitleaks** is needed only to work on flod, not to use it.
 * **Update the same day: no Node for users.** The owner found needing Node a hurdle. `bun build --compile` turns `bin/flod.ts` into one program per platform (macOS arm64 and x64, Linux x64 and arm64, 85–104 MB). The release workflow builds them on a tag and publishes them with `SHA256SUMS`. The plugin moved to `plugin/` (skill, manifest, launcher), so installing it copies three files and runs no `npm install`; `plugin/bin/flod` downloads the program for its own version once and refuses a file whose checksum doesn't match. Node 24 is now needed only to work on flod. Windows isn't supported yet.
 
+## Deleting playlists (2026-12-13)
+
+Requested by the owner. Changes from the plan above:
+
+* **The Non-Goal "Deleting playlists" is lifted for owned playlists.** `flod delete preview` lists the playlists the user made that will go, `flod delete apply <deleteId>` deletes them after approval, `flod delete undo <deleteId>` recreates them as new playlists within 24 hours, and `flod delete list` shows what can still be undone. Unfollowing playlists the user follows is still out of scope.
+* **"v1 never changes an existing playlist" no longer holds for deletes.** Saving still only creates new playlists.
+* The design is [implement-a-command-for-deleting.md](implement-a-command-for-deleting.md).
