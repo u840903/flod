@@ -97,3 +97,51 @@ export interface Journal {
   playlistId?: string;
   steps: { call: string; status: number | string; requestId?: string; at: string }[];
 }
+
+// Deleting playlists. See docs/designs/implement-a-command-for-deleting.md, "Data types".
+
+export interface DeletePreview {
+  schemaVersion: 1;
+  kind: "delete-preview";
+  id: string;
+  /** ISO */
+  createdAt: string;
+  playlists: { id: string; name: string; numberOfItems?: number; durationSeconds?: number; link: string }[];
+}
+
+/**
+ * pending:  not deleted yet (trackIds may already be saved)
+ * deleted:  deleted on TIDAL, copy saved; undo restores it
+ * gone:     TIDAL had no such playlist before flod copied it; nothing to restore
+ * restored: undo recreated it as restoredId
+ */
+export type DeleteItemStatus = "pending" | "deleted" | "gone" | "restored";
+
+export interface DeleteItem {
+  playlistId: string;
+  name: string;
+  /** "" when none */
+  description: string;
+  /** As TIDAL reported it. */
+  accessType?: string;
+  /** As TIDAL counted it (includes videos and unavailable items). */
+  numberOfItems?: number;
+  /** The copy: playlist order, repeats kept. */
+  trackIds?: string[];
+  status: DeleteItemStatus;
+  restoredId?: string;
+}
+
+export interface DeleteRecord {
+  schemaVersion: 1;
+  kind: "delete-record";
+  /** = preview id */
+  id: string;
+  /** When apply first ran. */
+  startedAt: string;
+  /** 24 h after the latest delete (or after startedAt until something is deleted). */
+  expiresAt: string;
+  /** Preview order. */
+  items: DeleteItem[];
+  steps: { call: string; status: number | string; at: string }[];
+}

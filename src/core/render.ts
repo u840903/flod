@@ -3,10 +3,14 @@
 
 import { formatDelta, formatDuration } from "./format.ts";
 import { checkReason } from "./save-plan.ts";
-import type { Draft, Match, Preview, Row, Totals } from "./types.ts";
+import type { DeletePreview, DeleteRecord, Draft, Match, Preview, Row, Totals } from "./types.ts";
 import { versionYear } from "./year.ts";
 
 export { formatDuration } from "./format.ts";
+
+export function playlistLink(id: string): string {
+  return `https://tidal.com/browse/playlist/${id}`;
+}
 
 function cell(s: string | number | undefined): string {
   return String(s ?? "").replace(/[\r\n]+/g, " ").replace(/\|/g, "\\|");
@@ -85,4 +89,67 @@ export function renderPreview(p: Preview, earlierLink?: string): string {
   if (p.leftOut.length) lines.push(`Left out: ${p.leftOut.map((c) => `${c.n} (${c.why})`).join(", ")}`);
   lines.push(`Preview ID: ${p.id} — say "save" to apply.`);
   return lines.join("\n");
+}
+
+// Deleting playlists. See docs/designs/implement-a-command-for-deleting.md, "Preview", "Apply", "Undo" and "List".
+
+/** `D Mon HH:MM`, for example `14 Dec 21:40`, in the given time zone (the system zone when undefined). */
+export function localTime(iso: string, timeZone?: string): string {
+  const parts = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone })
+    .formatToParts(new Date(iso));
+  const get = (t: Intl.DateTimeFormatPartTypes) => parts.find((p) => p.type === t)?.value ?? "";
+  return `${get("day")} ${get("month")} ${get("hour")}:${get("minute")}`;
+}
+
+const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+const names = (xs: { name: string }[]) => xs.map((x) => cell(x.name)).join(", ");
+
+export function renderDeletePreview(p: DeletePreview): string {
+  const n = p.playlists.length;
+  return [
+    `This will DELETE ${count(n, "playlist", "playlists")} from TIDAL. TIDAL can't undo this; flod can recreate ${n === 1 ? "it as a new playlist" : "them as new playlists"} for 24 hours (flod delete undo).`,
+    "| # | Name | Tracks | Length | Link |",
+    "|---|---|---|---|---|",
+    ...p.playlists.map((x, i) => line([i + 1, x.name, x.numberOfItems ?? "?", x.durationSeconds !== undefined ? formatDuration(x.durationSeconds, "h:mm:ss") : "?", x.link])),
+    `Delete ID: ${p.id} — say "delete" to apply.`,
+  ].join("\n");
+}
+
+export function renderDeleteResult(r: DeleteRecord, timeZone?: string): string {
+  const deleted = r.items.filter((x) => x.status === "deleted" || x.status === "restored");
+  const gone = r.items.filter((x) => x.status === "gone");
+  const lines = [deleted.length ? `Deleted ${count(deleted.length, "playlist", "playlists")}: ${names(deleted)}` : "Deleted 0 playlists."];
+  if (gone.length) lines.push(`Already gone: ${names(gone)}`);
+  if (deleted.length) lines.push(`Undo until ${localTime(r.expiresAt, timeZone)}: flod delete undo ${r.id}`);
+  return lines.join("\n");
+}
+
+export function renderUndoResult(r: DeleteRecord): string {
+  const restored = r.items.filter((x) => x.status === "restored");
+  const lines: string[] = [];
+  if (restored.length) {
+    lines.push(`Restored ${count(restored.length, "playlist", "playlists")} as new playlists:`);
+    for (const x of restored) lines.push(`${cell(x.name)} → ${playlistLink(x.restoredId ?? "")} (${count(x.trackIds?.length ?? 0, "track", "tracks")})`);
+    lines.push("New links: the old links and followers can't come back.");
+    for (const x of restored) if (x.accessType === "PRIVATE") lines.push(`${cell(x.name)}: was private; restored as unlisted.`);
+    for (const x of restored) {
+      const missing = (x.numberOfItems ?? 0) - (x.trackIds?.length ?? 0);
+      if (missing > 0) lines.push(`${cell(x.name)}: ${missing} item(s) not restored (videos or tracks TIDAL no longer offers).`);
+    }
+  } else {
+    lines.push("Nothing was deleted, so nothing was restored.");
+  }
+  const pending = r.items.filter((x) => x.status === "pending");
+  const gone = r.items.filter((x) => x.status === "gone");
+  if (pending.length) lines.push(`Not deleted, still on TIDAL: ${names(pending)}`);
+  if (gone.length) lines.push(`Already gone before the delete: ${names(gone)}`);
+  return lines.join("\n");
+}
+
+export function renderDeleteList(records: DeleteRecord[], timeZone?: string): string {
+  if (!records.length) return "Nothing to undo.";
+  return records.map((r) => {
+    const deleted = r.items.filter((x) => x.status === "deleted");
+    return `${r.id} · ${localTime(r.startedAt, timeZone)} · ${deleted.length} deleted: ${names(deleted)} · undo until ${localTime(r.expiresAt, timeZone)}`;
+  }).join("\n");
 }

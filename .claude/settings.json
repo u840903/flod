@@ -9,6 +9,9 @@
       "Bash(flod playlists)",
       "Bash(flod load:*)",
       "Bash(flod save preview:*)",
+      "Bash(flod delete preview:*)",
+      "Bash(flod delete list)",
+      "Bash(flod delete undo:*)",
       "Bash(flod --help)",
       "Bash(npm run check)",
       "Bash(npm test)",
@@ -19,6 +22,7 @@
     ],
     "ask": [
       "Bash(flod save apply:*)",
+      "Bash(flod delete apply:*)",
       "Bash(flod logout)",
       "Bash(npm run m0)",
       "Bash(npm run m0:*)",

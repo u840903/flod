@@ -106,10 +106,24 @@ test("HTTP status → error code", () => {
   assert.equal(codeForStatus(403, "UNAUTHORIZED"), "AUTH_EXPIRED");
   assert.equal(codeForStatus(403, "FORBIDDEN", "/v2/playlists/abc/relationships/items"), "NOT_OWNER");
   assert.equal(codeForStatus(403, "FORBIDDEN", "/v2/playlists"), "SCOPE_MISSING");
+  assert.equal(codeForStatus(403, undefined, "/v2/playlists/abc"), "NOT_OWNER");
+  assert.equal(codeForStatus(403, undefined, "/v2/playlists/abc/relationships/items"), "NOT_OWNER");
   assert.equal(codeForStatus(404), "NOT_FOUND");
   assert.equal(codeForStatus(409), "API_CONFLICT");
   assert.equal(codeForStatus(429), "RATE_LIMITED");
   assert.equal(codeForStatus(503), "UPSTREAM_UNAVAILABLE");
   assert.equal(codeForStatus(422), "API_SHAPE_CHANGED");
   assert.equal(codeForStatus(418), "INTERNAL");
+});
+
+test("unwrap with anyOk accepts a 200 with no data; without it, that is API_SHAPE_CHANGED", async () => {
+  const empty = () => Promise.resolve({ data: undefined, response: new Response(null, { status: 200 }) });
+  const r = await unwrap(empty(), { anyOk: true });
+  assert.equal(r.data, undefined);
+  assert.equal(r.response.status, 200);
+  await assert.rejects(unwrap(empty()), (e: unknown) => e instanceof FlodError && e.code === "API_SHAPE_CHANGED");
+  await assert.rejects(
+    unwrap(Promise.resolve({ data: undefined, error: { errors: [{ code: "NOT_FOUND" }] }, response: new Response(null, { status: 404 }) }), { anyOk: true }),
+    (e: unknown) => e instanceof FlodError && e.code === "NOT_FOUND",
+  );
 });

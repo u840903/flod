@@ -29,6 +29,7 @@ export interface TrackVersion {
 export interface PlaylistSummary {
   id: string;
   name: string;
+  description?: string;
   numberOfItems?: number;
   durationSeconds?: number;
   accessType?: string;

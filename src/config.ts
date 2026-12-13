@@ -15,6 +15,7 @@ export interface Paths {
   dataDir: string;
   draftsDir: string;
   previewsDir: string;
+  deletesDir: string;
 }
 
 export function paths(env: NodeJS.ProcessEnv = process.env): Paths {
@@ -29,6 +30,7 @@ export function paths(env: NodeJS.ProcessEnv = process.env): Paths {
     dataDir,
     draftsDir: join(dataDir, "drafts"),
     previewsDir: join(dataDir, "previews"),
+    deletesDir: join(dataDir, "deletes"),
   };
 }
 

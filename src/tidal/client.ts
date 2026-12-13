@@ -133,6 +133,8 @@ export function codeForStatus(status: number, tidalCode?: string, path = ""): Er
   if (status === 401 || (status === 403 && tidalCode === "UNAUTHORIZED")) return "AUTH_EXPIRED";
   // A refusal on one playlist's items means the playlist isn't the owner's.
   if (status === 403 && /\/playlists\/[^/]+\/relationships\/items$/.test(path)) return "NOT_OWNER";
+  // The same on the playlist itself. Only DELETE /playlists/{id} reaches this path with a 403.
+  if (status === 403 && /\/playlists\/[^/]+$/.test(path)) return "NOT_OWNER";
   if (status === 403) return "SCOPE_MISSING";
   if (status === 404) return "NOT_FOUND";
   if (status === 409) return "API_CONFLICT";
@@ -142,12 +144,16 @@ export function codeForStatus(status: number, tidalCode?: string, path = ""): Er
   return "INTERNAL";
 }
 
-/** Returns data from an openapi-fetch result, or throws the matching FlodError. */
+/**
+ * Returns data from an openapi-fetch result, or throws the matching FlodError.
+ * With anyOk, any 2xx resolves whatever the body (data may then be undefined).
+ */
 export async function unwrap<T>(
   result: Promise<{ data?: T; error?: unknown; response: Response }>,
+  opts: { anyOk?: boolean } = {},
 ): Promise<{ data: T; response: Response }> {
   const { data, error, response } = await result;
-  if (response.ok && (data !== undefined || response.status === 202 || response.status === 204)) {
+  if (response.ok && (opts.anyOk || data !== undefined || response.status === 202 || response.status === 204)) {
     return { data: data as T, response };
   }
   const url = new URL(response.url || BASE_URL);

@@ -1,4 +1,5 @@
 import type { Auth } from "../auth/session.ts";
+import type { DeleteStore } from "../store/deletes.ts";
 import type { DraftStore } from "../store/drafts.ts";
 import type { PreviewStore } from "../store/previews.ts";
 import type { TidalPort } from "../tidal/port.ts";
@@ -9,6 +10,7 @@ export interface Deps {
   auth: Auth;
   drafts: DraftStore;
   previews: PreviewStore;
+  deletes: DeleteStore;
   clock: () => Date;
   stdin: () => Promise<string>;
   openUrl: (url: string) => void;

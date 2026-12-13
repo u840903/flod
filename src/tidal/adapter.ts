@@ -126,6 +126,8 @@ export function playlistFromResource(r: Resource, path = "/playlists"): Playlist
   if (!r.id) shape(path, "playlists.id");
   const a = r.attributes;
   const p: PlaylistSummary = { id: r.id, name: str(a, "name", path, "playlists") };
+  const description = optStr(a, "description");
+  if (description) p.description = description;
   if (typeof a?.numberOfItems === "number") p.numberOfItems = a.numberOfItems;
   const d = optStr(a, "duration");
   if (d) p.durationSeconds = durationSeconds(d);
@@ -217,30 +219,37 @@ export class TidalAdapter implements TidalPort {
       const doc = r.data as Doc;
       out.push(...entriesFromDocument(doc));
       cursor = nextCursor(doc);
-      if (!cursor) break;
+      if (!cursor) return out;
     }
-    return out;
+    // A copy must never be short without flod saying so (deletes keep this copy).
+    throw flodError("INTERNAL", `playlist ${id} has more than ${MAX_PAGES} pages; flod can't copy it`);
   }
 
-  async createPlaylist(name: string, description: string, idempotencyKey: string): Promise<PlaylistSummary> {
+  async createPlaylist(name: string, description: string, idempotencyKey: string, accessType?: "PUBLIC" | "UNLISTED"): Promise<PlaylistSummary> {
     const r = await unwrap(this.client.POST("/playlists", {
       params: { header: { "Idempotency-Key": idempotencyKey } },
-      body: { data: { type: "playlists", attributes: { name: name.slice(0, 250), description: description.slice(0, 500), accessType: "UNLISTED" } } },
+      body: { data: { type: "playlists", attributes: { name: name.slice(0, 250), description: description.slice(0, 500), accessType: accessType ?? "UNLISTED" } } },
     }));
     const p = (r.data as Doc).data as Resource | undefined;
     if (!p) shape("/playlists", "data");
     return playlistFromResource(p);
   }
 
-  async addTracks(id: string, trackIds: string[]): Promise<{ added: number; skipped: string[] }> {
+  async addTracks(id: string, trackIds: string[], onDuplicates?: "SKIP" | "ADD"): Promise<{ added: number; skipped: string[] }> {
     if (trackIds.length === 0) return { added: 0, skipped: [] };
     if (trackIds.length > ADD_BATCH) throw flodError("INTERNAL", `addTracks called with ${trackIds.length} tracks (max ${ADD_BATCH})`);
     const r = await unwrap(this.client.POST("/playlists/{id}/relationships/items", {
       params: { path: { id } },
-      body: { data: trackIds.map((t) => ({ id: t, type: "tracks" as const })), meta: { onDuplicates: "SKIP" } },
+      body: { data: trackIds.map((t) => ({ id: t, type: "tracks" as const })), meta: { onDuplicates: onDuplicates ?? "SKIP" } },
     }));
     const skippedRaw = ((r.data as Doc | undefined)?.meta?.skipped ?? []) as Linkage[];
     const skipped = skippedRaw.map((s) => s.id);
     return { added: trackIds.length - skipped.length, skipped };
+  }
+
+  async deletePlaylist(id: string, idempotencyKey: string): Promise<void> {
+    await unwrap(this.client.DELETE("/playlists/{id}", {
+      params: { path: { id }, header: { "Idempotency-Key": idempotencyKey } },
+    }), { anyOk: true });
   }
 }

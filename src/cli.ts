@@ -5,11 +5,13 @@ import { parseArgs, type ParseArgsOptionsConfig } from "node:util";
 import { paths } from "./config.ts";
 import { RealAuth } from "./auth/session.ts";
 import { FlodError, flodError } from "./errors.ts";
+import { DeleteStore } from "./store/deletes.ts";
 import { DraftStore } from "./store/drafts.ts";
 import { PreviewStore } from "./store/previews.ts";
 import { TidalAdapter } from "./tidal/adapter.ts";
 import { makeClient } from "./tidal/client.ts";
 import type { Deps } from "./commands/deps.ts";
+import { deleteApply, deleteList, deletePreview, deleteUndo } from "./commands/delete.ts";
 import { doctor } from "./commands/doctor.ts";
 import { draftEdit, draftList, draftNew, draftShow } from "./commands/draft.ts";
 import { login, loginFinish, logout } from "./commands/login.ts";
@@ -38,7 +40,11 @@ export const USAGE = `flod: build TIDAL playlists from a prompt.
   flod playlists                     your playlists
   flod load <link|id>                copy a playlist into a new draft
   flod save preview <id> [--name <n>]
-  flod save apply <previewId>        writes to TIDAL`;
+  flod save apply <previewId>        writes to TIDAL
+  flod delete preview <link|id>… | --all
+  flod delete apply <deleteId>       deletes the previewed playlists on TIDAL
+  flod delete undo <deleteId>        recreates them (within 24 hours)
+  flod delete list                   deletes that can still be undone`;
 
 export interface Result {
   code: number;
@@ -71,6 +77,7 @@ export function realDeps(): Deps {
     auth,
     drafts: new DraftStore(p.draftsDir),
     previews: new PreviewStore(p.previewsDir),
+    deletes: new DeleteStore(p.deletesDir),
     clock: () => new Date(),
     stdin: readStdin,
     openUrl: (u) => { execFile(process.platform === "darwin" ? "open" : "xdg-open", [u], () => {}); },
@@ -129,6 +136,16 @@ async function dispatch(argv: string[], deps: Deps): Promise<{ code: number; std
         return ok(savePreview(deps, positionals[0], values.name));
       }
       if (sub === "apply") return ok(await saveApply(deps, rest[0]));
+      break;
+    }
+    case "delete": {
+      if (sub === "preview") {
+        const { values, positionals } = opts(rest, { all: { type: "boolean" } });
+        return ok(await deletePreview(deps, positionals, values.all ?? false));
+      }
+      if (sub === "apply") return ok(await deleteApply(deps, rest[0]));
+      if (sub === "undo") return ok(await deleteUndo(deps, rest[0]));
+      if (sub === "list" && rest.length === 0) return ok(deleteList(deps));
       break;
     }
   }

@@ -10,11 +10,14 @@ export interface TidalPort {
   getTracks(ids: string[]): Promise<TrackVersion[]>;
   /** All pages. */
   listMyPlaylists(): Promise<PlaylistSummary[]>;
-  /** All pages, in playlist order. */
+  /** All pages, in playlist order. Throws INTERNAL if the playlist has more pages than flod reads. */
   getPlaylistEntries(id: string): Promise<PlaylistEntry[]>;
-  createPlaylist(name: string, description: string, idempotencyKey: string): Promise<PlaylistSummary>;
-  /** One call, at most 50 tracks, onDuplicates SKIP. */
-  addTracks(id: string, trackIds: string[]): Promise<{ added: number; skipped: string[] }>;
+  /** accessType defaults to UNLISTED. */
+  createPlaylist(name: string, description: string, idempotencyKey: string, accessType?: "PUBLIC" | "UNLISTED"): Promise<PlaylistSummary>;
+  /** One call, at most 50 tracks; onDuplicates defaults to SKIP. */
+  addTracks(id: string, trackIds: string[], onDuplicates?: "SKIP" | "ADD"): Promise<{ added: number; skipped: string[] }>;
+  /** Deletes a whole playlist. Any 2xx is success, with or without a body. */
+  deletePlaylist(id: string, idempotencyKey: string): Promise<void>;
 }
 
 export const SEARCH_LIMIT = 10;
