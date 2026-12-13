@@ -2,7 +2,8 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { addRows, applyOps } from "../../src/core/draft.ts";
 import { formatDelta } from "../../src/core/format.ts";
-import { formatDuration, renderFooter, renderPreview, renderTable, TABLE_HEADER } from "../../src/core/render.ts";
+import { formatDuration, localTime, playlistLink, renderDeleteList, renderDeletePreview, renderDeleteResult, renderFooter, renderPreview, renderTable, renderUndoResult, TABLE_HEADER } from "../../src/core/render.ts";
+import type { DeleteItem, DeleteRecord } from "../../src/core/types.ts";
 import { buildPlan } from "../../src/core/save-plan.ts";
 import { totals } from "../../src/core/totals.ts";
 import { sampleDraft } from "./drafts-fixture.ts";
@@ -71,4 +72,68 @@ test("preview matches the documented format", () => {
     'Preview ID: p7k2qx — say "save" to apply.',
   ].join("\n"));
   assert.match(renderPreview(p, "https://tidal.com/browse/playlist/x"), /An earlier save of this draft exists: https:\/\/tidal.com\/browse\/playlist\/x\. This creates another playlist\./);
+});
+
+test("localTime gives D Mon HH:MM", () => {
+  assert.equal(localTime("2026-12-14T21:40:00.000Z", "UTC"), "14 Dec 21:40");
+  assert.equal(localTime("2026-01-05T07:03:00.000Z", "UTC"), "5 Jan 07:03");
+  assert.equal(localTime("2026-12-14T21:40:00.000Z", "Europe/Stockholm"), "14 Dec 22:40");
+  assert.match(localTime("2026-12-14T21:40:00.000Z"), /^\d{1,2} \S+ \d{2}:\d{2}$/);
+  assert.equal(playlistLink("abc"), "https://tidal.com/browse/playlist/abc");
+});
+
+test("delete preview: heading, rows with ? for missing numbers, escaped names, and the ID line", () => {
+  const out = renderDeletePreview({ schemaVersion: 1, kind: "delete-preview", id: "k3x9qa", createdAt: "2026-12-13T21:00:00.000Z", playlists: [
+    { id: "a1", name: "flod-m0-20261209-0055-7", numberOfItems: 10, durationSeconds: 2533, link: "https://tidal.com/browse/playlist/a1" },
+    { id: "b2", name: "Rock | Roll", link: "https://tidal.com/browse/playlist/b2" },
+  ] }).split("\n");
+  assert.equal(out[0], "This will DELETE 2 playlists from TIDAL. TIDAL can't undo this; flod can recreate them as new playlists for 24 hours (flod delete undo).");
+  assert.equal(out[1], "| # | Name | Tracks | Length | Link |");
+  assert.equal(out[3], "| 1 | flod-m0-20261209-0055-7 | 10 | 0:42:13 | https://tidal.com/browse/playlist/a1 |");
+  assert.equal(out[4], "| 2 | Rock \\| Roll | ? | ? | https://tidal.com/browse/playlist/b2 |");
+  assert.equal(out.at(-1), 'Delete ID: k3x9qa — say "delete" to apply.');
+  const one = renderDeletePreview({ schemaVersion: 1, kind: "delete-preview", id: "k3x9qa", createdAt: "x", playlists: [{ id: "a1", name: "A", link: "l" }] });
+  assert.match(one, /^This will DELETE 1 playlist from TIDAL\. TIDAL can't undo this; flod can recreate it as a new playlist for 24 hours/);
+});
+
+const item = (name: string, status: DeleteItem["status"], extra: Partial<DeleteItem> = {}): DeleteItem =>
+  ({ playlistId: `id-${name}`, name, description: "", status, trackIds: ["1", "2", "2"], ...extra });
+const rec = (items: DeleteItem[]): DeleteRecord => ({ schemaVersion: 1, kind: "delete-record", id: "k3x9qa",
+  startedAt: "2026-12-13T21:30:00.000Z", expiresAt: "2026-12-14T21:40:00.000Z", items, steps: [] });
+
+test("delete result: deleted names, already gone, and the undo line", () => {
+  const out = renderDeleteResult(rec([item("A|1", "deleted"), item("B", "gone"), item("C", "deleted")]), "UTC").split("\n");
+  assert.equal(out[0], "Deleted 2 playlists: A\\|1, C");
+  assert.equal(out[1], "Already gone: B");
+  assert.equal(out.at(-1), "Undo until 14 Dec 21:40: flod delete undo k3x9qa");
+  assert.equal(renderDeleteResult(rec([item("A", "deleted")]), "UTC"), "Deleted 1 playlist: A\nUndo until 14 Dec 21:40: flod delete undo k3x9qa");
+  assert.equal(renderDeleteResult(rec([item("B", "gone")]), "UTC"), "Deleted 0 playlists.\nAlready gone: B");
+});
+
+test("undo result: new links, the warning, and only the notes that apply", () => {
+  const out = renderUndoResult(rec([
+    item("A|1", "restored", { restoredId: "n1", accessType: "PUBLIC" }),
+    item("Priv", "restored", { restoredId: "n2", accessType: "PRIVATE", numberOfItems: 5 }),
+    item("Left", "pending"),
+    item("Gone", "gone"),
+  ])).split("\n");
+  assert.deepEqual(out, [
+    "Restored 2 playlists as new playlists:",
+    "A\\|1 → https://tidal.com/browse/playlist/n1 (3 tracks)",
+    "Priv → https://tidal.com/browse/playlist/n2 (3 tracks)",
+    "New links: the old links and followers can't come back.",
+    "Priv: was private; restored as unlisted.",
+    "Priv: 2 item(s) not restored (videos or tracks TIDAL no longer offers).",
+    "Not deleted, still on TIDAL: Left",
+    "Already gone before the delete: Gone",
+  ]);
+  assert.equal(renderUndoResult(rec([item("A", "restored", { restoredId: "n1", trackIds: ["1"] })])),
+    "Restored 1 playlist as new playlists:\nA → https://tidal.com/browse/playlist/n1 (1 track)\nNew links: the old links and followers can't come back.");
+  assert.equal(renderUndoResult(rec([item("L", "pending")])), "Nothing was deleted, so nothing was restored.\nNot deleted, still on TIDAL: L");
+});
+
+test("delete list: one line per record, or Nothing to undo.", () => {
+  assert.equal(renderDeleteList([]), "Nothing to undo.");
+  assert.equal(renderDeleteList([rec([item("A|1", "deleted"), item("B", "pending"), item("C", "deleted")])], "UTC"),
+    "k3x9qa · 13 Dec 21:30 · 2 deleted: A\\|1, C · undo until 14 Dec 21:40");
 });
